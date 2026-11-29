@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 129.43859976113788,
-  "equityEUR": 198.54,
+  "equityEUR": 186.07,
   "stopped": false,
   "openPositions": [
     {
@@ -1198,19 +1198,19 @@
     }
   ],
   "lastSignal": {
-    "price": 58740.178101053694,
-    "direction": "LONG",
-    "score": 0.67,
+    "price": 59838.10756384829,
+    "direction": "SHORT",
+    "score": -0.67,
     "strength": 0.08,
-    "atr14": 760.0397065997978,
+    "atr14": 820.6146225547875,
     "indicators": {
-      "ema20": 59340.02689674899,
-      "ema50": 59662.094464683505,
-      "rsi14": 32.37835994537471,
-      "macdHist": 6.877861232756487,
-      "bbUpper": 59641.72785670938,
-      "bbMid": 59300.940330596626,
-      "bbLower": 58960.15280448387
+      "ema20": 59441.50985359455,
+      "ema50": 59591.89310349776,
+      "rsi14": 57.38059497242873,
+      "macdHist": 135.30094469656987,
+      "bbUpper": 60174.082321315196,
+      "bbMid": 59319.33273472618,
+      "bbLower": 58464.583148137164
     },
     "fearGreed": {
       "value": 11,
@@ -1219,6 +1219,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
       {
         "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
         "source": "CoinDesk",
@@ -1238,48 +1243,28 @@
         "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
         "source": "Decrypt",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-        "source": "Cointelegraph",
-        "itemScore": 1
-      },
-      {
-        "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-        "source": "CoinDesk",
-        "itemScore": 1
-      },
-      {
-        "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-        "source": "CoinDesk",
-        "itemScore": 1
-      },
-      {
-        "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=59340 vs EMA50=59662",
+        "detail": "EMA20=59442 vs EMA50=59592",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "32.4",
-        "points": -0.5
+        "detail": "57.4",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "6.9",
+        "detail": "135.3",
         "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 58740 vs [58960, 59642]",
-        "points": 1
+        "detail": "prix 59838 vs [58465, 60174]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1288,14 +1273,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "20 articles pertinents, score brut -1",
-        "points": -0.33
+        "detail": "13 articles pertinents, score brut -5",
+        "points": -1.67
       }
     ],
-    "computedAt": "2026-11-29T08:45:47.160Z",
-    "priceUSD": 58731,
-    "priceEUR": 53760.8,
-    "change24h": -0.9982603770531548
+    "computedAt": "2026-11-29T17:24:44.326Z",
+    "priceUSD": 59807.6,
+    "priceEUR": 54719.4,
+    "change24h": 0.8165439490789463
   },
   "history": [
     {
@@ -9477,7 +9462,12 @@
       "t": "2026-11-29T08:45:47.163Z",
       "equityEUR": 198.54,
       "priceEUR": 53760.8
+    },
+    {
+      "t": "2026-11-29T17:24:44.329Z",
+      "equityEUR": 186.07,
+      "priceEUR": 54719.4
     }
   ],
-  "lastRun": "2026-11-29T08:45:47.163Z"
+  "lastRun": "2026-11-29T17:24:44.329Z"
 }
