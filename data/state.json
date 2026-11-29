@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 129.43859976113788,
-  "equityEUR": 186.07,
+  "equityEUR": 196.48,
   "stopped": false,
   "openPositions": [
     {
@@ -1198,19 +1198,19 @@
     }
   ],
   "lastSignal": {
-    "price": 59838.10756384829,
+    "price": 58897.299614186515,
     "direction": "SHORT",
-    "score": -0.67,
-    "strength": 0.08,
-    "atr14": 820.6146225547875,
+    "score": -5.12,
+    "strength": 0.64,
+    "atr14": 839.088776444744,
     "indicators": {
-      "ema20": 59441.50985359455,
-      "ema50": 59591.89310349776,
-      "rsi14": 57.38059497242873,
-      "macdHist": 135.30094469656987,
-      "bbUpper": 60174.082321315196,
-      "bbMid": 59319.33273472618,
-      "bbLower": 58464.583148137164
+      "ema20": 59603.410173604716,
+      "ema50": 59649.62608365052,
+      "rsi14": 40.40017535388067,
+      "macdHist": -0.9431374984167462,
+      "bbUpper": 60675.813910306315,
+      "bbMid": 59485.40502470448,
+      "bbLower": 58294.996139102645
     },
     "fearGreed": {
       "value": 11,
@@ -1219,6 +1219,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
       {
         "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
         "source": "Decrypt",
@@ -1238,32 +1243,27 @@
         "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-        "source": "Decrypt",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=59442 vs EMA50=59592",
+        "detail": "EMA20=59603 vs EMA50=59650",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "57.4",
-        "points": 0.5
+        "detail": "40.4",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "135.3",
-        "points": 1.5
+        "detail": "-0.9",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 59838 vs [58465, 60174]",
+        "detail": "prix 58897 vs [58295, 60676]",
         "points": 0
       },
       {
@@ -1273,14 +1273,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "13 articles pertinents, score brut -5",
+        "detail": "11 articles pertinents, score brut -5",
         "points": -1.67
       }
     ],
-    "computedAt": "2026-11-29T17:24:44.326Z",
-    "priceUSD": 59807.6,
-    "priceEUR": 54719.4,
-    "change24h": 0.8165439490789463
+    "computedAt": "2026-11-29T23:15:48.821Z",
+    "priceUSD": 58987.7,
+    "priceEUR": 53919.3,
+    "change24h": -0.5655460258381207
   },
   "history": [
     {
@@ -9467,7 +9467,12 @@
       "t": "2026-11-29T17:24:44.329Z",
       "equityEUR": 186.07,
       "priceEUR": 54719.4
+    },
+    {
+      "t": "2026-11-29T23:15:48.826Z",
+      "equityEUR": 196.48,
+      "priceEUR": 53919.3
     }
   ],
-  "lastRun": "2026-11-29T17:24:44.329Z"
+  "lastRun": "2026-11-29T23:15:48.826Z"
 }
