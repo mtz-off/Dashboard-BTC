@@ -5,8 +5,8 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 97.08,
-  "equityEUR": 180.43,
+  "balanceEUR": 119.78535139457256,
+  "equityEUR": 185.05,
   "stopped": false,
   "openPositions": [
     {
@@ -24,23 +24,6 @@
       "tpPct": 5.41,
       "signalScore": -1,
       "signalStrength": 0.13,
-      "status": "OPEN"
-    },
-    {
-      "id": "4c7ac9b6-5911-44f9-9813-52e6cc6ce478",
-      "side": "LONG",
-      "entryPrice": 55153.1,
-      "entryTime": "2026-11-30T04:24:04.590Z",
-      "sizeEUR": 32.36,
-      "notionalEUR": 485.4,
-      "leverage": 15,
-      "qtyBTC": 0.00880096,
-      "sl": 54173.13,
-      "tp": 57113.04,
-      "slPct": 1.78,
-      "tpPct": 3.55,
-      "signalScore": 4,
-      "signalStrength": 0.5,
       "status": "OPEN"
     }
   ],
@@ -1212,22 +1195,38 @@
       "pnlPct": -2.72,
       "reason": "SL",
       "status": "CLOSED"
+    },
+    {
+      "id": "4c7ac9b6-5911-44f9-9813-52e6cc6ce478",
+      "side": "LONG",
+      "entryPrice": 55153.1,
+      "entryTime": "2026-11-30T04:24:04.590Z",
+      "exitPrice": 54056.1,
+      "exitTime": "2026-11-30T15:56:49.158Z",
+      "sizeEUR": 32.36,
+      "notionalEUR": 485.4,
+      "leverage": 15,
+      "qtyBTC": 0.00880096,
+      "pnlEUR": -9.65,
+      "pnlPct": -1.99,
+      "reason": "SL",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 60273.31745647521,
-    "direction": "LONG",
-    "score": 4,
-    "strength": 0.5,
-    "atr14": 892.4536645349747,
+    "price": 58777.81490896333,
+    "direction": "SHORT",
+    "score": -4.12,
+    "strength": 0.51,
+    "atr14": 878.4563232339142,
     "indicators": {
-      "ema20": 59896.52601271591,
-      "ema50": 59778.09245244059,
-      "rsi14": 57.054003469029944,
-      "macdHist": 51.3742135469366,
-      "bbUpper": 60993.15458303482,
-      "bbMid": 59784.22200695196,
-      "bbLower": 58575.2894308691
+      "ema20": 59528.32854393609,
+      "ema50": 59645.996878623104,
+      "rsi14": 37.88306684577197,
+      "macdHist": -132.74576901860218,
+      "bbUpper": 60631.80279907099,
+      "bbMid": 59702.16713134232,
+      "bbLower": 58772.53146361365
     },
     "fearGreed": {
       "value": 19,
@@ -1237,7 +1236,12 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+        "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
         "source": "CoinDesk",
         "itemScore": 1
       },
@@ -1260,37 +1264,27 @@
         "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=59897 vs EMA50=59778",
-        "points": 2
+        "detail": "EMA20=59528 vs EMA50=59646",
+        "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "57.1",
-        "points": 0.5
+        "detail": "37.9",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "51.4",
-        "points": 1.5
+        "detail": "-132.7",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 60273 vs [58575, 60993]",
+        "detail": "prix 58778 vs [58773, 60632]",
         "points": 0
       },
       {
@@ -1300,14 +1294,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "13 articles pertinents, score brut -3",
-        "points": -1
+        "detail": "26 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-11-30T04:24:04.587Z",
-    "priceUSD": 60215.1,
-    "priceEUR": 55153.1,
-    "change24h": 0.4355005504219878
+    "computedAt": "2026-11-30T15:56:49.155Z",
+    "priceUSD": 58818,
+    "priceEUR": 54056.1,
+    "change24h": -1.8947860026019947
   },
   "history": [
     {
@@ -9504,7 +9498,12 @@
       "t": "2026-11-30T04:24:04.590Z",
       "equityEUR": 180.43,
       "priceEUR": 55153.1
+    },
+    {
+      "t": "2026-11-30T15:56:49.158Z",
+      "equityEUR": 185.05,
+      "priceEUR": 54056.1
     }
   ],
-  "lastRun": "2026-11-30T04:24:04.590Z"
+  "lastRun": "2026-11-30T15:56:49.158Z"
 }
