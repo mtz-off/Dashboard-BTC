@@ -5,8 +5,8 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 119.78535139457256,
-  "equityEUR": 185.05,
+  "balanceEUR": 89.84,
+  "equityEUR": 167.65,
   "stopped": false,
   "openPositions": [
     {
@@ -24,6 +24,23 @@
       "tpPct": 5.41,
       "signalScore": -1,
       "signalStrength": 0.13,
+      "status": "OPEN"
+    },
+    {
+      "id": "fba4fb45-74b9-40b4-aaa4-c7d308e73e7a",
+      "side": "LONG",
+      "entryPrice": 55394,
+      "entryTime": "2026-12-01T06:32:00.022Z",
+      "sizeEUR": 29.95,
+      "notionalEUR": 449.25,
+      "leverage": 15,
+      "qtyBTC": 0.00811008,
+      "sl": 54262.16,
+      "tp": 57657.69,
+      "slPct": 2.04,
+      "tpPct": 4.09,
+      "signalScore": 5,
+      "signalStrength": 0.63,
       "status": "OPEN"
     }
   ],
@@ -1214,27 +1231,42 @@
     }
   ],
   "lastSignal": {
-    "price": 58777.81490896333,
-    "direction": "SHORT",
-    "score": -4.12,
-    "strength": 0.51,
-    "atr14": 878.4563232339142,
+    "price": 60296.290520552786,
+    "direction": "LONG",
+    "score": 5,
+    "strength": 0.63,
+    "atr14": 1026.6757693276488,
     "indicators": {
-      "ema20": 59528.32854393609,
-      "ema50": 59645.996878623104,
-      "rsi14": 37.88306684577197,
-      "macdHist": -132.74576901860218,
-      "bbUpper": 60631.80279907099,
-      "bbMid": 59702.16713134232,
-      "bbLower": 58772.53146361365
+      "ema20": 59577.1027896058,
+      "ema50": 59551.98809823144,
+      "rsi14": 60.78830048270463,
+      "macdHist": 203.05374408241082,
+      "bbUpper": 60659.48649105171,
+      "bbMid": 59294.54638547776,
+      "bbLower": 57929.60627990381
     },
     "fearGreed": {
-      "value": 19,
+      "value": 12,
       "classification": "Extreme Fear",
-      "timestamp": 1795996800000
+      "timestamp": 1796083200000
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Mercado Bitcoin restores more trading services after $49M hack",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
       {
         "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
         "source": "Cointelegraph",
@@ -1249,59 +1281,44 @@
         "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
         "source": "Cointelegraph",
         "itemScore": 1
-      },
-      {
-        "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=59528 vs EMA50=59646",
-        "points": -2
+        "detail": "EMA20=59577 vs EMA50=59552",
+        "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "37.9",
-        "points": -0.5
+        "detail": "60.8",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-132.7",
-        "points": -1.95
+        "detail": "203.1",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 58778 vs [58773, 60632]",
+        "detail": "prix 60296 vs [57930, 60659]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "19 (Extreme Fear)",
+        "detail": "12 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "26 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "30 articles pertinents, score brut 0",
+        "points": 0
       }
     ],
-    "computedAt": "2026-11-30T15:56:49.155Z",
-    "priceUSD": 58818,
-    "priceEUR": 54056.1,
-    "change24h": -1.8947860026019947
+    "computedAt": "2026-12-01T06:32:00.019Z",
+    "priceUSD": 60320.4,
+    "priceEUR": 55394,
+    "change24h": 1.3141187140985615
   },
   "history": [
     {
@@ -9503,7 +9520,12 @@
       "t": "2026-11-30T15:56:49.158Z",
       "equityEUR": 185.05,
       "priceEUR": 54056.1
+    },
+    {
+      "t": "2026-12-01T06:32:00.022Z",
+      "equityEUR": 167.65,
+      "priceEUR": 55394
     }
   ],
-  "lastRun": "2026-11-30T15:56:49.158Z"
+  "lastRun": "2026-12-01T06:32:00.022Z"
 }
