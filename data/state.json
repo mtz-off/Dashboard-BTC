@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 89.84,
-  "equityEUR": 170.19,
+  "equityEUR": 170.64,
   "stopped": false,
   "openPositions": [
     {
@@ -1231,104 +1231,99 @@
     }
   ],
   "lastSignal": {
-    "price": 59613.32768794692,
+    "price": 59238.27135481849,
     "direction": "SHORT",
-    "score": -0.67,
-    "strength": 0.08,
-    "atr14": 979.5473866120265,
+    "score": -4.33,
+    "strength": 0.54,
+    "atr14": 909.6753355545452,
     "indicators": {
-      "ema20": 60125.8412039058,
-      "ema50": 60030.221690609666,
-      "rsi14": 40.55334567482193,
-      "macdHist": -162.49024566637448,
-      "bbUpper": 61590.594052598906,
-      "bbMid": 60472.46404529541,
-      "bbLower": 59354.33403799192
+      "ema20": 59485.8979223668,
+      "ema50": 59717.340799203324,
+      "rsi14": 43.51448022698363,
+      "macdHist": -10.15152605345017,
+      "bbUpper": 60120.09455126113,
+      "bbMid": 59515.37153794667,
+      "bbLower": 58910.648524632204
     },
     "fearGreed": {
-      "value": 12,
+      "value": 13,
       "classification": "Extreme Fear",
-      "timestamp": 1796169600000
+      "timestamp": 1796256000000
     },
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-        "source": "Cointelegraph",
+        "title": "You&#39;ve Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+        "source": "Decrypt",
         "itemScore": -1
       },
       {
-        "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+        "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+        "source": "Decrypt",
+        "itemScore": -2
+      },
+      {
+        "title": "Why crypto companies are rushing to get national bank status",
         "source": "CoinDesk",
         "itemScore": -1
       },
       {
-        "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-        "source": "Decrypt",
+        "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+        "source": "Cointelegraph",
         "itemScore": 1
       },
       {
-        "title": "Judge backs six-week deadline to return crypto from Binance hack",
+        "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
         "source": "Cointelegraph",
         "itemScore": -1
       },
       {
-        "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+        "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
         "source": "CoinDesk",
         "itemScore": -1
       },
       {
-        "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+        "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
         "source": "CoinDesk",
-        "itemScore": 2
-      },
-      {
-        "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-        "source": "CoinDesk",
-        "itemScore": -1
+        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=60126 vs EMA50=60030",
-        "points": 2
+        "detail": "EMA20=59486 vs EMA50=59717",
+        "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "40.6",
+        "detail": "43.5",
         "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-162.5",
+        "detail": "-10.2",
         "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 59613 vs [59354, 61591]",
+        "detail": "prix 59238 vs [58911, 60120]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "12 (Extreme Fear)",
+        "detail": "13 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -5",
-        "points": -1.67
+        "detail": "30 articles pertinents, score brut -4",
+        "points": -1.33
       }
     ],
-    "computedAt": "2026-12-02T03:35:17.109Z",
-    "priceUSD": 59546.3,
-    "priceEUR": 54875.6,
-    "change24h": -0.15091479518347045
+    "computedAt": "2026-12-03T03:08:07.493Z",
+    "priceUSD": 59300,
+    "priceEUR": 54783.8,
+    "change24h": 0.7374388228159232
   },
   "history": [
     {
@@ -9540,7 +9535,12 @@
       "t": "2026-12-02T03:35:17.114Z",
       "equityEUR": 170.19,
       "priceEUR": 54875.6
+    },
+    {
+      "t": "2026-12-03T03:08:07.497Z",
+      "equityEUR": 170.64,
+      "priceEUR": 54783.8
     }
   ],
-  "lastRun": "2026-12-02T03:35:17.114Z"
+  "lastRun": "2026-12-03T03:08:07.497Z"
 }
