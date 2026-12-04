@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 176.71,
-  "equityEUR": 235.62,
+  "equityEUR": 226.07,
   "stopped": false,
   "openPositions": [
     {
@@ -1246,19 +1246,19 @@
     }
   ],
   "lastSignal": {
-    "price": 51854.573171494994,
+    "price": 52264.9676718518,
     "direction": "SHORT",
-    "score": -3,
-    "strength": 0.38,
-    "atr14": 1727.4573891918226,
+    "score": -1.72,
+    "strength": 0.21,
+    "atr14": 1750.4195171908316,
     "indicators": {
-      "ema20": 53481.452507821814,
-      "ema50": 55717.09139107548,
-      "rsi14": 35.34387103451682,
-      "macdHist": 132.26379498795177,
-      "bbUpper": 54975.34547693839,
-      "bbMid": 52842.263603253756,
-      "bbLower": 50709.18172956912
+      "ema20": 52142.691969295396,
+      "ema50": 54269.92963991939,
+      "rsi14": 47.11892945085639,
+      "macdHist": 242.2114494733878,
+      "bbUpper": 53677.93973095052,
+      "bbMid": 51905.82128040069,
+      "bbLower": 50133.70282985086
     },
     "fearGreed": {
       "value": 6,
@@ -1267,6 +1267,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
       {
         "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
         "source": "Cointelegraph",
@@ -1296,37 +1301,27 @@
         "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=53481 vs EMA50=55717",
+        "detail": "EMA20=52143 vs EMA50=54270",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "35.3",
-        "points": -0.5
+        "detail": "47.1",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "132.3",
-        "points": 1.5
+        "detail": "242.2",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 51855 vs [50709, 54975]",
+        "detail": "prix 52265 vs [50134, 53678]",
         "points": 0
       },
       {
@@ -1336,14 +1331,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -13",
-        "points": -3
+        "detail": "30 articles pertinents, score brut -8",
+        "points": -2.67
       }
     ],
-    "computedAt": "2026-12-04T04:13:25.629Z",
-    "priceUSD": 51740,
-    "priceEUR": 47867.9,
-    "change24h": -1.9345838853540556
+    "computedAt": "2026-12-04T13:53:27.976Z",
+    "priceUSD": 52440.9,
+    "priceEUR": 48385,
+    "change24h": -0.606132973974939
   },
   "history": [
     {
@@ -9565,7 +9560,12 @@
       "t": "2026-12-04T04:13:25.633Z",
       "equityEUR": 235.62,
       "priceEUR": 47867.9
+    },
+    {
+      "t": "2026-12-04T13:53:27.979Z",
+      "equityEUR": 226.07,
+      "priceEUR": 48385
     }
   ],
-  "lastRun": "2026-12-04T04:13:25.633Z"
+  "lastRun": "2026-12-04T13:53:27.979Z"
 }
