@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 176.71,
-  "equityEUR": 226.07,
+  "equityEUR": 300.86,
   "stopped": false,
   "openPositions": [
     {
@@ -1246,19 +1246,19 @@
     }
   ],
   "lastSignal": {
-    "price": 52264.9676718518,
+    "price": 48156.39170297333,
     "direction": "SHORT",
-    "score": -1.72,
-    "strength": 0.21,
-    "atr14": 1750.4195171908316,
+    "score": -3.45,
+    "strength": 0.43,
+    "atr14": 1821.0290439765954,
     "indicators": {
-      "ema20": 52142.691969295396,
-      "ema50": 54269.92963991939,
-      "rsi14": 47.11892945085639,
-      "macdHist": 242.2114494733878,
-      "bbUpper": 53677.93973095052,
-      "bbMid": 51905.82128040069,
-      "bbLower": 50133.70282985086
+      "ema20": 50662.875381157355,
+      "ema50": 52991.30889953735,
+      "rsi14": 25.857809938633324,
+      "macdHist": -158.3546299755094,
+      "bbUpper": 53056.503202592176,
+      "bbMid": 50725.404297858135,
+      "bbLower": 48394.305393124094
     },
     "fearGreed": {
       "value": 6,
@@ -1268,6 +1268,31 @@
     "fundingRate": null,
     "newsHighlights": [
       {
+        "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+        "source": "CoinDesk",
+        "itemScore": -2
+      },
+      {
+        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
+        "source": "Decrypt",
+        "itemScore": -2
+      },
+      {
+        "title": "Elon Musk Says Bitcoin Faces &#39;No Immediate Risk&#39; From AI as Crypto Security Fears Mount",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
+        "source": "Decrypt",
+        "itemScore": -2
+      },
+      {
+        "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
         "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
         "source": "CoinDesk",
         "itemScore": -1
@@ -1276,53 +1301,28 @@
         "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-        "source": "Decrypt",
-        "itemScore": -2
-      },
-      {
-        "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=52143 vs EMA50=54270",
+        "detail": "EMA20=50663 vs EMA50=52991",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "47.1",
-        "points": 0
+        "detail": "25.9",
+        "points": 1.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "242.2",
-        "points": 1.95
+        "detail": "-158.4",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 52265 vs [50134, 53678]",
-        "points": 0
+        "detail": "prix 48156 vs [48394, 53057]",
+        "points": 1
       },
       {
         "factor": "Fear & Greed Index",
@@ -1331,14 +1331,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -8",
-        "points": -2.67
+        "detail": "30 articles pertinents, score brut -10",
+        "points": -3
       }
     ],
-    "computedAt": "2026-12-04T13:53:27.976Z",
-    "priceUSD": 52440.9,
-    "priceEUR": 48385,
-    "change24h": -0.606132973974939
+    "computedAt": "2026-12-04T21:47:28.158Z",
+    "priceUSD": 48000,
+    "priceEUR": 44333.7,
+    "change24h": -9.023193399632676
   },
   "history": [
     {
@@ -9565,7 +9565,12 @@
       "t": "2026-12-04T13:53:27.979Z",
       "equityEUR": 226.07,
       "priceEUR": 48385
+    },
+    {
+      "t": "2026-12-04T21:47:28.161Z",
+      "equityEUR": 300.86,
+      "priceEUR": 44333.7
     }
   ],
-  "lastRun": "2026-12-04T13:53:27.979Z"
+  "lastRun": "2026-12-04T21:47:28.161Z"
 }
