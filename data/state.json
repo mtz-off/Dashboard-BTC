@@ -5,42 +5,25 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 89.84,
-  "equityEUR": 170.64,
+  "balanceEUR": 176.71,
+  "equityEUR": 235.62,
   "stopped": false,
   "openPositions": [
     {
-      "id": "eedde6b1-1d38-415c-a35c-b3040395bb9a",
+      "id": "1fcdddcc-b7ec-436b-a0a8-481d9ad55b0e",
       "side": "SHORT",
-      "entryPrice": 55379.8,
-      "entryTime": "2026-11-22T13:05:14.949Z",
-      "sizeEUR": 48.04,
-      "notionalEUR": 720.6,
+      "entryPrice": 47867.9,
+      "entryTime": "2026-12-04T04:13:25.633Z",
+      "sizeEUR": 58.91,
+      "notionalEUR": 883.65,
       "leverage": 15,
-      "qtyBTC": 0.01301196,
-      "sl": 56878.03,
-      "tp": 52383.34,
-      "slPct": 2.71,
-      "tpPct": 5.41,
-      "signalScore": -1,
-      "signalStrength": 0.13,
-      "status": "OPEN"
-    },
-    {
-      "id": "fba4fb45-74b9-40b4-aaa4-c7d308e73e7a",
-      "side": "LONG",
-      "entryPrice": 55394,
-      "entryTime": "2026-12-01T06:32:00.022Z",
-      "sizeEUR": 29.95,
-      "notionalEUR": 449.25,
-      "leverage": 15,
-      "qtyBTC": 0.00811008,
-      "sl": 54262.16,
-      "tp": 57657.69,
-      "slPct": 2.04,
-      "tpPct": 4.09,
-      "signalScore": 5,
-      "signalStrength": 0.63,
+      "qtyBTC": 0.01846018,
+      "sl": 49781.48,
+      "tp": 44040.75,
+      "slPct": 4,
+      "tpPct": 8,
+      "signalScore": -3,
+      "signalStrength": 0.38,
       "status": "OPEN"
     }
   ],
@@ -1228,102 +1211,139 @@
       "pnlPct": -1.99,
       "reason": "SL",
       "status": "CLOSED"
+    },
+    {
+      "id": "eedde6b1-1d38-415c-a35c-b3040395bb9a",
+      "side": "SHORT",
+      "entryPrice": 55379.8,
+      "entryTime": "2026-11-22T13:05:14.949Z",
+      "exitPrice": 47867.9,
+      "exitTime": "2026-12-04T04:13:25.633Z",
+      "sizeEUR": 48.04,
+      "notionalEUR": 720.6,
+      "leverage": 15,
+      "qtyBTC": 0.01301196,
+      "pnlEUR": 97.74,
+      "pnlPct": 13.56,
+      "reason": "TP",
+      "status": "CLOSED"
+    },
+    {
+      "id": "fba4fb45-74b9-40b4-aaa4-c7d308e73e7a",
+      "side": "LONG",
+      "entryPrice": 55394,
+      "entryTime": "2026-12-01T06:32:00.022Z",
+      "exitPrice": 47867.9,
+      "exitTime": "2026-12-04T04:13:25.633Z",
+      "sizeEUR": 29.95,
+      "notionalEUR": 449.25,
+      "leverage": 15,
+      "qtyBTC": 0.00811008,
+      "pnlEUR": -29.95,
+      "pnlPct": -13.59,
+      "reason": "LIQUIDATION",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 59238.27135481849,
+    "price": 51854.573171494994,
     "direction": "SHORT",
-    "score": -4.33,
-    "strength": 0.54,
-    "atr14": 909.6753355545452,
+    "score": -3,
+    "strength": 0.38,
+    "atr14": 1727.4573891918226,
     "indicators": {
-      "ema20": 59485.8979223668,
-      "ema50": 59717.340799203324,
-      "rsi14": 43.51448022698363,
-      "macdHist": -10.15152605345017,
-      "bbUpper": 60120.09455126113,
-      "bbMid": 59515.37153794667,
-      "bbLower": 58910.648524632204
+      "ema20": 53481.452507821814,
+      "ema50": 55717.09139107548,
+      "rsi14": 35.34387103451682,
+      "macdHist": 132.26379498795177,
+      "bbUpper": 54975.34547693839,
+      "bbMid": 52842.263603253756,
+      "bbLower": 50709.18172956912
     },
     "fearGreed": {
-      "value": 13,
+      "value": 6,
       "classification": "Extreme Fear",
-      "timestamp": 1796256000000
+      "timestamp": 1796342400000
     },
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "You&#39;ve Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-        "source": "Decrypt",
+        "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+        "source": "Cointelegraph",
         "itemScore": -1
       },
       {
-        "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+        "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
         "source": "Decrypt",
         "itemScore": -2
       },
       {
-        "title": "Why crypto companies are rushing to get national bank status",
+        "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
         "source": "CoinDesk",
         "itemScore": -1
       },
       {
-        "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+        "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
         "source": "Cointelegraph",
-        "itemScore": 1
-      },
-      {
-        "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-        "source": "Cointelegraph",
         "itemScore": -1
       },
       {
-        "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+        "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-        "source": "CoinDesk",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=59486 vs EMA50=59717",
+        "detail": "EMA20=53481 vs EMA50=55717",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "43.5",
+        "detail": "35.3",
         "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-10.2",
-        "points": -1.5
+        "detail": "132.3",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 59238 vs [58911, 60120]",
+        "detail": "prix 51855 vs [50709, 54975]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "13 (Extreme Fear)",
+        "detail": "6 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -4",
-        "points": -1.33
+        "detail": "30 articles pertinents, score brut -13",
+        "points": -3
       }
     ],
-    "computedAt": "2026-12-03T03:08:07.493Z",
-    "priceUSD": 59300,
-    "priceEUR": 54783.8,
-    "change24h": 0.7374388228159232
+    "computedAt": "2026-12-04T04:13:25.629Z",
+    "priceUSD": 51740,
+    "priceEUR": 47867.9,
+    "change24h": -1.9345838853540556
   },
   "history": [
     {
@@ -9540,7 +9560,12 @@
       "t": "2026-12-03T03:08:07.497Z",
       "equityEUR": 170.64,
       "priceEUR": 54783.8
+    },
+    {
+      "t": "2026-12-04T04:13:25.633Z",
+      "equityEUR": 235.62,
+      "priceEUR": 47867.9
     }
   ],
-  "lastRun": "2026-12-03T03:08:07.497Z"
+  "lastRun": "2026-12-04T04:13:25.633Z"
 }
