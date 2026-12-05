@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 277.57,
-  "equityEUR": 370.09,
+  "equityEUR": 412.83,
   "stopped": false,
   "openPositions": [
     {
@@ -1262,19 +1262,19 @@
     }
   ],
   "lastSignal": {
-    "price": 43901.93321065783,
+    "price": 42556.54549777039,
     "direction": "SHORT",
-    "score": -4,
-    "strength": 0.5,
-    "atr14": 2134.2174630912154,
+    "score": -1,
+    "strength": 0.13,
+    "atr14": 2159.0207994325474,
     "indicators": {
-      "ema20": 48186.66359028431,
-      "ema50": 51441.150173256196,
-      "rsi14": 19.71251419426106,
-      "macdHist": -569.6370319235004,
-      "bbUpper": 54515.12231710929,
-      "bbMid": 48927.02739785843,
-      "bbLower": 43338.93247860757
+      "ema20": 45818.7233941634,
+      "ema50": 49270.00725165413,
+      "rsi14": 23.58908943985655,
+      "macdHist": 35.911588725951106,
+      "bbUpper": 50569.557677033205,
+      "bbMid": 45823.459372704194,
+      "bbLower": 41077.36106837518
     },
     "fearGreed": {
       "value": 9,
@@ -1283,6 +1283,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
       {
         "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
         "source": "CoinDesk",
@@ -1322,22 +1327,22 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48187 vs EMA50=51441",
+        "detail": "EMA20=45819 vs EMA50=49270",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "19.7",
+        "detail": "23.6",
         "points": 1.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-569.6",
-        "points": -1.5
+        "detail": "35.9",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 43902 vs [43339, 54515]",
+        "detail": "prix 42557 vs [41077, 50570]",
         "points": 0
       },
       {
@@ -1347,14 +1352,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -10",
+        "detail": "30 articles pertinents, score brut -11",
         "points": -3
       }
     ],
-    "computedAt": "2026-12-05T03:19:02.239Z",
-    "priceUSD": 43889,
-    "priceEUR": 40583.8,
-    "change24h": -3.3977729696892265
+    "computedAt": "2026-12-05T12:24:31.249Z",
+    "priceUSD": 42387.7,
+    "priceEUR": 39333.9,
+    "change24h": -6.702221087454631
   },
   "history": [
     {
@@ -9591,7 +9596,12 @@
       "t": "2026-12-05T03:19:02.244Z",
       "equityEUR": 370.09,
       "priceEUR": 40583.8
+    },
+    {
+      "t": "2026-12-05T12:24:31.252Z",
+      "equityEUR": 412.83,
+      "priceEUR": 39333.9
     }
   ],
-  "lastRun": "2026-12-05T03:19:02.244Z"
+  "lastRun": "2026-12-05T12:24:31.252Z"
 }
