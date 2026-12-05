@@ -5,25 +5,25 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 176.71,
-  "equityEUR": 300.86,
+  "balanceEUR": 277.57,
+  "equityEUR": 370.09,
   "stopped": false,
   "openPositions": [
     {
-      "id": "1fcdddcc-b7ec-436b-a0a8-481d9ad55b0e",
+      "id": "ef8888fb-aff6-4173-8993-b7c5c5195830",
       "side": "SHORT",
-      "entryPrice": 47867.9,
-      "entryTime": "2026-12-04T04:13:25.633Z",
-      "sizeEUR": 58.91,
-      "notionalEUR": 883.65,
+      "entryPrice": 40583.8,
+      "entryTime": "2026-12-05T03:19:02.244Z",
+      "sizeEUR": 92.52,
+      "notionalEUR": 1387.8,
       "leverage": 15,
-      "qtyBTC": 0.01846018,
-      "sl": 49781.48,
-      "tp": 44040.75,
-      "slPct": 4,
-      "tpPct": 8,
-      "signalScore": -3,
-      "signalStrength": 0.38,
+      "qtyBTC": 0.03419591,
+      "sl": 42951.29,
+      "tp": 35848.81,
+      "slPct": 5.83,
+      "tpPct": 11.67,
+      "signalScore": -4,
+      "signalStrength": 0.5,
       "status": "OPEN"
     }
   ],
@@ -1243,30 +1243,56 @@
       "pnlPct": -13.59,
       "reason": "LIQUIDATION",
       "status": "CLOSED"
+    },
+    {
+      "id": "1fcdddcc-b7ec-436b-a0a8-481d9ad55b0e",
+      "side": "SHORT",
+      "entryPrice": 47867.9,
+      "entryTime": "2026-12-04T04:13:25.633Z",
+      "exitPrice": 40583.8,
+      "exitTime": "2026-12-05T03:19:02.244Z",
+      "sizeEUR": 58.91,
+      "notionalEUR": 883.65,
+      "leverage": 15,
+      "qtyBTC": 0.01846018,
+      "pnlEUR": 134.47,
+      "pnlPct": 15.22,
+      "reason": "TP",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 48156.39170297333,
+    "price": 43901.93321065783,
     "direction": "SHORT",
-    "score": -3.45,
-    "strength": 0.43,
-    "atr14": 1821.0290439765954,
+    "score": -4,
+    "strength": 0.5,
+    "atr14": 2134.2174630912154,
     "indicators": {
-      "ema20": 50662.875381157355,
-      "ema50": 52991.30889953735,
-      "rsi14": 25.857809938633324,
-      "macdHist": -158.3546299755094,
-      "bbUpper": 53056.503202592176,
-      "bbMid": 50725.404297858135,
-      "bbLower": 48394.305393124094
+      "ema20": 48186.66359028431,
+      "ema50": 51441.150173256196,
+      "rsi14": 19.71251419426106,
+      "macdHist": -569.6370319235004,
+      "bbUpper": 54515.12231710929,
+      "bbMid": 48927.02739785843,
+      "bbLower": 43338.93247860757
     },
     "fearGreed": {
-      "value": 6,
+      "value": 9,
       "classification": "Extreme Fear",
-      "timestamp": 1796342400000
+      "timestamp": 1796428800000
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
       {
         "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
         "source": "CoinDesk",
@@ -1288,45 +1314,35 @@
         "itemScore": -2
       },
       {
-        "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+        "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
         "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-        "source": "Cointelegraph",
         "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=50663 vs EMA50=52991",
+        "detail": "EMA20=48187 vs EMA50=51441",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "25.9",
+        "detail": "19.7",
         "points": 1.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-158.4",
-        "points": -1.95
+        "detail": "-569.6",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 48156 vs [48394, 53057]",
-        "points": 1
+        "detail": "prix 43902 vs [43339, 54515]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "6 (Extreme Fear)",
+        "detail": "9 (Extreme Fear)",
         "points": 1
       },
       {
@@ -1335,10 +1351,10 @@
         "points": -3
       }
     ],
-    "computedAt": "2026-12-04T21:47:28.158Z",
-    "priceUSD": 48000,
-    "priceEUR": 44333.7,
-    "change24h": -9.023193399632676
+    "computedAt": "2026-12-05T03:19:02.239Z",
+    "priceUSD": 43889,
+    "priceEUR": 40583.8,
+    "change24h": -3.3977729696892265
   },
   "history": [
     {
@@ -9570,7 +9586,12 @@
       "t": "2026-12-04T21:47:28.161Z",
       "equityEUR": 300.86,
       "priceEUR": 44333.7
+    },
+    {
+      "t": "2026-12-05T03:19:02.244Z",
+      "equityEUR": 370.09,
+      "priceEUR": 40583.8
     }
   ],
-  "lastRun": "2026-12-04T21:47:28.161Z"
+  "lastRun": "2026-12-05T03:19:02.244Z"
 }
