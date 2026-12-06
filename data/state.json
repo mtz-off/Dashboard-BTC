@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 277.57,
-  "equityEUR": 332.95,
+  "equityEUR": 297.09,
   "stopped": false,
   "openPositions": [
     {
@@ -1262,19 +1262,19 @@
     }
   ],
   "lastSignal": {
-    "price": 44864.37857544659,
+    "price": 46021.28772731353,
     "direction": "SHORT",
-    "score": -2.55,
-    "strength": 0.32,
-    "atr14": 2052.2692111662686,
+    "score": -1.33,
+    "strength": 0.17,
+    "atr14": 2039.7849935442584,
     "indicators": {
-      "ema20": 44014.68536300856,
-      "ema50": 45868.807851708036,
-      "rsi14": 55.289380895528595,
-      "macdHist": 329.9406288892653,
-      "bbUpper": 44839.88834850953,
-      "bbMid": 43628.27313141157,
-      "bbLower": 42416.65791431362
+      "ema20": 45202.872110747834,
+      "ema50": 45944.15817579215,
+      "rsi14": 58.11564994978701,
+      "macdHist": 286.28291787100306,
+      "bbUpper": 47196.92717947104,
+      "bbMid": 44764.51328402789,
+      "bbLower": 42332.09938858474
     },
     "fearGreed": {
       "value": 8,
@@ -1284,7 +1284,12 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
         "source": "CoinDesk",
         "itemScore": 1
       },
@@ -1317,33 +1322,28 @@
         "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
         "source": "CoinDesk",
         "itemScore": -2
-      },
-      {
-        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
-        "source": "Decrypt",
-        "itemScore": -2
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=44015 vs EMA50=45869",
+        "detail": "EMA20=45203 vs EMA50=45944",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "55.3",
+        "detail": "58.1",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "329.9",
-        "points": 1.95
+        "detail": "286.3",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 44864 vs [42417, 44840]",
-        "points": -1
+        "detail": "prix 46021 vs [42332, 47197]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1352,14 +1352,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -12",
-        "points": -3
+        "detail": "23 articles pertinents, score brut -7",
+        "points": -2.33
       }
     ],
-    "computedAt": "2026-12-06T10:20:19.261Z",
-    "priceUSD": 44882,
-    "priceEUR": 41669.8,
-    "change24h": 4.3093070061680985
+    "computedAt": "2026-12-06T18:48:29.328Z",
+    "priceUSD": 46073.2,
+    "priceEUR": 42718.5,
+    "change24h": 7.077749733892958
   },
   "history": [
     {
@@ -9616,7 +9616,12 @@
       "t": "2026-12-06T10:20:19.264Z",
       "equityEUR": 332.95,
       "priceEUR": 41669.8
+    },
+    {
+      "t": "2026-12-06T18:48:29.331Z",
+      "equityEUR": 297.09,
+      "priceEUR": 42718.5
     }
   ],
-  "lastRun": "2026-12-06T10:20:19.264Z"
+  "lastRun": "2026-12-06T18:48:29.331Z"
 }
