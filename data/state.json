@@ -5,8 +5,8 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 208.18,
-  "equityEUR": 277.57,
+  "balanceEUR": 156.13,
+  "equityEUR": 258.92,
   "stopped": false,
   "openPositions": [
     {
@@ -24,6 +24,23 @@
       "tpPct": 9.1,
       "signalScore": 2.45,
       "signalStrength": 0.31,
+      "status": "OPEN"
+    },
+    {
+      "id": "dae9c5ec-d778-4244-962b-88502cb4695b",
+      "side": "SHORT",
+      "entryPrice": 43891.1,
+      "entryTime": "2026-12-07T23:08:03.111Z",
+      "sizeEUR": 52.05,
+      "notionalEUR": 780.75,
+      "leverage": 15,
+      "qtyBTC": 0.01778834,
+      "sl": 45830.8,
+      "tp": 40011.71,
+      "slPct": 4.42,
+      "tpPct": 8.84,
+      "signalScore": -1.45,
+      "signalStrength": 0.18,
       "status": "OPEN"
     }
   ],
@@ -1278,19 +1295,19 @@
     }
   ],
   "lastSignal": {
-    "price": 48525.38132069614,
-    "direction": "LONG",
-    "score": 2.45,
-    "strength": 0.31,
-    "atr14": 1840.4093991339244,
+    "price": 47625.96894936605,
+    "direction": "SHORT",
+    "score": -1.45,
+    "strength": 0.18,
+    "atr14": 1753.960930900624,
     "indicators": {
-      "ema20": 46817.19522026716,
-      "ema50": 46473.51560841002,
-      "rsi14": 69.4590135587905,
-      "macdHist": 144.524008850139,
-      "bbUpper": 48343.532221460446,
-      "bbMid": 46821.86269126177,
-      "bbLower": 45300.19316106309
+      "ema20": 47326.58381310381,
+      "ema50": 46908.98132796772,
+      "rsi14": 56.785416760888225,
+      "macdHist": -52.094987019235475,
+      "bbUpper": 48498.94518136628,
+      "bbMid": 47554.731358032535,
+      "bbLower": 46610.51753469879
     },
     "fearGreed": {
       "value": 6,
@@ -1300,66 +1317,66 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+        "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
         "source": "Cointelegraph",
         "itemScore": -1
       },
       {
-        "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+        "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
         "source": "CoinDesk",
+        "itemScore": -2
+      },
+      {
+        "title": "Strategy Buys $24M in Bitcoin, Says the &#39;Fear Is Louder Than the Threat&#39;",
+        "source": "Decrypt",
         "itemScore": -1
       },
       {
-        "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+        "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
         "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-        "source": "CoinDesk",
-        "itemScore": 1
-      },
-      {
-        "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-        "source": "Cointelegraph",
         "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46817 vs EMA50=46474",
+        "detail": "EMA20=47327 vs EMA50=46909",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "69.5",
+        "detail": "56.8",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "144.5",
-        "points": 1.95
+        "detail": "-52.1",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 48525 vs [45300, 48344]",
-        "points": -1
+        "detail": "prix 47626 vs [46611, 48499]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1368,14 +1385,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "19 articles pertinents, score brut -6",
-        "points": -2
+        "detail": "30 articles pertinents, score brut -9",
+        "points": -3
       }
     ],
-    "computedAt": "2026-12-07T09:24:05.375Z",
-    "priceUSD": 48488.4,
-    "priceEUR": 44691.8,
-    "change24h": 4.532852726480945
+    "computedAt": "2026-12-07T23:08:03.108Z",
+    "priceUSD": 47671.5,
+    "priceEUR": 43891.1,
+    "change24h": 2.7717534245394
   },
   "history": [
     {
@@ -9647,7 +9664,12 @@
       "t": "2026-12-07T09:24:05.379Z",
       "equityEUR": 277.57,
       "priceEUR": 44691.8
+    },
+    {
+      "t": "2026-12-07T23:08:03.111Z",
+      "equityEUR": 258.92,
+      "priceEUR": 43891.1
     }
   ],
-  "lastRun": "2026-12-07T09:24:05.379Z"
+  "lastRun": "2026-12-07T23:08:03.111Z"
 }
