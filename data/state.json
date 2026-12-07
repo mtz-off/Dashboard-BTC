@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 277.57,
-  "equityEUR": 297.09,
+  "equityEUR": 289.62,
   "stopped": false,
   "openPositions": [
     {
@@ -1262,24 +1262,24 @@
     }
   ],
   "lastSignal": {
-    "price": 46021.28772731353,
-    "direction": "SHORT",
-    "score": -1.33,
-    "strength": 0.17,
-    "atr14": 2039.7849935442584,
+    "price": 46553.849625481314,
+    "direction": "LONG",
+    "score": 0,
+    "strength": 0,
+    "atr14": 1911.682365158018,
     "indicators": {
-      "ema20": 45202.872110747834,
-      "ema50": 45944.15817579215,
-      "rsi14": 58.11564994978701,
-      "macdHist": 286.28291787100306,
-      "bbUpper": 47196.92717947104,
-      "bbMid": 44764.51328402789,
-      "bbLower": 42332.09938858474
+      "ema20": 45754.495047023374,
+      "ema50": 46048.84054164857,
+      "rsi14": 58.87856608615221,
+      "macdHist": 66.01247083832976,
+      "bbUpper": 47755.63246314224,
+      "bbMid": 45625.00225320324,
+      "bbLower": 43494.37204326424
     },
     "fearGreed": {
-      "value": 8,
+      "value": 6,
       "classification": "Extreme Fear",
-      "timestamp": 1796515200000
+      "timestamp": 1796601600000
     },
     "fundingRate": null,
     "newsHighlights": [
@@ -1307,59 +1307,44 @@
         "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-        "source": "CoinDesk",
-        "itemScore": -2
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=45203 vs EMA50=45944",
+        "detail": "EMA20=45754 vs EMA50=46049",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "58.1",
+        "detail": "58.9",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "286.3",
+        "detail": "66.0",
         "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46021 vs [42332, 47197]",
+        "detail": "prix 46554 vs [43494, 47756]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "8 (Extreme Fear)",
+        "detail": "6 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "23 articles pertinents, score brut -7",
-        "points": -2.33
+        "detail": "17 articles pertinents, score brut -3",
+        "points": -1
       }
     ],
-    "computedAt": "2026-12-06T18:48:29.328Z",
-    "priceUSD": 46073.2,
-    "priceEUR": 42718.5,
-    "change24h": 7.077749733892958
+    "computedAt": "2026-12-07T00:54:32.318Z",
+    "priceUSD": 46428.6,
+    "priceEUR": 42936.9,
+    "change24h": 0.09226961699484677
   },
   "history": [
     {
@@ -9621,7 +9606,12 @@
       "t": "2026-12-06T18:48:29.331Z",
       "equityEUR": 297.09,
       "priceEUR": 42718.5
+    },
+    {
+      "t": "2026-12-07T00:54:32.320Z",
+      "equityEUR": 289.62,
+      "priceEUR": 42936.9
     }
   ],
-  "lastRun": "2026-12-06T18:48:29.331Z"
+  "lastRun": "2026-12-07T00:54:32.320Z"
 }
