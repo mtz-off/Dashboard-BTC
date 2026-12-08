@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 156.13,
-  "equityEUR": 258.92,
+  "equityEUR": 258.23,
   "stopped": false,
   "openPositions": [
     {
@@ -1295,27 +1295,42 @@
     }
   ],
   "lastSignal": {
-    "price": 47625.96894936605,
+    "price": 47607.31255860155,
     "direction": "SHORT",
-    "score": -1.45,
-    "strength": 0.18,
-    "atr14": 1753.960930900624,
+    "score": -1,
+    "strength": 0.13,
+    "atr14": 1558.5269883860844,
     "indicators": {
-      "ema20": 47326.58381310381,
-      "ema50": 46908.98132796772,
-      "rsi14": 56.785416760888225,
-      "macdHist": -52.094987019235475,
-      "bbUpper": 48498.94518136628,
-      "bbMid": 47554.731358032535,
-      "bbLower": 46610.51753469879
+      "ema20": 47287.3259840438,
+      "ema50": 46991.23238811767,
+      "rsi14": 56.99979971031179,
+      "macdHist": -26.972087730560702,
+      "bbUpper": 48034.665705086874,
+      "bbMid": 47272.535667880264,
+      "bbLower": 46510.40563067365
     },
     "fearGreed": {
-      "value": 6,
+      "value": 7,
       "classification": "Extreme Fear",
-      "timestamp": 1796601600000
+      "timestamp": 1796688000000
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
+      {
+        "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
       {
         "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
         "source": "Decrypt",
@@ -1340,59 +1355,44 @@
         "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-        "source": "CoinDesk",
-        "itemScore": -2
-      },
-      {
-        "title": "Strategy Buys $24M in Bitcoin, Says the &#39;Fear Is Louder Than the Threat&#39;",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47327 vs EMA50=46909",
+        "detail": "EMA20=47287 vs EMA50=46991",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "56.8",
+        "detail": "57.0",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-52.1",
-        "points": -1.95
+        "detail": "-27.0",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47626 vs [46611, 48499]",
+        "detail": "prix 47607 vs [46510, 48035]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "6 (Extreme Fear)",
+        "detail": "7 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -9",
+        "detail": "30 articles pertinents, score brut -10",
         "points": -3
       }
     ],
-    "computedAt": "2026-12-07T23:08:03.108Z",
-    "priceUSD": 47671.5,
-    "priceEUR": 43891.1,
-    "change24h": 2.7717534245394
+    "computedAt": "2026-12-08T08:11:04.128Z",
+    "priceUSD": 47514,
+    "priceEUR": 43766,
+    "change24h": 0.24050632911392406
   },
   "history": [
     {
@@ -9669,7 +9669,12 @@
       "t": "2026-12-07T23:08:03.111Z",
       "equityEUR": 258.92,
       "priceEUR": 43891.1
+    },
+    {
+      "t": "2026-12-08T08:11:04.133Z",
+      "equityEUR": 258.23,
+      "priceEUR": 43766
     }
   ],
-  "lastRun": "2026-12-07T23:08:03.111Z"
+  "lastRun": "2026-12-08T08:11:04.133Z"
 }
