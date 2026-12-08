@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 156.13,
-  "equityEUR": 258.23,
+  "equityEUR": 258.74,
   "stopped": false,
   "openPositions": [
     {
@@ -1295,19 +1295,19 @@
     }
   ],
   "lastSignal": {
-    "price": 47607.31255860155,
-    "direction": "SHORT",
-    "score": -1,
-    "strength": 0.13,
-    "atr14": 1558.5269883860844,
+    "price": 47677.994400679185,
+    "direction": "LONG",
+    "score": 3.45,
+    "strength": 0.43,
+    "atr14": 1517.5220493669192,
     "indicators": {
-      "ema20": 47287.3259840438,
-      "ema50": 46991.23238811767,
-      "rsi14": 56.99979971031179,
-      "macdHist": -26.972087730560702,
-      "bbUpper": 48034.665705086874,
-      "bbMid": 47272.535667880264,
-      "bbLower": 46510.40563067365
+      "ema20": 47286.026984272845,
+      "ema50": 47115.524501547116,
+      "rsi14": 56.08074722005018,
+      "macdHist": 8.873129469250195,
+      "bbUpper": 48212.945417968025,
+      "bbMid": 47288.99942498585,
+      "bbLower": 46365.053432003675
     },
     "fearGreed": {
       "value": 7,
@@ -1317,6 +1317,36 @@
     "fundingRate": null,
     "newsHighlights": [
       {
+        "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+        "source": "CoinDesk",
+        "itemScore": -2
+      },
+      {
+        "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
+      {
+        "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
         "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
         "source": "Cointelegraph",
         "itemScore": 1
@@ -1325,57 +1355,27 @@
         "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47287 vs EMA50=46991",
+        "detail": "EMA20=47286 vs EMA50=47116",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "57.0",
+        "detail": "56.1",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-27.0",
-        "points": -1.5
+        "detail": "8.9",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47607 vs [46510, 48035]",
+        "detail": "prix 47678 vs [46365, 48213]",
         "points": 0
       },
       {
@@ -1385,14 +1385,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -10",
-        "points": -3
+        "detail": "30 articles pertinents, score brut -6",
+        "points": -2
       }
     ],
-    "computedAt": "2026-12-08T08:11:04.128Z",
-    "priceUSD": 47514,
-    "priceEUR": 43766,
-    "change24h": 0.24050632911392406
+    "computedAt": "2026-12-08T20:27:27.635Z",
+    "priceUSD": 47637.7,
+    "priceEUR": 43857.2,
+    "change24h": 0.501476793248939
   },
   "history": [
     {
@@ -9674,7 +9674,12 @@
       "t": "2026-12-08T08:11:04.133Z",
       "equityEUR": 258.23,
       "priceEUR": 43766
+    },
+    {
+      "t": "2026-12-08T20:27:27.638Z",
+      "equityEUR": 258.74,
+      "priceEUR": 43857.2
     }
   ],
-  "lastRun": "2026-12-08T08:11:04.133Z"
+  "lastRun": "2026-12-08T20:27:27.638Z"
 }
