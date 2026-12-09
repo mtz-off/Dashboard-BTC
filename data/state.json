@@ -5,8 +5,8 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 156.13,
-  "equityEUR": 258.16,
+  "balanceEUR": 158.36907819580728,
+  "equityEUR": 274.33,
   "stopped": false,
   "openPositions": [
     {
@@ -24,23 +24,6 @@
       "tpPct": 9.1,
       "signalScore": 2.45,
       "signalStrength": 0.31,
-      "status": "OPEN"
-    },
-    {
-      "id": "dae9c5ec-d778-4244-962b-88502cb4695b",
-      "side": "SHORT",
-      "entryPrice": 43891.1,
-      "entryTime": "2026-12-07T23:08:03.111Z",
-      "sizeEUR": 52.05,
-      "notionalEUR": 780.75,
-      "leverage": 15,
-      "qtyBTC": 0.01778834,
-      "sl": 45830.8,
-      "tp": 40011.71,
-      "slPct": 4.42,
-      "tpPct": 8.84,
-      "signalScore": -1.45,
-      "signalStrength": 0.18,
       "status": "OPEN"
     }
   ],
@@ -1292,22 +1275,38 @@
       "pnlPct": -10.12,
       "reason": "LIQUIDATION",
       "status": "CLOSED"
+    },
+    {
+      "id": "dae9c5ec-d778-4244-962b-88502cb4695b",
+      "side": "SHORT",
+      "entryPrice": 43891.1,
+      "entryTime": "2026-12-07T23:08:03.111Z",
+      "exitPrice": 46691.3,
+      "exitTime": "2026-12-09T18:43:43.201Z",
+      "sizeEUR": 52.05,
+      "notionalEUR": 780.75,
+      "leverage": 15,
+      "qtyBTC": 0.01778834,
+      "pnlEUR": -49.81,
+      "pnlPct": -6.38,
+      "reason": "LIQUIDATION",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 47527.15871270123,
+    "price": 50746.94380622684,
     "direction": "LONG",
-    "score": 3.62,
-    "strength": 0.45,
-    "atr14": 1413.9038956718493,
+    "score": 1.67,
+    "strength": 0.21,
+    "atr14": 1430.323667027327,
     "indicators": {
-      "ema20": 47341.88265582494,
-      "ema50": 47188.45895891403,
-      "rsi14": 53.10489663224839,
-      "macdHist": 8.233576586875088,
-      "bbUpper": 48155.04457624917,
-      "bbMid": 47316.017611818956,
-      "bbLower": 46476.99064738874
+      "ema20": 49130.24032700605,
+      "ema50": 48158.26558817879,
+      "rsi14": 76.51433050886813,
+      "macdHist": 258.9568116945683,
+      "bbUpper": 51348.660523146,
+      "bbMid": 48700.32950379517,
+      "bbLower": 46051.99848444434
     },
     "fearGreed": {
       "value": 5,
@@ -1317,50 +1316,55 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+        "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
+      {
+        "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Live updates: Bitcoin climbs above $50,000 ahead of Fed rate hike",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Binance Hack Pushed Crypto &#39;Up the Agenda,&#39; Says Global Watchdog FATF",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
         "source": "Cointelegraph",
         "itemScore": -1
       },
       {
-        "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-        "source": "CoinDesk",
-        "itemScore": -2
-      },
-      {
-        "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
-        "source": "CoinDesk",
-        "itemScore": 1
-      },
-      {
-        "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
-        "source": "CoinDesk",
+        "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+        "source": "Cointelegraph",
         "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47342 vs EMA50=47188",
+        "detail": "EMA20=49130 vs EMA50=48158",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "53.1",
-        "points": 0
+        "detail": "76.5",
+        "points": -1.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "8.2",
-        "points": 1.95
+        "detail": "259.0",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47527 vs [46477, 48155]",
+        "detail": "prix 50747 vs [46052, 51349]",
         "points": 0
       },
       {
@@ -1374,10 +1378,10 @@
         "points": -1.33
       }
     ],
-    "computedAt": "2026-12-09T04:57:22.065Z",
-    "priceUSD": 47494.1,
-    "priceEUR": 43752.4,
-    "change24h": 0.4235227450532535
+    "computedAt": "2026-12-09T18:43:43.199Z",
+    "priceUSD": 50714.8,
+    "priceEUR": 46691.3,
+    "change24h": 7.233506294694019
   },
   "history": [
     {
@@ -9669,7 +9673,12 @@
       "t": "2026-12-09T04:57:22.068Z",
       "equityEUR": 258.16,
       "priceEUR": 43752.4
+    },
+    {
+      "t": "2026-12-09T18:43:43.201Z",
+      "equityEUR": 274.33,
+      "priceEUR": 46691.3
     }
   ],
-  "lastRun": "2026-12-09T04:57:22.068Z"
+  "lastRun": "2026-12-09T18:43:43.201Z"
 }
