@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 156.13,
-  "equityEUR": 258.74,
+  "equityEUR": 258.16,
   "stopped": false,
   "openPositions": [
     {
@@ -1295,24 +1295,24 @@
     }
   ],
   "lastSignal": {
-    "price": 47677.994400679185,
+    "price": 47527.15871270123,
     "direction": "LONG",
-    "score": 3.45,
-    "strength": 0.43,
-    "atr14": 1517.5220493669192,
+    "score": 3.62,
+    "strength": 0.45,
+    "atr14": 1413.9038956718493,
     "indicators": {
-      "ema20": 47286.026984272845,
-      "ema50": 47115.524501547116,
-      "rsi14": 56.08074722005018,
-      "macdHist": 8.873129469250195,
-      "bbUpper": 48212.945417968025,
-      "bbMid": 47288.99942498585,
-      "bbLower": 46365.053432003675
+      "ema20": 47341.88265582494,
+      "ema50": 47188.45895891403,
+      "rsi14": 53.10489663224839,
+      "macdHist": 8.233576586875088,
+      "bbUpper": 48155.04457624917,
+      "bbMid": 47316.017611818956,
+      "bbLower": 46476.99064738874
     },
     "fearGreed": {
-      "value": 7,
+      "value": 5,
       "classification": "Extreme Fear",
-      "timestamp": 1796688000000
+      "timestamp": 1796774400000
     },
     "fundingRate": null,
     "newsHighlights": [
@@ -1340,59 +1340,44 @@
         "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-        "source": "Cointelegraph",
-        "itemScore": 1
-      },
-      {
-        "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47286 vs EMA50=47116",
+        "detail": "EMA20=47342 vs EMA50=47188",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "56.1",
-        "points": 0.5
+        "detail": "53.1",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "8.9",
+        "detail": "8.2",
         "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47678 vs [46365, 48213]",
+        "detail": "prix 47527 vs [46477, 48155]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "7 (Extreme Fear)",
+        "detail": "5 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -6",
-        "points": -2
+        "detail": "30 articles pertinents, score brut -4",
+        "points": -1.33
       }
     ],
-    "computedAt": "2026-12-08T20:27:27.635Z",
-    "priceUSD": 47637.7,
-    "priceEUR": 43857.2,
-    "change24h": 0.501476793248939
+    "computedAt": "2026-12-09T04:57:22.065Z",
+    "priceUSD": 47494.1,
+    "priceEUR": 43752.4,
+    "change24h": 0.4235227450532535
   },
   "history": [
     {
@@ -9679,7 +9664,12 @@
       "t": "2026-12-08T20:27:27.638Z",
       "equityEUR": 258.74,
       "priceEUR": 43857.2
+    },
+    {
+      "t": "2026-12-09T04:57:22.068Z",
+      "equityEUR": 258.16,
+      "priceEUR": 43752.4
     }
   ],
-  "lastRun": "2026-12-08T20:27:27.638Z"
+  "lastRun": "2026-12-09T04:57:22.068Z"
 }
