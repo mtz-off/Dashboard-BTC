@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 118.78,
-  "equityEUR": 211.24,
+  "equityEUR": 205.3,
   "stopped": false,
   "openPositions": [
     {
@@ -1311,19 +1311,19 @@
     }
   ],
   "lastSignal": {
-    "price": 47332.14451679024,
+    "price": 46759.489424797495,
     "direction": "SHORT",
-    "score": -3.67,
-    "strength": 0.46,
-    "atr14": 1267.9640212004306,
+    "score": -0.05,
+    "strength": 0.01,
+    "atr14": 1184.1404730205509,
     "indicators": {
-      "ema20": 47743.53997121187,
-      "ema50": 48076.11835568108,
-      "rsi14": 40.72703870976361,
-      "macdHist": -48.045064414710225,
-      "bbUpper": 48793.15998617089,
-      "bbMid": 47732.55776196242,
-      "bbLower": 46671.955537753944
+      "ema20": 46835.31512818522,
+      "ema50": 47392.567987329916,
+      "rsi14": 46.70332495213685,
+      "macdHist": 52.583156816864175,
+      "bbUpper": 47456.130256253404,
+      "bbMid": 46744.51779537076,
+      "bbLower": 46032.90533448812
     },
     "fearGreed": {
       "value": 5,
@@ -1333,45 +1333,65 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "source": "Cointelegraph",
+        "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+        "source": "CoinDesk",
         "itemScore": 1
       },
       {
-        "title": "US regulators push ahead with crypto rules before Democrats take control",
+        "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Reports of bitcoin's death have always been greatly exaggerated",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
+      {
+        "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
         "source": "Cointelegraph",
         "itemScore": -1
       },
       {
-        "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
+        "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
         "source": "CoinDesk",
         "itemScore": -1
       },
       {
-        "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
-        "source": "CoinDesk",
-        "itemScore": -1
+        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+        "source": "Cointelegraph",
+        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47744 vs EMA50=48076",
+        "detail": "EMA20=46835 vs EMA50=47393",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "40.7",
-        "points": -0.5
+        "detail": "46.7",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-48.0",
-        "points": -1.5
+        "detail": "52.6",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47332 vs [46672, 48793]",
+        "detail": "prix 46759 vs [46033, 47456]",
         "points": 0
       },
       {
@@ -1381,14 +1401,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "30 articles pertinents, score brut -3",
+        "points": -1
       }
     ],
-    "computedAt": "2026-12-11T01:03:25.671Z",
-    "priceUSD": 47355.5,
-    "priceEUR": 43982.4,
-    "change24h": 1.020756447724897
+    "computedAt": "2026-12-11T16:22:21.230Z",
+    "priceUSD": 46791.5,
+    "priceEUR": 43375.8,
+    "change24h": -0.1823922179320349
   },
   "history": [
     {
@@ -9695,7 +9715,12 @@
       "t": "2026-12-11T01:03:25.673Z",
       "equityEUR": 211.24,
       "priceEUR": 43982.4
+    },
+    {
+      "t": "2026-12-11T16:22:21.232Z",
+      "equityEUR": 205.3,
+      "priceEUR": 43375.8
     }
   ],
-  "lastRun": "2026-12-11T01:03:25.673Z"
+  "lastRun": "2026-12-11T16:22:21.232Z"
 }
