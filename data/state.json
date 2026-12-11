@@ -5,8 +5,8 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 158.36907819580728,
-  "equityEUR": 226.18,
+  "balanceEUR": 118.78,
+  "equityEUR": 211.24,
   "stopped": false,
   "openPositions": [
     {
@@ -24,6 +24,23 @@
       "tpPct": 9.1,
       "signalScore": 2.45,
       "signalStrength": 0.31,
+      "status": "OPEN"
+    },
+    {
+      "id": "62b22514-436b-4e85-9f65-73f12a254deb",
+      "side": "SHORT",
+      "entryPrice": 43982.4,
+      "entryTime": "2026-12-11T01:03:25.673Z",
+      "sizeEUR": 39.59,
+      "notionalEUR": 593.85,
+      "leverage": 15,
+      "qtyBTC": 0.01350199,
+      "sl": 45396.27,
+      "tp": 41154.65,
+      "slPct": 3.21,
+      "tpPct": 6.43,
+      "signalScore": -3.67,
+      "signalStrength": 0.46,
       "status": "OPEN"
     }
   ],
@@ -1294,72 +1311,67 @@
     }
   ],
   "lastSignal": {
-    "price": 48532.97121285018,
+    "price": 47332.14451679024,
     "direction": "SHORT",
-    "score": -0.45,
-    "strength": 0.06,
-    "atr14": 1456.564156274033,
+    "score": -3.67,
+    "strength": 0.46,
+    "atr14": 1267.9640212004306,
     "indicators": {
-      "ema20": 49171.25840198698,
-      "ema50": 48628.148684810476,
-      "rsi14": 42.51068835870371,
-      "macdHist": -258.0217751068535,
-      "bbUpper": 51309.187724613694,
-      "bbMid": 49744.33169066978,
-      "bbLower": 48179.47565672587
+      "ema20": 47743.53997121187,
+      "ema50": 48076.11835568108,
+      "rsi14": 40.72703870976361,
+      "macdHist": -48.045064414710225,
+      "bbUpper": 48793.15998617089,
+      "bbMid": 47732.55776196242,
+      "bbLower": 46671.955537753944
     },
     "fearGreed": {
       "value": 5,
       "classification": "Extreme Fear",
-      "timestamp": 1796860800000
+      "timestamp": 1796947200000
     },
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Crypto exchanges want to replace your bank. They’re building competing ‘super apps’ in 2027",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
         "source": "Cointelegraph",
         "itemScore": 1
       },
       {
-        "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-        "source": "Decrypt",
+        "title": "US regulators push ahead with crypto rules before Democrats take control",
+        "source": "Cointelegraph",
         "itemScore": -1
       },
       {
-        "title": "Binance Hack Pushed Crypto &#39;Up the Agenda,&#39; Says Global Watchdog FATF",
-        "source": "Decrypt",
+        "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
+        "source": "CoinDesk",
         "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49171 vs EMA50=48628",
-        "points": 2
+        "detail": "EMA20=47744 vs EMA50=48076",
+        "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "42.5",
+        "detail": "40.7",
         "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-258.0",
-        "points": -1.95
+        "detail": "-48.0",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 48533 vs [48179, 51309]",
+        "detail": "prix 47332 vs [46672, 48793]",
         "points": 0
       },
       {
@@ -1369,14 +1381,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -3",
-        "points": -1
+        "detail": "30 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-12-10T07:55:23.188Z",
-    "priceUSD": 48494.1,
-    "priceEUR": 44623.9,
-    "change24h": -3.835163331555224
+    "computedAt": "2026-12-11T01:03:25.671Z",
+    "priceUSD": 47355.5,
+    "priceEUR": 43982.4,
+    "change24h": 1.020756447724897
   },
   "history": [
     {
@@ -9678,7 +9690,12 @@
       "t": "2026-12-10T07:55:23.191Z",
       "equityEUR": 226.18,
       "priceEUR": 44623.9
+    },
+    {
+      "t": "2026-12-11T01:03:25.673Z",
+      "equityEUR": 211.24,
+      "priceEUR": 43982.4
     }
   ],
-  "lastRun": "2026-12-10T07:55:23.191Z"
+  "lastRun": "2026-12-11T01:03:25.673Z"
 }
