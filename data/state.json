@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 118.78,
-  "equityEUR": 205.3,
+  "equityEUR": 211.72,
   "stopped": false,
   "openPositions": [
     {
@@ -1311,27 +1311,32 @@
     }
   ],
   "lastSignal": {
-    "price": 46759.489424797495,
-    "direction": "SHORT",
-    "score": -0.05,
-    "strength": 0.01,
-    "atr14": 1184.1404730205509,
+    "price": 47428.08545563455,
+    "direction": "LONG",
+    "score": 0.33,
+    "strength": 0.04,
+    "atr14": 1006.6188523483958,
     "indicators": {
-      "ema20": 46835.31512818522,
-      "ema50": 47392.567987329916,
-      "rsi14": 46.70332495213685,
-      "macdHist": 52.583156816864175,
-      "bbUpper": 47456.130256253404,
-      "bbMid": 46744.51779537076,
-      "bbLower": 46032.90533448812
+      "ema20": 47151.412560874545,
+      "ema50": 47289.48619137541,
+      "rsi14": 55.72146867162192,
+      "macdHist": 109.84267930279093,
+      "bbUpper": 47882.74293315961,
+      "bbMid": 46952.524502297165,
+      "bbLower": 46022.30607143472
     },
     "fearGreed": {
-      "value": 5,
+      "value": 7,
       "classification": "Extreme Fear",
-      "timestamp": 1796947200000
+      "timestamp": 1797033600000
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
       {
         "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
         "source": "CoinDesk",
@@ -1366,49 +1371,44 @@
         "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "source": "Cointelegraph",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46835 vs EMA50=47393",
+        "detail": "EMA20=47151 vs EMA50=47289",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "46.7",
-        "points": 0
+        "detail": "55.7",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "52.6",
-        "points": 1.95
+        "detail": "109.8",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46759 vs [46033, 47456]",
+        "detail": "prix 47428 vs [46022, 47883]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "5 (Extreme Fear)",
+        "detail": "7 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -3",
-        "points": -1
+        "detail": "30 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-12-11T16:22:21.230Z",
-    "priceUSD": 46791.5,
-    "priceEUR": 43375.8,
-    "change24h": -0.1823922179320349
+    "computedAt": "2026-12-12T08:19:53.947Z",
+    "priceUSD": 47425.9,
+    "priceEUR": 44031.4,
+    "change24h": 1.0508664534535714
   },
   "history": [
     {
@@ -9720,7 +9720,12 @@
       "t": "2026-12-11T16:22:21.232Z",
       "equityEUR": 205.3,
       "priceEUR": 43375.8
+    },
+    {
+      "t": "2026-12-12T08:19:53.949Z",
+      "equityEUR": 211.72,
+      "priceEUR": 44031.4
     }
   ],
-  "lastRun": "2026-12-11T16:22:21.232Z"
+  "lastRun": "2026-12-12T08:19:53.949Z"
 }
