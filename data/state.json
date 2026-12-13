@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 118.78,
-  "equityEUR": 214.23,
+  "equityEUR": 216.05,
   "stopped": false,
   "openPositions": [
     {
@@ -1311,19 +1311,19 @@
     }
   ],
   "lastSignal": {
-    "price": 47734.888915179494,
+    "price": 47884.7202694419,
     "direction": "LONG",
-    "score": 0.38,
-    "strength": 0.05,
-    "atr14": 900.0541791176263,
+    "score": 2.17,
+    "strength": 0.27,
+    "atr14": 876.1660794798365,
     "indicators": {
-      "ema20": 47696.39993029606,
-      "ema50": 47547.083406567646,
-      "rsi14": 52.818290944411444,
-      "macdHist": -31.937990086528714,
-      "bbUpper": 48126.535092856386,
-      "bbMid": 47754.87924486735,
-      "bbLower": 47383.22339687831
+      "ema20": 47923.970364646346,
+      "ema50": 47744.862168683176,
+      "rsi14": 50.34427744157931,
+      "macdHist": -67.33051888777663,
+      "bbUpper": 48514.67721159918,
+      "bbMid": 47961.82346329394,
+      "bbLower": 47408.96971498871
     },
     "fearGreed": {
       "value": 7,
@@ -1361,37 +1361,27 @@
         "title": "Reports of bitcoin's death have always been greatly exaggerated",
         "source": "CoinDesk",
         "itemScore": 1
-      },
-      {
-        "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47696 vs EMA50=47547",
+        "detail": "EMA20=47924 vs EMA50=47745",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "52.8",
+        "detail": "50.3",
         "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-31.9",
-        "points": -1.95
+        "detail": "-67.3",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47735 vs [47383, 48127]",
+        "detail": "prix 47885 vs [47409, 48515]",
         "points": 0
       },
       {
@@ -1401,14 +1391,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "17 articles pertinents, score brut 2",
+        "points": 0.67
       }
     ],
-    "computedAt": "2026-12-13T00:23:21.714Z",
-    "priceUSD": 47709.6,
-    "priceEUR": 44287.9,
-    "change24h": 0.22456709388333324
+    "computedAt": "2026-12-13T13:42:46.892Z",
+    "priceUSD": 47916.4,
+    "priceEUR": 44474.5,
+    "change24h": 0.6589962334069378
   },
   "history": [
     {
@@ -9730,7 +9720,12 @@
       "t": "2026-12-13T00:23:21.716Z",
       "equityEUR": 214.23,
       "priceEUR": 44287.9
+    },
+    {
+      "t": "2026-12-13T13:42:46.894Z",
+      "equityEUR": 216.05,
+      "priceEUR": 44474.5
     }
   ],
-  "lastRun": "2026-12-13T00:23:21.716Z"
+  "lastRun": "2026-12-13T13:42:46.894Z"
 }
