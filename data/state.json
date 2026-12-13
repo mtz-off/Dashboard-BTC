@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 118.78,
-  "equityEUR": 211.72,
+  "equityEUR": 214.23,
   "stopped": false,
   "openPositions": [
     {
@@ -1311,27 +1311,37 @@
     }
   ],
   "lastSignal": {
-    "price": 47428.08545563455,
+    "price": 47734.888915179494,
     "direction": "LONG",
-    "score": 0.33,
-    "strength": 0.04,
-    "atr14": 1006.6188523483958,
+    "score": 0.38,
+    "strength": 0.05,
+    "atr14": 900.0541791176263,
     "indicators": {
-      "ema20": 47151.412560874545,
-      "ema50": 47289.48619137541,
-      "rsi14": 55.72146867162192,
-      "macdHist": 109.84267930279093,
-      "bbUpper": 47882.74293315961,
-      "bbMid": 46952.524502297165,
-      "bbLower": 46022.30607143472
+      "ema20": 47696.39993029606,
+      "ema50": 47547.083406567646,
+      "rsi14": 52.818290944411444,
+      "macdHist": -31.937990086528714,
+      "bbUpper": 48126.535092856386,
+      "bbMid": 47754.87924486735,
+      "bbLower": 47383.22339687831
     },
     "fearGreed": {
       "value": 7,
       "classification": "Extreme Fear",
-      "timestamp": 1797033600000
+      "timestamp": 1797120000000
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
       {
         "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
         "source": "Cointelegraph",
@@ -1361,37 +1371,27 @@
         "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47151 vs EMA50=47289",
-        "points": -2
+        "detail": "EMA20=47696 vs EMA50=47547",
+        "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "55.7",
-        "points": 0.5
+        "detail": "52.8",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "109.8",
-        "points": 1.5
+        "detail": "-31.9",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47428 vs [46022, 47883]",
+        "detail": "prix 47735 vs [47383, 48127]",
         "points": 0
       },
       {
@@ -1405,10 +1405,10 @@
         "points": -0.67
       }
     ],
-    "computedAt": "2026-12-12T08:19:53.947Z",
-    "priceUSD": 47425.9,
-    "priceEUR": 44031.4,
-    "change24h": 1.0508664534535714
+    "computedAt": "2026-12-13T00:23:21.714Z",
+    "priceUSD": 47709.6,
+    "priceEUR": 44287.9,
+    "change24h": 0.22456709388333324
   },
   "history": [
     {
@@ -9725,7 +9725,12 @@
       "t": "2026-12-12T08:19:53.949Z",
       "equityEUR": 211.72,
       "priceEUR": 44031.4
+    },
+    {
+      "t": "2026-12-13T00:23:21.716Z",
+      "equityEUR": 214.23,
+      "priceEUR": 44287.9
     }
   ],
-  "lastRun": "2026-12-12T08:19:53.949Z"
+  "lastRun": "2026-12-13T00:23:21.716Z"
 }
