@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 118.78,
-  "equityEUR": 216.05,
+  "equityEUR": 209.36,
   "stopped": false,
   "openPositions": [
     {
@@ -1311,24 +1311,24 @@
     }
   ],
   "lastSignal": {
-    "price": 47884.7202694419,
-    "direction": "LONG",
-    "score": 2.17,
-    "strength": 0.27,
-    "atr14": 876.1660794798365,
+    "price": 47212.835840590655,
+    "direction": "SHORT",
+    "score": -2.45,
+    "strength": 0.31,
+    "atr14": 808.3241721172418,
     "indicators": {
-      "ema20": 47923.970364646346,
-      "ema50": 47744.862168683176,
-      "rsi14": 50.34427744157931,
-      "macdHist": -67.33051888777663,
-      "bbUpper": 48514.67721159918,
-      "bbMid": 47961.82346329394,
-      "bbLower": 47408.96971498871
+      "ema20": 47682.618834424175,
+      "ema50": 47709.815459795165,
+      "rsi14": 39.74896306203631,
+      "macdHist": -76.50689764823157,
+      "bbUpper": 48242.10821461381,
+      "bbMid": 47734.82633506944,
+      "bbLower": 47227.54445552507
     },
     "fearGreed": {
-      "value": 7,
+      "value": 6,
       "classification": "Extreme Fear",
-      "timestamp": 1797120000000
+      "timestamp": 1797206400000
     },
     "fundingRate": null,
     "newsHighlights": [
@@ -1341,64 +1341,44 @@
         "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
         "source": "CoinDesk",
         "itemScore": 1
-      },
-      {
-        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-        "source": "Cointelegraph",
-        "itemScore": 1
-      },
-      {
-        "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-        "source": "CoinDesk",
-        "itemScore": 1
-      },
-      {
-        "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Reports of bitcoin's death have always been greatly exaggerated",
-        "source": "CoinDesk",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47924 vs EMA50=47745",
-        "points": 2
+        "detail": "EMA20=47683 vs EMA50=47710",
+        "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "50.3",
-        "points": 0
+        "detail": "39.7",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-67.3",
-        "points": -1.5
+        "detail": "-76.5",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47885 vs [47409, 48515]",
-        "points": 0
+        "detail": "prix 47213 vs [47228, 48242]",
+        "points": 1
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "7 (Extreme Fear)",
+        "detail": "6 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "17 articles pertinents, score brut 2",
-        "points": 0.67
+        "detail": "17 articles pertinents, score brut 0",
+        "points": 0
       }
     ],
-    "computedAt": "2026-12-13T13:42:46.892Z",
-    "priceUSD": 47916.4,
-    "priceEUR": 44474.5,
-    "change24h": 0.6589962334069378
+    "computedAt": "2026-12-14T04:37:36.364Z",
+    "priceUSD": 47231.2,
+    "priceEUR": 43790.9,
+    "change24h": -0.7132571656804173
   },
   "history": [
     {
@@ -9725,7 +9705,12 @@
       "t": "2026-12-13T13:42:46.894Z",
       "equityEUR": 216.05,
       "priceEUR": 44474.5
+    },
+    {
+      "t": "2026-12-14T04:37:36.367Z",
+      "equityEUR": 209.36,
+      "priceEUR": 43790.9
     }
   ],
-  "lastRun": "2026-12-13T13:42:46.894Z"
+  "lastRun": "2026-12-14T04:37:36.367Z"
 }
