@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 118.78,
-  "equityEUR": 209.36,
+  "equityEUR": 203.89,
   "stopped": false,
   "openPositions": [
     {
@@ -1311,19 +1311,19 @@
     }
   ],
   "lastSignal": {
-    "price": 47212.835840590655,
+    "price": 46403.93903044908,
     "direction": "SHORT",
-    "score": -2.45,
-    "strength": 0.31,
-    "atr14": 808.3241721172418,
+    "score": -3.12,
+    "strength": 0.39,
+    "atr14": 754.9689847308786,
     "indicators": {
-      "ema20": 47682.618834424175,
-      "ema50": 47709.815459795165,
-      "rsi14": 39.74896306203631,
-      "macdHist": -76.50689764823157,
-      "bbUpper": 48242.10821461381,
-      "bbMid": 47734.82633506944,
-      "bbLower": 47227.54445552507
+      "ema20": 46923.53113618761,
+      "ema50": 47270.11050043789,
+      "rsi14": 35.152482115099076,
+      "macdHist": -24.668517062809713,
+      "bbUpper": 47633.05654049828,
+      "bbMid": 46949.89233029275,
+      "bbLower": 46266.728120087224
     },
     "fearGreed": {
       "value": 6,
@@ -1333,36 +1333,31 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-        "source": "CoinDesk",
+        "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+        "source": "Cointelegraph",
         "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47683 vs EMA50=47710",
+        "detail": "EMA20=46924 vs EMA50=47270",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "39.7",
+        "detail": "35.2",
         "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-76.5",
+        "detail": "-24.7",
         "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47213 vs [47228, 48242]",
-        "points": 1
+        "detail": "prix 46404 vs [46267, 47633]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1371,14 +1366,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "17 articles pertinents, score brut 0",
-        "points": 0
+        "detail": "18 articles pertinents, score brut 1",
+        "points": 0.33
       }
     ],
-    "computedAt": "2026-12-14T04:37:36.364Z",
-    "priceUSD": 47231.2,
-    "priceEUR": 43790.9,
-    "change24h": -0.7132571656804173
+    "computedAt": "2026-12-14T21:39:33.316Z",
+    "priceUSD": 46404.8,
+    "priceEUR": 43232,
+    "change24h": -2.4504682523832986
   },
   "history": [
     {
@@ -9710,7 +9705,12 @@
       "t": "2026-12-14T04:37:36.367Z",
       "equityEUR": 209.36,
       "priceEUR": 43790.9
+    },
+    {
+      "t": "2026-12-14T21:39:33.318Z",
+      "equityEUR": 203.89,
+      "priceEUR": 43232
     }
   ],
-  "lastRun": "2026-12-14T04:37:36.367Z"
+  "lastRun": "2026-12-14T21:39:33.318Z"
 }
