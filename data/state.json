@@ -5,28 +5,10 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 122.30727350431177,
-  "equityEUR": 199.9,
+  "balanceEUR": 216.83147695842067,
+  "equityEUR": 216.83,
   "stopped": false,
-  "openPositions": [
-    {
-      "id": "62b22514-436b-4e85-9f65-73f12a254deb",
-      "side": "SHORT",
-      "entryPrice": 43982.4,
-      "entryTime": "2026-12-11T01:03:25.673Z",
-      "sizeEUR": 39.59,
-      "notionalEUR": 593.85,
-      "leverage": 15,
-      "qtyBTC": 0.01350199,
-      "sl": 45396.27,
-      "tp": 41154.65,
-      "slPct": 3.21,
-      "tpPct": 6.43,
-      "signalScore": -3.67,
-      "signalStrength": 0.46,
-      "status": "OPEN"
-    }
-  ],
+  "openPositions": [],
   "trades": [
     {
       "id": "5f4a6be1-7c72-41de-a1ee-0ad7afb78691",
@@ -1307,22 +1289,38 @@
       "pnlPct": -6.33,
       "reason": "LIQUIDATION",
       "status": "CLOSED"
+    },
+    {
+      "id": "62b22514-436b-4e85-9f65-73f12a254deb",
+      "side": "SHORT",
+      "entryPrice": 43982.4,
+      "entryTime": "2026-12-11T01:03:25.673Z",
+      "exitPrice": 39913.8,
+      "exitTime": "2026-12-16T18:16:23.421Z",
+      "sizeEUR": 39.59,
+      "notionalEUR": 593.85,
+      "leverage": 15,
+      "qtyBTC": 0.01350199,
+      "pnlEUR": 54.93,
+      "pnlPct": 9.25,
+      "reason": "TP",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 44217.78216226661,
+    "price": 42601.7459783929,
     "direction": "SHORT",
-    "score": -5.45,
-    "strength": 0.68,
-    "atr14": 958.5634844105344,
+    "score": -0.45,
+    "strength": 0.06,
+    "atr14": 1025.3067436079505,
     "indicators": {
-      "ema20": 44856.44480645264,
-      "ema50": 45501.00622364252,
-      "rsi14": 37.179787846971536,
-      "macdHist": -13.303064758738742,
-      "bbUpper": 45852.35449319636,
-      "bbMid": 44952.92805835517,
-      "bbLower": 44053.501623513985
+      "ema20": 43920.392291294855,
+      "ema50": 44831.1313709579,
+      "rsi14": 26.073169671336828,
+      "macdHist": -138.99932756809005,
+      "bbUpper": 45493.251231180475,
+      "bbMid": 44071.30952883188,
+      "bbLower": 42649.367826483285
     },
     "fearGreed": {
       "value": 6,
@@ -1332,66 +1330,36 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
         "source": "Decrypt",
         "itemScore": -1
       },
       {
-        "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "EU regulator urges crypto users to avoid unauthorized providers",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+        "title": "Live updates: Bitcoin slumps back to $43,000 as dollar's surge picks up steam",
         "source": "CoinDesk",
         "itemScore": 1
-      },
-      {
-        "title": "US regulator kicks off stablecoin licensing under new federal rules",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=44856 vs EMA50=45501",
+        "detail": "EMA20=43920 vs EMA50=44831",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "37.2",
-        "points": -0.5
+        "detail": "26.1",
+        "points": 1.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-13.3",
+        "detail": "-139.0",
         "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 44218 vs [44054, 45852]",
-        "points": 0
+        "detail": "prix 42602 vs [42649, 45493]",
+        "points": 1
       },
       {
         "factor": "Fear & Greed Index",
@@ -1400,14 +1368,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -6",
-        "points": -2
+        "detail": "30 articles pertinents, score brut 0",
+        "points": 0
       }
     ],
-    "computedAt": "2026-12-16T07:29:28.497Z",
-    "priceUSD": 44205.1,
-    "priceEUR": 41168.1,
-    "change24h": -0.0759515989393869
+    "computedAt": "2026-12-16T18:16:23.417Z",
+    "priceUSD": 42560.5,
+    "priceEUR": 39913.8,
+    "change24h": -3.793511111312035
   },
   "history": [
     {
@@ -9754,7 +9722,12 @@
       "t": "2026-12-16T07:29:28.500Z",
       "equityEUR": 199.9,
       "priceEUR": 41168.1
+    },
+    {
+      "t": "2026-12-16T18:16:23.421Z",
+      "equityEUR": 216.83,
+      "priceEUR": 39913.8
     }
   ],
-  "lastRun": "2026-12-16T07:29:28.500Z"
+  "lastRun": "2026-12-16T18:16:23.421Z"
 }
