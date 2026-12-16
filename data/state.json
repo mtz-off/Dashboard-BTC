@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 122.30727350431177,
-  "equityEUR": 190.5,
+  "equityEUR": 199.9,
   "stopped": false,
   "openPositions": [
     {
@@ -1310,24 +1310,24 @@
     }
   ],
   "lastSignal": {
-    "price": 44965.032496899315,
+    "price": 44217.78216226661,
     "direction": "SHORT",
-    "score": -2.67,
-    "strength": 0.33,
-    "atr14": 922.2910407873047,
+    "score": -5.45,
+    "strength": 0.68,
+    "atr14": 958.5634844105344,
     "indicators": {
-      "ema20": 45383.00939528167,
-      "ema50": 46136.124182781685,
-      "rsi14": 42.091088076117984,
-      "macdHist": 120.43122101907204,
-      "bbUpper": 46572.784208176075,
-      "bbMid": 45201.17129527904,
-      "bbLower": 43829.558382382005
+      "ema20": 44856.44480645264,
+      "ema50": 45501.00622364252,
+      "rsi14": 37.179787846971536,
+      "macdHist": -13.303064758738742,
+      "bbUpper": 45852.35449319636,
+      "bbMid": 44952.92805835517,
+      "bbLower": 44053.501623513985
     },
     "fearGreed": {
-      "value": 5,
+      "value": 6,
       "classification": "Extreme Fear",
-      "timestamp": 1797292800000
+      "timestamp": 1797379200000
     },
     "fundingRate": null,
     "newsHighlights": [
@@ -1344,11 +1344,6 @@
       {
         "title": "EU regulator urges crypto users to avoid unauthorized providers",
         "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Live updates: Bitcoin trading near $45,000, recovering from overnight plunge",
-        "source": "CoinDesk",
         "itemScore": -1
       },
       {
@@ -1370,44 +1365,49 @@
         "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
         "source": "CoinDesk",
         "itemScore": 1
+      },
+      {
+        "title": "US regulator kicks off stablecoin licensing under new federal rules",
+        "source": "Cointelegraph",
+        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=45383 vs EMA50=46136",
+        "detail": "EMA20=44856 vs EMA50=45501",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "42.1",
+        "detail": "37.2",
         "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "120.4",
-        "points": 1.5
+        "detail": "-13.3",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 44965 vs [43830, 46573]",
+        "detail": "prix 44218 vs [44054, 45852]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "5 (Extreme Fear)",
+        "detail": "6 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -8",
-        "points": -2.67
+        "detail": "30 articles pertinents, score brut -6",
+        "points": -2
       }
     ],
-    "computedAt": "2026-12-15T15:43:03.555Z",
-    "priceUSD": 44982.8,
-    "priceEUR": 41863.8,
-    "change24h": -1.569365426695836
+    "computedAt": "2026-12-16T07:29:28.497Z",
+    "priceUSD": 44205.1,
+    "priceEUR": 41168.1,
+    "change24h": -0.0759515989393869
   },
   "history": [
     {
@@ -9749,7 +9749,12 @@
       "t": "2026-12-15T15:43:03.557Z",
       "equityEUR": 190.5,
       "priceEUR": 41863.8
+    },
+    {
+      "t": "2026-12-16T07:29:28.500Z",
+      "equityEUR": 199.9,
+      "priceEUR": 41168.1
     }
   ],
-  "lastRun": "2026-12-15T15:43:03.557Z"
+  "lastRun": "2026-12-16T07:29:28.500Z"
 }
