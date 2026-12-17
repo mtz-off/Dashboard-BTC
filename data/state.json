@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 162.62,
-  "equityEUR": 216.83,
+  "equityEUR": 227.76,
   "stopped": false,
   "openPositions": [
     {
@@ -1326,19 +1326,19 @@
     }
   ],
   "lastSignal": {
-    "price": 45461.67559402282,
+    "price": 46199.47622903068,
     "direction": "LONG",
-    "score": 4.67,
-    "strength": 0.58,
-    "atr14": 985.3913264268523,
+    "score": 4,
+    "strength": 0.5,
+    "atr14": 989.2216048391492,
     "indicators": {
-      "ema20": 44874.56697633839,
-      "ema50": 44835.96181247623,
-      "rsi14": 61.76253443263579,
-      "macdHist": 118.38884754738302,
-      "bbUpper": 46052.47726375755,
-      "bbMid": 44696.43402425548,
-      "bbLower": 43340.390784753414
+      "ema20": 45302.77958231469,
+      "ema50": 45037.56281134152,
+      "rsi14": 65.86555521270675,
+      "macdHist": 100.3431816861343,
+      "bbUpper": 46378.28160845601,
+      "bbMid": 45247.57964277007,
+      "bbLower": 44116.87767708413
     },
     "fearGreed": {
       "value": 8,
@@ -1348,12 +1348,22 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin's scariest signal is here and it has a bullish history",
-        "source": "CoinDesk",
+        "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+        "source": "Cointelegraph",
         "itemScore": 1
       },
       {
-        "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+        "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin's scariest signal is here and it has a bullish history",
         "source": "CoinDesk",
         "itemScore": 1
       },
@@ -1376,32 +1386,27 @@
         "title": "Robinhood joins crypto firms seeking US national bank charters",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-        "source": "Decrypt",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=44875 vs EMA50=44836",
+        "detail": "EMA20=45303 vs EMA50=45038",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "61.8",
+        "detail": "65.9",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "118.4",
+        "detail": "100.3",
         "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 45462 vs [43340, 46052]",
+        "detail": "prix 46199 vs [44117, 46378]",
         "points": 0
       },
       {
@@ -1411,14 +1416,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -1",
-        "points": -0.33
+        "detail": "30 articles pertinents, score brut -3",
+        "points": -1
       }
     ],
-    "computedAt": "2026-12-17T13:36:56.612Z",
-    "priceUSD": 45462,
-    "priceEUR": 42457.4,
-    "change24h": 3.367598207403665
+    "computedAt": "2026-12-17T18:38:57.371Z",
+    "priceUSD": 46103.8,
+    "priceEUR": 43028.3,
+    "change24h": 4.826868026802547
   },
   "history": [
     {
@@ -9785,7 +9790,12 @@
       "t": "2026-12-17T13:36:56.615Z",
       "equityEUR": 216.83,
       "priceEUR": 42457.4
+    },
+    {
+      "t": "2026-12-17T18:38:57.373Z",
+      "equityEUR": 227.76,
+      "priceEUR": 43028.3
     }
   ],
-  "lastRun": "2026-12-17T13:36:56.615Z"
+  "lastRun": "2026-12-17T18:38:57.373Z"
 }
