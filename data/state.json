@@ -1308,74 +1308,74 @@
     }
   ],
   "lastSignal": {
-    "price": 42601.7459783929,
-    "direction": "SHORT",
-    "score": -0.45,
-    "strength": 0.06,
-    "atr14": 1025.3067436079505,
+    "price": 43853.644405327716,
+    "direction": "LONG",
+    "score": 0.28,
+    "strength": 0.04,
+    "atr14": 1006.8266611647571,
     "indicators": {
-      "ema20": 43920.392291294855,
-      "ema50": 44831.1313709579,
-      "rsi14": 26.073169671336828,
-      "macdHist": -138.99932756809005,
-      "bbUpper": 45493.251231180475,
-      "bbMid": 44071.30952883188,
-      "bbLower": 42649.367826483285
+      "ema20": 43871.57842280361,
+      "ema50": 44581.57914918179,
+      "rsi14": 47.04930891575856,
+      "macdHist": 117.72389555962968,
+      "bbUpper": 44816.99328966056,
+      "bbMid": 43759.3745716081,
+      "bbLower": 42701.755853555645
     },
     "fearGreed": {
-      "value": 6,
+      "value": 8,
       "classification": "Extreme Fear",
-      "timestamp": 1797379200000
+      "timestamp": 1797465600000
     },
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-        "source": "Decrypt",
+        "title": "Robinhood joins crypto firms seeking US national bank charters",
+        "source": "Cointelegraph",
         "itemScore": -1
       },
       {
-        "title": "Live updates: Bitcoin slumps back to $43,000 as dollar's surge picks up steam",
-        "source": "CoinDesk",
-        "itemScore": 1
+        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+        "source": "Decrypt",
+        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=43920 vs EMA50=44831",
+        "detail": "EMA20=43872 vs EMA50=44582",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "26.1",
-        "points": 1.5
+        "detail": "47.0",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-139.0",
-        "points": -1.95
+        "detail": "117.7",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 42602 vs [42649, 45493]",
-        "points": 1
+        "detail": "prix 43854 vs [42702, 44817]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "6 (Extreme Fear)",
+        "detail": "8 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut 0",
-        "points": 0
+        "detail": "30 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-12-16T18:16:23.417Z",
-    "priceUSD": 42560.5,
-    "priceEUR": 39913.8,
-    "change24h": -3.793511111312035
+    "computedAt": "2026-12-17T00:28:15.059Z",
+    "priceUSD": 44108.8,
+    "priceEUR": 41337,
+    "change24h": 0.2908080553149241
   },
   "history": [
     {
@@ -9727,7 +9727,12 @@
       "t": "2026-12-16T18:16:23.421Z",
       "equityEUR": 216.83,
       "priceEUR": 39913.8
+    },
+    {
+      "t": "2026-12-17T00:28:15.061Z",
+      "equityEUR": 216.83,
+      "priceEUR": 41337
     }
   ],
-  "lastRun": "2026-12-16T18:16:23.421Z"
+  "lastRun": "2026-12-17T00:28:15.061Z"
 }
