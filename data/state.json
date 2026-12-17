@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 162.62,
-  "equityEUR": 227.76,
+  "equityEUR": 217.47,
   "stopped": false,
   "openPositions": [
     {
@@ -1326,19 +1326,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46199.47622903068,
+    "price": 45603.50847936464,
     "direction": "LONG",
-    "score": 4,
-    "strength": 0.5,
-    "atr14": 989.2216048391492,
+    "score": 2.83,
+    "strength": 0.35,
+    "atr14": 988.6435690575624,
     "indicators": {
-      "ema20": 45302.77958231469,
-      "ema50": 45037.56281134152,
-      "rsi14": 65.86555521270675,
-      "macdHist": 100.3431816861343,
-      "bbUpper": 46378.28160845601,
-      "bbMid": 45247.57964277007,
-      "bbLower": 44116.87767708413
+      "ema20": 45436.25825969406,
+      "ema50": 45126.09635726862,
+      "rsi14": 54.576611288859944,
+      "macdHist": 12.523980581260162,
+      "bbUpper": 46359.23313209552,
+      "bbMid": 45456.890734666566,
+      "bbLower": 44554.54833723761
     },
     "fearGreed": {
       "value": 8,
@@ -1347,6 +1347,21 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Russia, Brazil move to close gaps in crypto regulation",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
       {
         "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
         "source": "Decrypt",
@@ -1371,42 +1386,27 @@
         "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-        "source": "Cointelegraph",
-        "itemScore": 1
-      },
-      {
-        "title": "Robinhood joins crypto firms seeking US national bank charters",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=45303 vs EMA50=45038",
+        "detail": "EMA20=45436 vs EMA50=45126",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "65.9",
-        "points": 0.5
+        "detail": "54.6",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "100.3",
+        "detail": "12.5",
         "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46199 vs [44117, 46378]",
+        "detail": "prix 45604 vs [44555, 46359]",
         "points": 0
       },
       {
@@ -1416,14 +1416,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -3",
-        "points": -1
+        "detail": "30 articles pertinents, score brut -5",
+        "points": -1.67
       }
     ],
-    "computedAt": "2026-12-17T18:38:57.371Z",
-    "priceUSD": 46103.8,
-    "priceEUR": 43028.3,
-    "change24h": 4.826868026802547
+    "computedAt": "2026-12-17T22:29:48.397Z",
+    "priceUSD": 45575.5,
+    "priceEUR": 42490.9,
+    "change24h": 3.625664777210104
   },
   "history": [
     {
@@ -9795,7 +9795,12 @@
       "t": "2026-12-17T18:38:57.373Z",
       "equityEUR": 227.76,
       "priceEUR": 43028.3
+    },
+    {
+      "t": "2026-12-17T22:29:48.400Z",
+      "equityEUR": 217.47,
+      "priceEUR": 42490.9
     }
   ],
-  "lastRun": "2026-12-17T18:38:57.373Z"
+  "lastRun": "2026-12-17T22:29:48.400Z"
 }
