@@ -5,10 +5,28 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 216.83147695842067,
+  "balanceEUR": 162.62,
   "equityEUR": 216.83,
   "stopped": false,
-  "openPositions": [],
+  "openPositions": [
+    {
+      "id": "2e02082c-30a0-4549-ba01-40755dd17566",
+      "side": "LONG",
+      "entryPrice": 42457.4,
+      "entryTime": "2026-12-17T13:36:56.615Z",
+      "sizeEUR": 54.21,
+      "notionalEUR": 813.15,
+      "leverage": 15,
+      "qtyBTC": 0.01915214,
+      "sl": 41353.07,
+      "tp": 44666.06,
+      "slPct": 2.6,
+      "tpPct": 5.2,
+      "signalScore": 4.67,
+      "signalStrength": 0.58,
+      "status": "OPEN"
+    }
+  ],
   "trades": [
     {
       "id": "5f4a6be1-7c72-41de-a1ee-0ad7afb78691",
@@ -1308,19 +1326,19 @@
     }
   ],
   "lastSignal": {
-    "price": 44965.12726929107,
+    "price": 45461.67559402282,
     "direction": "LONG",
-    "score": 0.33,
-    "strength": 0.04,
-    "atr14": 1034.6716148592943,
+    "score": 4.67,
+    "strength": 0.58,
+    "atr14": 985.3913264268523,
     "indicators": {
-      "ema20": 44319.74034459944,
-      "ema50": 44661.23251680269,
-      "rsi14": 59.90006007799544,
-      "macdHist": 220.36221407387524,
-      "bbUpper": 45366.78949203265,
-      "bbMid": 43937.85328841508,
-      "bbLower": 42508.917084797504
+      "ema20": 44874.56697633839,
+      "ema50": 44835.96181247623,
+      "rsi14": 61.76253443263579,
+      "macdHist": 118.38884754738302,
+      "bbUpper": 46052.47726375755,
+      "bbMid": 44696.43402425548,
+      "bbLower": 43340.390784753414
     },
     "fearGreed": {
       "value": 8,
@@ -1329,6 +1347,31 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin's scariest signal is here and it has a bullish history",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
+      {
+        "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
+      {
+        "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
       {
         "title": "Robinhood joins crypto firms seeking US national bank charters",
         "source": "Cointelegraph",
@@ -1343,22 +1386,22 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=44320 vs EMA50=44661",
-        "points": -2
+        "detail": "EMA20=44875 vs EMA50=44836",
+        "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "59.9",
+        "detail": "61.8",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "220.4",
+        "detail": "118.4",
         "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 44965 vs [42509, 45367]",
+        "detail": "prix 45462 vs [43340, 46052]",
         "points": 0
       },
       {
@@ -1368,14 +1411,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "30 articles pertinents, score brut -1",
+        "points": -0.33
       }
     ],
-    "computedAt": "2026-12-17T06:25:08.628Z",
-    "priceUSD": 44961.8,
-    "priceEUR": 42108.1,
-    "change24h": 2.2302863288382038
+    "computedAt": "2026-12-17T13:36:56.612Z",
+    "priceUSD": 45462,
+    "priceEUR": 42457.4,
+    "change24h": 3.367598207403665
   },
   "history": [
     {
@@ -9737,7 +9780,12 @@
       "t": "2026-12-17T06:25:08.632Z",
       "equityEUR": 216.83,
       "priceEUR": 42108.1
+    },
+    {
+      "t": "2026-12-17T13:36:56.615Z",
+      "equityEUR": 216.83,
+      "priceEUR": 42457.4
     }
   ],
-  "lastRun": "2026-12-17T06:25:08.632Z"
+  "lastRun": "2026-12-17T13:36:56.615Z"
 }
