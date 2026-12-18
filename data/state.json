@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 162.62,
-  "equityEUR": 212.83,
+  "equityEUR": 202.52,
   "stopped": false,
   "openPositions": [
     {
@@ -1326,27 +1326,32 @@
     }
   ],
   "lastSignal": {
-    "price": 45426.20014967024,
-    "direction": "SHORT",
-    "score": -0.17,
+    "price": 44801.486462617824,
+    "direction": "LONG",
+    "score": 0.17,
     "strength": 0.02,
-    "atr14": 1034.097991025108,
+    "atr14": 1040.0898148352348,
     "indicators": {
-      "ema20": 45401.647177816805,
-      "ema50": 45158.237842133174,
-      "rsi14": 51.72271181024528,
-      "macdHist": -106.9812100062992,
-      "bbUpper": 46388.69635620754,
-      "bbMid": 45537.86932835369,
-      "bbLower": 44687.042300499845
+      "ema20": 45102.921767513864,
+      "ema50": 45061.90881555084,
+      "rsi14": 45.85997221857747,
+      "macdHist": -152.6195162938347,
+      "bbUpper": 46526.55542194994,
+      "bbMid": 45419.72023488179,
+      "bbLower": 44312.88504781364
     },
     "fearGreed": {
-      "value": 8,
+      "value": 10,
       "classification": "Extreme Fear",
-      "timestamp": 1797465600000
+      "timestamp": 1797552000000
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
       {
         "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
         "source": "Cointelegraph",
@@ -1381,49 +1386,44 @@
         "title": "Bitcoin's scariest signal is here and it has a bullish history",
         "source": "CoinDesk",
         "itemScore": 1
-      },
-      {
-        "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=45402 vs EMA50=45158",
+        "detail": "EMA20=45103 vs EMA50=45062",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "51.7",
+        "detail": "45.9",
         "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-107.0",
+        "detail": "-152.6",
         "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 45426 vs [44687, 46389]",
+        "detail": "prix 44801 vs [44313, 46527]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "8 (Extreme Fear)",
+        "detail": "10 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -5",
-        "points": -1.67
+        "detail": "30 articles pertinents, score brut -4",
+        "points": -1.33
       }
     ],
-    "computedAt": "2026-12-18T01:41:11.014Z",
-    "priceUSD": 45346.3,
-    "priceEUR": 42248.4,
-    "change24h": 1.2768399941038098
+    "computedAt": "2026-12-18T07:13:18.981Z",
+    "priceUSD": 44763.4,
+    "priceEUR": 41710.1,
+    "change24h": -0.02501418214790772
   },
   "history": [
     {
@@ -9805,7 +9805,12 @@
       "t": "2026-12-18T01:41:11.017Z",
       "equityEUR": 212.83,
       "priceEUR": 42248.4
+    },
+    {
+      "t": "2026-12-18T07:13:18.985Z",
+      "equityEUR": 202.52,
+      "priceEUR": 41710.1
     }
   ],
-  "lastRun": "2026-12-18T01:41:11.017Z"
+  "lastRun": "2026-12-18T07:13:18.985Z"
 }
