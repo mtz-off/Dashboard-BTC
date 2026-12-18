@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 120.02,
-  "equityEUR": 160.03,
+  "equityEUR": 160.23,
   "stopped": false,
   "openPositions": [
     {
@@ -1358,19 +1358,19 @@
     }
   ],
   "lastSignal": {
-    "price": 45841.20555686494,
+    "price": 45757.09355952133,
     "direction": "LONG",
-    "score": 3.78,
-    "strength": 0.47,
-    "atr14": 1014.0806554914483,
+    "score": 4.33,
+    "strength": 0.54,
+    "atr14": 1005.2379650976881,
     "indicators": {
-      "ema20": 45026.648320428285,
-      "ema50": 45001.24962830698,
-      "rsi14": 62.28492553025948,
-      "macdHist": 136.40949110266686,
-      "bbUpper": 45731.900215061396,
-      "bbMid": 44831.40099941251,
-      "bbLower": 43930.90178376362
+      "ema20": 45269.85278243677,
+      "ema50": 45113.176412065055,
+      "rsi14": 58.93287466068812,
+      "macdHist": 131.70705560958203,
+      "bbUpper": 46147.17536709781,
+      "bbMid": 45000.304797525634,
+      "bbLower": 43853.43422795346
     },
     "fearGreed": {
       "value": 10,
@@ -1379,6 +1379,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
       {
         "title": "North Korean Hackers Posed as Crypto Firm &#39;CITA Lab&#39; to Target DevOps Staff: FBI",
         "source": "Decrypt",
@@ -1413,33 +1418,28 @@
         "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
         "source": "Decrypt",
         "itemScore": -1
-      },
-      {
-        "title": "Russia, Brazil move to close gaps in crypto regulation",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=45027 vs EMA50=45001",
+        "detail": "EMA20=45270 vs EMA50=45113",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "62.3",
+        "detail": "58.9",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "136.4",
-        "points": 1.95
+        "detail": "131.7",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 45841 vs [43931, 45732]",
-        "points": -1
+        "detail": "prix 45757 vs [43853, 46147]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1452,10 +1452,10 @@
         "points": -0.67
       }
     ],
-    "computedAt": "2026-12-18T18:38:41.918Z",
-    "priceUSD": 45782.5,
-    "priceEUR": 42852.2,
-    "change24h": 2.2510530524002483
+    "computedAt": "2026-12-18T22:27:11.676Z",
+    "priceUSD": 45727,
+    "priceEUR": 42866.4,
+    "change24h": 2.1270988462208518
   },
   "history": [
     {
@@ -9852,7 +9852,12 @@
       "t": "2026-12-18T18:38:41.920Z",
       "equityEUR": 160.03,
       "priceEUR": 42852.2
+    },
+    {
+      "t": "2026-12-18T22:27:11.678Z",
+      "equityEUR": 160.23,
+      "priceEUR": 42866.4
     }
   ],
-  "lastRun": "2026-12-18T18:38:41.920Z"
+  "lastRun": "2026-12-18T22:27:11.678Z"
 }
