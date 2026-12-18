@@ -5,25 +5,25 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 162.62,
-  "equityEUR": 202.52,
+  "balanceEUR": 143,
+  "equityEUR": 190.67,
   "stopped": false,
   "openPositions": [
     {
-      "id": "2e02082c-30a0-4549-ba01-40755dd17566",
-      "side": "LONG",
-      "entryPrice": 42457.4,
-      "entryTime": "2026-12-17T13:36:56.615Z",
-      "sizeEUR": 54.21,
-      "notionalEUR": 813.15,
+      "id": "9fa85eca-d66b-453f-8eb2-ad0d1017df89",
+      "side": "SHORT",
+      "entryPrice": 41091.7,
+      "entryTime": "2026-12-18T13:56:02.999Z",
+      "sizeEUR": 47.67,
+      "notionalEUR": 715.05,
       "leverage": 15,
-      "qtyBTC": 0.01915214,
-      "sl": 41353.07,
-      "tp": 44666.06,
-      "slPct": 2.6,
-      "tpPct": 5.2,
-      "signalScore": 4.67,
-      "signalStrength": 0.58,
+      "qtyBTC": 0.01740132,
+      "sl": 42189.09,
+      "tp": 38896.92,
+      "slPct": 2.67,
+      "tpPct": 5.34,
+      "signalScore": -4.78,
+      "signalStrength": 0.6,
       "status": "OPEN"
     }
   ],
@@ -1323,22 +1323,38 @@
       "pnlPct": 9.25,
       "reason": "TP",
       "status": "CLOSED"
+    },
+    {
+      "id": "2e02082c-30a0-4549-ba01-40755dd17566",
+      "side": "LONG",
+      "entryPrice": 42457.4,
+      "entryTime": "2026-12-17T13:36:56.615Z",
+      "exitPrice": 41091.7,
+      "exitTime": "2026-12-18T13:56:02.999Z",
+      "sizeEUR": 54.21,
+      "notionalEUR": 813.15,
+      "leverage": 15,
+      "qtyBTC": 0.01915214,
+      "pnlEUR": -26.16,
+      "pnlPct": -3.22,
+      "reason": "SL",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 44801.486462617824,
-    "direction": "LONG",
-    "score": 0.17,
-    "strength": 0.02,
-    "atr14": 1040.0898148352348,
+    "price": 43936.58835002242,
+    "direction": "SHORT",
+    "score": -4.78,
+    "strength": 0.6,
+    "atr14": 977.802623877347,
     "indicators": {
-      "ema20": 45102.921767513864,
-      "ema50": 45061.90881555084,
-      "rsi14": 45.85997221857747,
-      "macdHist": -152.6195162938347,
-      "bbUpper": 46526.55542194994,
-      "bbMid": 45419.72023488179,
-      "bbLower": 44312.88504781364
+      "ema20": 44745.06307656413,
+      "ema50": 44905.20654196588,
+      "rsi14": 35.6831322911347,
+      "macdHist": -118.78751201150473,
+      "bbUpper": 46218.89453829322,
+      "bbMid": 44961.14888635302,
+      "bbLower": 43703.40323441281
     },
     "fearGreed": {
       "value": 10,
@@ -1347,6 +1363,26 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "North Korean Hackers Posed as Crypto Firm &#39;CITA Lab&#39; to Target DevOps Staff: FBI",
+        "source": "Decrypt",
+        "itemScore": -1
+      },
+      {
+        "title": "Why Bitcoin&#39;s $40K Zone Is &#39;A Level to Watch Rather Than a Line to Defend&#39;",
+        "source": "Decrypt",
+        "itemScore": 1
+      },
+      {
+        "title": "Bitcoin Developers Drop &#39;Tripwire&#39; in Revised Quantum-Era Upgrade Plan Dubbed &#39;Waystone&#39;",
+        "source": "Decrypt",
+        "itemScore": 1
+      },
+      {
+        "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
       {
         "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
         "source": "Cointelegraph",
@@ -1366,47 +1402,27 @@
         "title": "Russia, Brazil move to close gaps in crypto regulation",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-        "source": "Decrypt",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-        "source": "Cointelegraph",
-        "itemScore": 1
-      },
-      {
-        "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin's scariest signal is here and it has a bullish history",
-        "source": "CoinDesk",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=45103 vs EMA50=45062",
-        "points": 2
+        "detail": "EMA20=44745 vs EMA50=44905",
+        "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "45.9",
-        "points": 0
+        "detail": "35.7",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-152.6",
-        "points": -1.5
+        "detail": "-118.8",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 44801 vs [44313, 46527]",
+        "detail": "prix 43937 vs [43703, 46219]",
         "points": 0
       },
       {
@@ -1420,10 +1436,10 @@
         "points": -1.33
       }
     ],
-    "computedAt": "2026-12-18T07:13:18.981Z",
-    "priceUSD": 44763.4,
-    "priceEUR": 41710.1,
-    "change24h": -0.02501418214790772
+    "computedAt": "2026-12-18T13:56:02.996Z",
+    "priceUSD": 43958.3,
+    "priceEUR": 41091.7,
+    "change24h": -1.8231318649412738
   },
   "history": [
     {
@@ -9810,7 +9826,12 @@
       "t": "2026-12-18T07:13:18.985Z",
       "equityEUR": 202.52,
       "priceEUR": 41710.1
+    },
+    {
+      "t": "2026-12-18T13:56:02.999Z",
+      "equityEUR": 190.67,
+      "priceEUR": 41091.7
     }
   ],
-  "lastRun": "2026-12-18T07:13:18.985Z"
+  "lastRun": "2026-12-18T13:56:02.999Z"
 }
