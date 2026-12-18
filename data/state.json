@@ -5,25 +5,25 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 143,
-  "equityEUR": 190.67,
+  "balanceEUR": 120.02,
+  "equityEUR": 160.03,
   "stopped": false,
   "openPositions": [
     {
-      "id": "9fa85eca-d66b-453f-8eb2-ad0d1017df89",
-      "side": "SHORT",
-      "entryPrice": 41091.7,
-      "entryTime": "2026-12-18T13:56:02.999Z",
-      "sizeEUR": 47.67,
-      "notionalEUR": 715.05,
+      "id": "d4a52a7e-a33d-4124-9754-f49641a32166",
+      "side": "LONG",
+      "entryPrice": 42852.2,
+      "entryTime": "2026-12-18T18:38:41.920Z",
+      "sizeEUR": 40.01,
+      "notionalEUR": 600.15,
       "leverage": 15,
-      "qtyBTC": 0.01740132,
-      "sl": 42189.09,
-      "tp": 38896.92,
-      "slPct": 2.67,
-      "tpPct": 5.34,
-      "signalScore": -4.78,
-      "signalStrength": 0.6,
+      "qtyBTC": 0.01400512,
+      "sl": 41714.65,
+      "tp": 45127.3,
+      "slPct": 2.65,
+      "tpPct": 5.31,
+      "signalScore": 3.78,
+      "signalStrength": 0.47,
       "status": "OPEN"
     }
   ],
@@ -1339,22 +1339,38 @@
       "pnlPct": -3.22,
       "reason": "SL",
       "status": "CLOSED"
+    },
+    {
+      "id": "9fa85eca-d66b-453f-8eb2-ad0d1017df89",
+      "side": "SHORT",
+      "entryPrice": 41091.7,
+      "entryTime": "2026-12-18T13:56:02.999Z",
+      "exitPrice": 42852.2,
+      "exitTime": "2026-12-18T18:38:41.920Z",
+      "sizeEUR": 47.67,
+      "notionalEUR": 715.05,
+      "leverage": 15,
+      "qtyBTC": 0.01740132,
+      "pnlEUR": -30.64,
+      "pnlPct": -4.28,
+      "reason": "SL",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 43936.58835002242,
-    "direction": "SHORT",
-    "score": -4.78,
-    "strength": 0.6,
-    "atr14": 977.802623877347,
+    "price": 45841.20555686494,
+    "direction": "LONG",
+    "score": 3.78,
+    "strength": 0.47,
+    "atr14": 1014.0806554914483,
     "indicators": {
-      "ema20": 44745.06307656413,
-      "ema50": 44905.20654196588,
-      "rsi14": 35.6831322911347,
-      "macdHist": -118.78751201150473,
-      "bbUpper": 46218.89453829322,
-      "bbMid": 44961.14888635302,
-      "bbLower": 43703.40323441281
+      "ema20": 45026.648320428285,
+      "ema50": 45001.24962830698,
+      "rsi14": 62.28492553025948,
+      "macdHist": 136.40949110266686,
+      "bbUpper": 45731.900215061396,
+      "bbMid": 44831.40099941251,
+      "bbLower": 43930.90178376362
     },
     "fearGreed": {
       "value": 10,
@@ -1407,23 +1423,23 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=44745 vs EMA50=44905",
-        "points": -2
+        "detail": "EMA20=45027 vs EMA50=45001",
+        "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "35.7",
-        "points": -0.5
+        "detail": "62.3",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-118.8",
-        "points": -1.95
+        "detail": "136.4",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 43937 vs [43703, 46219]",
-        "points": 0
+        "detail": "prix 45841 vs [43931, 45732]",
+        "points": -1
       },
       {
         "factor": "Fear & Greed Index",
@@ -1432,14 +1448,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -4",
-        "points": -1.33
+        "detail": "30 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-12-18T13:56:02.996Z",
-    "priceUSD": 43958.3,
-    "priceEUR": 41091.7,
-    "change24h": -1.8231318649412738
+    "computedAt": "2026-12-18T18:38:41.918Z",
+    "priceUSD": 45782.5,
+    "priceEUR": 42852.2,
+    "change24h": 2.2510530524002483
   },
   "history": [
     {
@@ -9831,7 +9847,12 @@
       "t": "2026-12-18T13:56:02.999Z",
       "equityEUR": 190.67,
       "priceEUR": 41091.7
+    },
+    {
+      "t": "2026-12-18T18:38:41.920Z",
+      "equityEUR": 160.03,
+      "priceEUR": 42852.2
     }
   ],
-  "lastRun": "2026-12-18T13:56:02.999Z"
+  "lastRun": "2026-12-18T18:38:41.920Z"
 }
