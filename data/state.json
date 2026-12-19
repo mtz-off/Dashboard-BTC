@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 120.02,
-  "equityEUR": 179.33,
+  "equityEUR": 173.93,
   "stopped": false,
   "openPositions": [
     {
@@ -1358,19 +1358,19 @@
     }
   ],
   "lastSignal": {
-    "price": 47181.61728964326,
+    "price": 46957.79240719728,
     "direction": "LONG",
-    "score": 4.67,
-    "strength": 0.58,
-    "atr14": 944.6923986845562,
+    "score": 1.55,
+    "strength": 0.19,
+    "atr14": 902.9184704138607,
     "indicators": {
-      "ema20": 46558.8882626105,
-      "ema50": 45887.40529424579,
-      "rsi14": 68.03180994414026,
-      "macdHist": 23.365072578003264,
-      "bbUpper": 47781.795935446826,
-      "bbMid": 46533.37491172697,
-      "bbLower": 45284.95388800711
+      "ema20": 46757.47593834234,
+      "ema50": 46076.72887575852,
+      "rsi14": 59.66760505932606,
+      "macdHist": -43.58223418696332,
+      "bbUpper": 47812.533168468115,
+      "bbMid": 46831.112083745604,
+      "bbLower": 45849.69099902309
     },
     "fearGreed": {
       "value": 12,
@@ -1380,7 +1380,7 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+        "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
         "source": "CoinDesk",
         "itemScore": 1
       },
@@ -1423,22 +1423,22 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46559 vs EMA50=45887",
+        "detail": "EMA20=46757 vs EMA50=46077",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "68.0",
+        "detail": "59.7",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "23.4",
-        "points": 1.5
+        "detail": "-43.6",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47182 vs [45285, 47782]",
+        "detail": "prix 46958 vs [45850, 47813]",
         "points": 0
       },
       {
@@ -1448,14 +1448,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -1",
-        "points": -0.33
+        "detail": "28 articles pertinents, score brut 0",
+        "points": 0
       }
     ],
-    "computedAt": "2026-12-19T12:55:41.913Z",
-    "priceUSD": 47157.9,
-    "priceEUR": 44230.3,
-    "change24h": 3.1899273743383554
+    "computedAt": "2026-12-19T17:27:05.077Z",
+    "priceUSD": 46762.5,
+    "priceEUR": 43844.6,
+    "change24h": 2.3247213901063706
   },
   "history": [
     {
@@ -9872,7 +9872,12 @@
       "t": "2026-12-19T12:55:41.916Z",
       "equityEUR": 179.33,
       "priceEUR": 44230.3
+    },
+    {
+      "t": "2026-12-19T17:27:05.079Z",
+      "equityEUR": 173.93,
+      "priceEUR": 43844.6
     }
   ],
-  "lastRun": "2026-12-19T12:55:41.916Z"
+  "lastRun": "2026-12-19T17:27:05.079Z"
 }
