@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 120.02,
-  "equityEUR": 177.09,
+  "equityEUR": 179.33,
   "stopped": false,
   "openPositions": [
     {
@@ -1358,19 +1358,19 @@
     }
   ],
   "lastSignal": {
-    "price": 47028.84158933449,
+    "price": 47181.61728964326,
     "direction": "LONG",
-    "score": 4.33,
-    "strength": 0.54,
-    "atr14": 1015.1014008221418,
+    "score": 4.67,
+    "strength": 0.58,
+    "atr14": 944.6923986845562,
     "indicators": {
-      "ema20": 46090.49181441942,
-      "ema50": 45551.49024580475,
-      "rsi14": 68.8987164787738,
-      "macdHist": 140.85631434763832,
-      "bbUpper": 47632.712837091545,
-      "bbMid": 45810.977280723906,
-      "bbLower": 43989.24172435627
+      "ema20": 46558.8882626105,
+      "ema50": 45887.40529424579,
+      "rsi14": 68.03180994414026,
+      "macdHist": 23.365072578003264,
+      "bbUpper": 47781.795935446826,
+      "bbMid": 46533.37491172697,
+      "bbLower": 45284.95388800711
     },
     "fearGreed": {
       "value": 12,
@@ -1379,6 +1379,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
       {
         "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
         "source": "Cointelegraph",
@@ -1413,32 +1418,27 @@
         "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-        "source": "Decrypt",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46090 vs EMA50=45551",
+        "detail": "EMA20=46559 vs EMA50=45887",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "68.9",
+        "detail": "68.0",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "140.9",
+        "detail": "23.4",
         "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47029 vs [43989, 47633]",
+        "detail": "prix 47182 vs [45285, 47782]",
         "points": 0
       },
       {
@@ -1448,14 +1448,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "30 articles pertinents, score brut -1",
+        "points": -0.33
       }
     ],
-    "computedAt": "2026-12-19T06:52:28.024Z",
-    "priceUSD": 47012.4,
-    "priceEUR": 44070.4,
-    "change24h": 2.8715473270299254
+    "computedAt": "2026-12-19T12:55:41.913Z",
+    "priceUSD": 47157.9,
+    "priceEUR": 44230.3,
+    "change24h": 3.1899273743383554
   },
   "history": [
     {
@@ -9867,7 +9867,12 @@
       "t": "2026-12-19T06:52:28.026Z",
       "equityEUR": 177.09,
       "priceEUR": 44070.4
+    },
+    {
+      "t": "2026-12-19T12:55:41.916Z",
+      "equityEUR": 179.33,
+      "priceEUR": 44230.3
     }
   ],
-  "lastRun": "2026-12-19T06:52:28.026Z"
+  "lastRun": "2026-12-19T12:55:41.916Z"
 }
