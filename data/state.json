@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 120.02,
-  "equityEUR": 176.29,
+  "equityEUR": 177.56,
   "stopped": false,
   "openPositions": [
     {
@@ -1358,19 +1358,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46945.05216295829,
+    "price": 47083.258671786716,
     "direction": "LONG",
-    "score": 2.22,
-    "strength": 0.28,
+    "score": 3,
+    "strength": 0.38,
     "atr14": 883.2504599855698,
     "indicators": {
-      "ema20": 46810.66745992856,
-      "ema50": 46201.60998373047,
-      "rsi14": 58.366994503229975,
-      "macdHist": -97.80588318719555,
-      "bbUpper": 47344.291514233504,
-      "bbMid": 47034.77177390976,
-      "bbLower": 46725.25203358601
+      "ema20": 46893.94951546228,
+      "ema50": 46307.01897576881,
+      "rsi14": 59.924402093211654,
+      "macdHist": -72.43727409636881,
+      "bbUpper": 47346.40244387502,
+      "bbMid": 47073.60926182485,
+      "bbLower": 46800.81607977468
     },
     "fearGreed": {
       "value": 12,
@@ -1413,32 +1413,27 @@
         "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
         "source": "Cointelegraph",
         "itemScore": 1
-      },
-      {
-        "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46811 vs EMA50=46202",
+        "detail": "EMA20=46894 vs EMA50=46307",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "58.4",
+        "detail": "59.9",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-97.8",
-        "points": -1.95
+        "detail": "-72.4",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46945 vs [46725, 47344]",
+        "detail": "prix 47083 vs [46801, 47346]",
         "points": 0
       },
       {
@@ -1448,14 +1443,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "23 articles pertinents, score brut 2",
-        "points": 0.67
+        "detail": "21 articles pertinents, score brut 3",
+        "points": 1
       }
     ],
-    "computedAt": "2026-12-19T20:25:41.507Z",
-    "priceUSD": 46973.2,
-    "priceEUR": 44013.1,
-    "change24h": 2.7857707094732804
+    "computedAt": "2026-12-19T23:16:20.867Z",
+    "priceUSD": 47030.4,
+    "priceEUR": 44104.2,
+    "change24h": 2.91093454937736
   },
   "history": [
     {
@@ -9882,7 +9877,12 @@
       "t": "2026-12-19T20:25:41.509Z",
       "equityEUR": 176.29,
       "priceEUR": 44013.1
+    },
+    {
+      "t": "2026-12-19T23:16:20.870Z",
+      "equityEUR": 177.56,
+      "priceEUR": 44104.2
     }
   ],
-  "lastRun": "2026-12-19T20:25:41.509Z"
+  "lastRun": "2026-12-19T23:16:20.870Z"
 }
