@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 120.02,
-  "equityEUR": 167.57,
+  "equityEUR": 174.91,
   "stopped": false,
   "openPositions": [
     {
@@ -1358,19 +1358,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46447.30604532861,
+    "price": 46843.92276351703,
     "direction": "LONG",
-    "score": 1.72,
-    "strength": 0.21,
-    "atr14": 781.4807352210685,
+    "score": 5.62,
+    "strength": 0.7,
+    "atr14": 812.4753393915879,
     "indicators": {
-      "ema20": 46639.90029802491,
-      "ema50": 46425.92680603462,
-      "rsi14": 46.15634579899721,
-      "macdHist": -22.782001707289226,
-      "bbUpper": 47258.3320260756,
-      "bbMid": 46695.91644787304,
-      "bbLower": 46133.500869670475
+      "ema20": 46630.775079245665,
+      "ema50": 46450.401588496505,
+      "rsi14": 54.393417479630614,
+      "macdHist": 14.773420704335845,
+      "bbUpper": 47105.054496649886,
+      "bbMid": 46602.82498747983,
+      "bbLower": 46100.59547830977
     },
     "fearGreed": {
       "value": 13,
@@ -1393,22 +1393,22 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46640 vs EMA50=46426",
+        "detail": "EMA20=46631 vs EMA50=46450",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "46.2",
+        "detail": "54.4",
         "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-22.8",
-        "points": -1.95
+        "detail": "14.8",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46447 vs [46134, 47258]",
+        "detail": "prix 46844 vs [46101, 47105]",
         "points": 0
       },
       {
@@ -1418,14 +1418,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "13 articles pertinents, score brut 2",
+        "detail": "11 articles pertinents, score brut 2",
         "points": 0.67
       }
     ],
-    "computedAt": "2026-12-20T14:31:00.303Z",
-    "priceUSD": 46242.6,
-    "priceEUR": 43390.6,
-    "change24h": -1.6964069335850307
+    "computedAt": "2026-12-20T18:51:20.493Z",
+    "priceUSD": 46828.5,
+    "priceEUR": 43915,
+    "change24h": -0.4508871060318077
   },
   "history": [
     {
@@ -9872,7 +9872,12 @@
       "t": "2026-12-20T14:31:00.305Z",
       "equityEUR": 167.57,
       "priceEUR": 43390.6
+    },
+    {
+      "t": "2026-12-20T18:51:20.495Z",
+      "equityEUR": 174.91,
+      "priceEUR": 43915
     }
   ],
-  "lastRun": "2026-12-20T14:31:00.305Z"
+  "lastRun": "2026-12-20T18:51:20.495Z"
 }
