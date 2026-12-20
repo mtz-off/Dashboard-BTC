@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 120.02,
-  "equityEUR": 174.3,
+  "equityEUR": 170.76,
   "stopped": false,
   "openPositions": [
     {
@@ -1358,19 +1358,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46894.27138776934,
+    "price": 46507.57462282272,
     "direction": "LONG",
-    "score": 2.05,
-    "strength": 0.26,
-    "atr14": 850.4170751735927,
+    "score": 2,
+    "strength": 0.25,
+    "atr14": 847.0655034961004,
     "indicators": {
-      "ema20": 46895.226346093084,
-      "ema50": 46352.57131320169,
-      "rsi14": 53.98954410025403,
-      "macdHist": -86.18033333835194,
-      "bbUpper": 47344.18121228818,
-      "bbMid": 47068.11327353364,
-      "bbLower": 46792.045334779104
+      "ema20": 46712.73915013412,
+      "ema50": 46382.78498135458,
+      "rsi14": 44.967639254007125,
+      "macdHist": -114.95064684149642,
+      "bbUpper": 47478.728234835624,
+      "bbMid": 46887.932414338415,
+      "bbLower": 46297.136593841205
     },
     "fearGreed": {
       "value": 13,
@@ -1403,37 +1403,27 @@
         "title": "Bitcoin Developers Drop &#39;Tripwire&#39; in Revised Quantum-Era Upgrade Plan Dubbed &#39;Waystone&#39;",
         "source": "Decrypt",
         "itemScore": 1
-      },
-      {
-        "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-        "source": "Cointelegraph",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46895 vs EMA50=46353",
+        "detail": "EMA20=46713 vs EMA50=46383",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "54.0",
-        "points": 0
+        "detail": "45.0",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-86.2",
-        "points": -1.95
+        "detail": "-115.0",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46894 vs [46792, 47344]",
+        "detail": "prix 46508 vs [46297, 47479]",
         "points": 0
       },
       {
@@ -1443,14 +1433,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "21 articles pertinents, score brut 3",
+        "detail": "18 articles pertinents, score brut 3",
         "points": 1
       }
     ],
-    "computedAt": "2026-12-20T02:06:13.150Z",
-    "priceUSD": 46782.8,
-    "priceEUR": 43871,
-    "change24h": -0.5480372274163077
+    "computedAt": "2026-12-20T08:06:57.151Z",
+    "priceUSD": 46504.2,
+    "priceEUR": 43618.4,
+    "change24h": -1.1402915779135503
   },
   "history": [
     {
@@ -9887,7 +9877,12 @@
       "t": "2026-12-20T02:06:13.152Z",
       "equityEUR": 174.3,
       "priceEUR": 43871
+    },
+    {
+      "t": "2026-12-20T08:06:57.155Z",
+      "equityEUR": 170.76,
+      "priceEUR": 43618.4
     }
   ],
-  "lastRun": "2026-12-20T02:06:13.152Z"
+  "lastRun": "2026-12-20T08:06:57.155Z"
 }
