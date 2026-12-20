@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 120.02,
-  "equityEUR": 174.91,
+  "equityEUR": 169.33,
   "stopped": false,
   "openPositions": [
     {
@@ -1358,19 +1358,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46843.92276351703,
+    "price": 46436.716800805065,
     "direction": "LONG",
-    "score": 5.62,
-    "strength": 0.7,
-    "atr14": 812.4753393915879,
+    "score": 1.38,
+    "strength": 0.17,
+    "atr14": 795.8743059154988,
     "indicators": {
-      "ema20": 46630.775079245665,
-      "ema50": 46450.401588496505,
-      "rsi14": 54.393417479630614,
-      "macdHist": 14.773420704335845,
-      "bbUpper": 47105.054496649886,
-      "bbMid": 46602.82498747983,
-      "bbLower": 46100.59547830977
+      "ema20": 46625.79073446797,
+      "ema50": 46469.56010376402,
+      "rsi14": 46.25414368131355,
+      "macdHist": -1.1563736132387294,
+      "bbUpper": 46960.947588296534,
+      "bbMid": 46548.69528785873,
+      "bbLower": 46136.44298742093
     },
     "fearGreed": {
       "value": 13,
@@ -1383,32 +1383,27 @@
         "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
         "source": "CoinDesk",
         "itemScore": 1
-      },
-      {
-        "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-        "source": "Cointelegraph",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46631 vs EMA50=46450",
+        "detail": "EMA20=46626 vs EMA50=46470",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "54.4",
+        "detail": "46.3",
         "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "14.8",
-        "points": 1.95
+        "detail": "-1.2",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46844 vs [46101, 47105]",
+        "detail": "prix 46437 vs [46136, 46961]",
         "points": 0
       },
       {
@@ -1418,14 +1413,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "11 articles pertinents, score brut 2",
-        "points": 0.67
+        "detail": "8 articles pertinents, score brut 1",
+        "points": 0.33
       }
     ],
-    "computedAt": "2026-12-20T18:51:20.493Z",
-    "priceUSD": 46828.5,
-    "priceEUR": 43915,
-    "change24h": -0.4508871060318077
+    "computedAt": "2026-12-20T22:05:58.746Z",
+    "priceUSD": 46433.2,
+    "priceEUR": 43515.9,
+    "change24h": -1.291225026891667
   },
   "history": [
     {
@@ -9877,7 +9872,12 @@
       "t": "2026-12-20T18:51:20.495Z",
       "equityEUR": 174.91,
       "priceEUR": 43915
+    },
+    {
+      "t": "2026-12-20T22:05:58.749Z",
+      "equityEUR": 169.33,
+      "priceEUR": 43515.9
     }
   ],
-  "lastRun": "2026-12-20T18:51:20.495Z"
+  "lastRun": "2026-12-20T22:05:58.749Z"
 }
