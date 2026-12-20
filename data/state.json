@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 120.02,
-  "equityEUR": 177.56,
+  "equityEUR": 174.3,
   "stopped": false,
   "openPositions": [
     {
@@ -1358,24 +1358,24 @@
     }
   ],
   "lastSignal": {
-    "price": 47083.258671786716,
+    "price": 46894.27138776934,
     "direction": "LONG",
-    "score": 3,
-    "strength": 0.38,
-    "atr14": 883.2504599855698,
+    "score": 2.05,
+    "strength": 0.26,
+    "atr14": 850.4170751735927,
     "indicators": {
-      "ema20": 46893.94951546228,
-      "ema50": 46307.01897576881,
-      "rsi14": 59.924402093211654,
-      "macdHist": -72.43727409636881,
-      "bbUpper": 47346.40244387502,
-      "bbMid": 47073.60926182485,
-      "bbLower": 46800.81607977468
+      "ema20": 46895.226346093084,
+      "ema50": 46352.57131320169,
+      "rsi14": 53.98954410025403,
+      "macdHist": -86.18033333835194,
+      "bbUpper": 47344.18121228818,
+      "bbMid": 47068.11327353364,
+      "bbLower": 46792.045334779104
     },
     "fearGreed": {
-      "value": 12,
+      "value": 13,
       "classification": "Extreme Fear",
-      "timestamp": 1797638400000
+      "timestamp": 1797724800000
     },
     "fundingRate": null,
     "newsHighlights": [
@@ -1418,27 +1418,27 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46894 vs EMA50=46307",
+        "detail": "EMA20=46895 vs EMA50=46353",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "59.9",
-        "points": 0.5
+        "detail": "54.0",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-72.4",
-        "points": -1.5
+        "detail": "-86.2",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47083 vs [46801, 47346]",
+        "detail": "prix 46894 vs [46792, 47344]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "12 (Extreme Fear)",
+        "detail": "13 (Extreme Fear)",
         "points": 1
       },
       {
@@ -1447,10 +1447,10 @@
         "points": 1
       }
     ],
-    "computedAt": "2026-12-19T23:16:20.867Z",
-    "priceUSD": 47030.4,
-    "priceEUR": 44104.2,
-    "change24h": 2.91093454937736
+    "computedAt": "2026-12-20T02:06:13.150Z",
+    "priceUSD": 46782.8,
+    "priceEUR": 43871,
+    "change24h": -0.5480372274163077
   },
   "history": [
     {
@@ -9882,7 +9882,12 @@
       "t": "2026-12-19T23:16:20.870Z",
       "equityEUR": 177.56,
       "priceEUR": 44104.2
+    },
+    {
+      "t": "2026-12-20T02:06:13.152Z",
+      "equityEUR": 174.3,
+      "priceEUR": 43871
     }
   ],
-  "lastRun": "2026-12-19T23:16:20.870Z"
+  "lastRun": "2026-12-20T02:06:13.152Z"
 }
