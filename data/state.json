@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 90.02,
-  "equityEUR": 161.8,
+  "equityEUR": 159.21,
   "stopped": false,
   "openPositions": [
     {
@@ -1375,19 +1375,19 @@
     }
   ],
   "lastSignal": {
-    "price": 45867.03623270226,
+    "price": 45192.487149723034,
     "direction": "SHORT",
-    "score": -2.67,
-    "strength": 0.33,
-    "atr14": 825.530375432035,
+    "score": -3,
+    "strength": 0.38,
+    "atr14": 808.351313529162,
     "indicators": {
-      "ema20": 46125.029220375756,
-      "ema50": 46265.33271235373,
-      "rsi14": 43.12223333135828,
-      "macdHist": -47.38941878439226,
-      "bbUpper": 47141.99507009987,
-      "bbMid": 46240.8478809607,
-      "bbLower": 45339.70069182153
+      "ema20": 45546.392042982494,
+      "ema50": 45930.506024377726,
+      "rsi14": 38.26611130797381,
+      "macdHist": -21.774660173450684,
+      "bbUpper": 46448.69481422596,
+      "bbMid": 45576.9658634372,
+      "bbLower": 44705.23691264845
     },
     "fearGreed": {
       "value": 14,
@@ -1397,7 +1397,12 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+        "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
         "source": "CoinDesk",
         "itemScore": 1
       }
@@ -1405,22 +1410,22 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46125 vs EMA50=46265",
+        "detail": "EMA20=45546 vs EMA50=45931",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "43.1",
+        "detail": "38.3",
         "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-47.4",
+        "detail": "-21.8",
         "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 45867 vs [45340, 47142]",
+        "detail": "prix 45192 vs [44705, 46449]",
         "points": 0
       },
       {
@@ -1430,14 +1435,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "12 articles pertinents, score brut 1",
-        "points": 0.33
+        "detail": "20 articles pertinents, score brut 0",
+        "points": 0
       }
     ],
-    "computedAt": "2026-12-21T07:20:26.520Z",
-    "priceUSD": 45878.7,
-    "priceEUR": 42978.8,
-    "change24h": -1.1339319770110579
+    "computedAt": "2026-12-21T17:01:40.259Z",
+    "priceUSD": 45168.1,
+    "priceEUR": 42244,
+    "change24h": -2.6652357832901328
   },
   "history": [
     {
@@ -9904,7 +9909,12 @@
       "t": "2026-12-21T07:20:26.522Z",
       "equityEUR": 161.8,
       "priceEUR": 42978.8
+    },
+    {
+      "t": "2026-12-21T17:01:40.261Z",
+      "equityEUR": 159.21,
+      "priceEUR": 42244
     }
   ],
-  "lastRun": "2026-12-21T07:20:26.522Z"
+  "lastRun": "2026-12-21T17:01:40.261Z"
 }
