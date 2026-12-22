@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 90.02,
-  "equityEUR": 160.11,
+  "equityEUR": 158.41,
   "stopped": false,
   "openPositions": [
     {
@@ -1375,19 +1375,19 @@
     }
   ],
   "lastSignal": {
-    "price": 45488.69914029335,
+    "price": 45011.35844469868,
     "direction": "LONG",
-    "score": 0.95,
-    "strength": 0.12,
-    "atr14": 830.5957650328722,
+    "score": 0.17,
+    "strength": 0.02,
+    "atr14": 807.5263749843452,
     "indicators": {
-      "ema20": 45267.975211858036,
-      "ema50": 45519.73398365149,
-      "rsi14": 53.107545286090925,
-      "macdHist": 88.85454726695089,
-      "bbUpper": 45770.07130245817,
-      "bbMid": 45118.358363796855,
-      "bbLower": 44466.64542513554
+      "ema20": 45231.67140360474,
+      "ema50": 45441.210502647606,
+      "rsi14": 45.07400207125676,
+      "macdHist": 5.701309427631578,
+      "bbUpper": 45784.77157490901,
+      "bbMid": 45226.74701887185,
+      "bbLower": 44668.72246283469
     },
     "fearGreed": {
       "value": 12,
@@ -1397,6 +1397,11 @@
     "fundingRate": null,
     "newsHighlights": [
       {
+        "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
         "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
         "source": "Cointelegraph",
         "itemScore": 1
@@ -1405,37 +1410,27 @@
         "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-        "source": "CoinDesk",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=45268 vs EMA50=45520",
+        "detail": "EMA20=45232 vs EMA50=45441",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "53.1",
+        "detail": "45.1",
         "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "88.9",
-        "points": 1.95
+        "detail": "5.7",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 45489 vs [44467, 45770]",
+        "detail": "prix 45011 vs [44669, 45785]",
         "points": 0
       },
       {
@@ -1445,14 +1440,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "26 articles pertinents, score brut 0",
-        "points": 0
+        "detail": "28 articles pertinents, score brut -1",
+        "points": -0.33
       }
     ],
-    "computedAt": "2026-12-22T11:42:32.332Z",
-    "priceUSD": 45447,
-    "priceEUR": 42501.2,
-    "change24h": 0.9982710265835153
+    "computedAt": "2026-12-22T18:17:42.874Z",
+    "priceUSD": 44964.1,
+    "priceEUR": 42018.8,
+    "change24h": -0.07489255030246893
   },
   "history": [
     {
@@ -9939,7 +9934,12 @@
       "t": "2026-12-22T11:42:32.334Z",
       "equityEUR": 160.11,
       "priceEUR": 42501.2
+    },
+    {
+      "t": "2026-12-22T18:17:42.878Z",
+      "equityEUR": 158.41,
+      "priceEUR": 42018.8
     }
   ],
-  "lastRun": "2026-12-22T11:42:32.334Z"
+  "lastRun": "2026-12-22T18:17:42.878Z"
 }
