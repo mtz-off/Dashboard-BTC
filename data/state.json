@@ -5,42 +5,25 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 90.02,
-  "equityEUR": 158.41,
+  "balanceEUR": 127.09,
+  "equityEUR": 169.46,
   "stopped": false,
   "openPositions": [
     {
-      "id": "d4a52a7e-a33d-4124-9754-f49641a32166",
+      "id": "1b9d63d8-63c5-4435-9630-0a559547c1c7",
       "side": "LONG",
-      "entryPrice": 42852.2,
-      "entryTime": "2026-12-18T18:38:41.920Z",
-      "sizeEUR": 40.01,
-      "notionalEUR": 600.15,
+      "entryPrice": 45145.6,
+      "entryTime": "2026-12-22T23:25:59.261Z",
+      "sizeEUR": 42.37,
+      "notionalEUR": 635.55,
       "leverage": 15,
-      "qtyBTC": 0.01400512,
-      "sl": 41714.65,
-      "tp": 45127.3,
-      "slPct": 2.65,
-      "tpPct": 5.31,
-      "signalScore": 3.78,
-      "signalStrength": 0.47,
-      "status": "OPEN"
-    },
-    {
-      "id": "7ea94a66-18c8-4138-8588-4f7ca35a3549",
-      "side": "SHORT",
-      "entryPrice": 42978.8,
-      "entryTime": "2026-12-21T07:20:26.522Z",
-      "sizeEUR": 30,
-      "notionalEUR": 450,
-      "leverage": 15,
-      "qtyBTC": 0.01047028,
-      "sl": 43907.06,
-      "tp": 41122.29,
-      "slPct": 2.16,
-      "tpPct": 4.32,
-      "signalScore": -2.67,
-      "signalStrength": 0.33,
+      "qtyBTC": 0.01407778,
+      "sl": 44253.12,
+      "tp": 46930.56,
+      "slPct": 1.98,
+      "tpPct": 3.95,
+      "signalScore": 2.45,
+      "signalStrength": 0.31,
       "status": "OPEN"
     }
   ],
@@ -1372,22 +1355,54 @@
       "pnlPct": -4.28,
       "reason": "SL",
       "status": "CLOSED"
+    },
+    {
+      "id": "d4a52a7e-a33d-4124-9754-f49641a32166",
+      "side": "LONG",
+      "entryPrice": 42852.2,
+      "entryTime": "2026-12-18T18:38:41.920Z",
+      "exitPrice": 45145.6,
+      "exitTime": "2026-12-22T23:25:59.261Z",
+      "sizeEUR": 40.01,
+      "notionalEUR": 600.15,
+      "leverage": 15,
+      "qtyBTC": 0.01400512,
+      "pnlEUR": 32.12,
+      "pnlPct": 5.35,
+      "reason": "TP",
+      "status": "CLOSED"
+    },
+    {
+      "id": "7ea94a66-18c8-4138-8588-4f7ca35a3549",
+      "side": "SHORT",
+      "entryPrice": 42978.8,
+      "entryTime": "2026-12-21T07:20:26.522Z",
+      "exitPrice": 45145.6,
+      "exitTime": "2026-12-22T23:25:59.261Z",
+      "sizeEUR": 30,
+      "notionalEUR": 450,
+      "leverage": 15,
+      "qtyBTC": 0.01047028,
+      "pnlEUR": -22.69,
+      "pnlPct": -5.04,
+      "reason": "SL",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 45011.35844469868,
+    "price": 48333.83780324959,
     "direction": "LONG",
-    "score": 0.17,
-    "strength": 0.02,
-    "atr14": 807.5263749843452,
+    "score": 2.45,
+    "strength": 0.31,
+    "atr14": 796.2560203863446,
     "indicators": {
-      "ema20": 45231.67140360474,
-      "ema50": 45441.210502647606,
-      "rsi14": 45.07400207125676,
-      "macdHist": 5.701309427631578,
-      "bbUpper": 45784.77157490901,
-      "bbMid": 45226.74701887185,
-      "bbLower": 44668.72246283469
+      "ema20": 46189.62334507183,
+      "ema50": 45829.91921129005,
+      "rsi14": 73.23237706707265,
+      "macdHist": 387.2973409855498,
+      "bbUpper": 48120.022025578364,
+      "bbMid": 45799.503991606754,
+      "bbLower": 43478.985957635145
     },
     "fearGreed": {
       "value": 12,
@@ -1396,6 +1411,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
       {
         "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
         "source": "Cointelegraph",
@@ -1415,23 +1435,23 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=45232 vs EMA50=45441",
-        "points": -2
+        "detail": "EMA20=46190 vs EMA50=45830",
+        "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "45.1",
-        "points": 0
+        "detail": "73.2",
+        "points": -1.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "5.7",
-        "points": 1.5
+        "detail": "387.3",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 45011 vs [44669, 45785]",
-        "points": 0
+        "detail": "prix 48334 vs [43479, 48120]",
+        "points": -1
       },
       {
         "factor": "Fear & Greed Index",
@@ -1440,14 +1460,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "28 articles pertinents, score brut -1",
-        "points": -0.33
+        "detail": "30 articles pertinents, score brut 0",
+        "points": 0
       }
     ],
-    "computedAt": "2026-12-22T18:17:42.874Z",
-    "priceUSD": 44964.1,
-    "priceEUR": 42018.8,
-    "change24h": -0.07489255030246893
+    "computedAt": "2026-12-22T23:25:59.256Z",
+    "priceUSD": 48312.6,
+    "priceEUR": 45145.6,
+    "change24h": 7.366582366249006
   },
   "history": [
     {
@@ -9939,7 +9959,12 @@
       "t": "2026-12-22T18:17:42.878Z",
       "equityEUR": 158.41,
       "priceEUR": 42018.8
+    },
+    {
+      "t": "2026-12-22T23:25:59.261Z",
+      "equityEUR": 169.46,
+      "priceEUR": 45145.6
     }
   ],
-  "lastRun": "2026-12-22T18:17:42.878Z"
+  "lastRun": "2026-12-22T23:25:59.261Z"
 }
