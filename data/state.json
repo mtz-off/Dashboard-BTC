@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 114.37,
-  "equityEUR": 152.49,
+  "equityEUR": 155.71,
   "stopped": false,
   "openPositions": [
     {
@@ -1406,19 +1406,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46994.97714182989,
+    "price": 47248.20350912489,
     "direction": "LONG",
-    "score": 4.67,
-    "strength": 0.58,
-    "atr14": 1016.6672366738321,
+    "score": 1.88,
+    "strength": 0.24,
+    "atr14": 1001.7861726983652,
     "indicators": {
-      "ema20": 46428.64775645379,
-      "ema50": 45974.66796060278,
-      "rsi14": 57.56037146669155,
-      "macdHist": 168.51130974464627,
-      "bbUpper": 48454.23933613995,
-      "bbMid": 46108.232875533286,
-      "bbLower": 43762.22641492662
+      "ema20": 46867.68573219283,
+      "ema50": 46318.080534620014,
+      "rsi14": 57.58154911306922,
+      "macdHist": -45.45169930721272,
+      "bbUpper": 48879.28882809703,
+      "bbMid": 46886.081785124945,
+      "bbLower": 44892.87474215286
     },
     "fearGreed": {
       "value": 10,
@@ -1427,6 +1427,16 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
+      {
+        "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
       {
         "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
         "source": "Cointelegraph",
@@ -1456,7 +1466,7 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46429 vs EMA50=45975",
+        "detail": "EMA20=46868 vs EMA50=46318",
         "points": 2
       },
       {
@@ -1466,12 +1476,12 @@
       },
       {
         "factor": "MACD histogramme",
-        "detail": "168.5",
-        "points": 1.5
+        "detail": "-45.5",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46995 vs [43762, 48454]",
+        "detail": "prix 47248 vs [44893, 48879]",
         "points": 0
       },
       {
@@ -1481,14 +1491,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -1",
-        "points": -0.33
+        "detail": "30 articles pertinents, score brut 1",
+        "points": 0.33
       }
     ],
-    "computedAt": "2026-12-23T03:30:22.459Z",
-    "priceUSD": 46970,
-    "priceEUR": 43940,
-    "change24h": -2.066262171347553
+    "computedAt": "2026-12-23T10:45:09.657Z",
+    "priceUSD": 47217.9,
+    "priceEUR": 44187.4,
+    "change24h": -1.5493838743979453
   },
   "history": [
     {
@@ -9990,7 +10000,12 @@
       "t": "2026-12-23T03:30:22.462Z",
       "equityEUR": 152.49,
       "priceEUR": 43940
+    },
+    {
+      "t": "2026-12-23T10:45:09.659Z",
+      "equityEUR": 155.71,
+      "priceEUR": 44187.4
     }
   ],
-  "lastRun": "2026-12-23T03:30:22.462Z"
+  "lastRun": "2026-12-23T10:45:09.659Z"
 }
