@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 114.37,
-  "equityEUR": 155.71,
+  "equityEUR": 150.83,
   "stopped": false,
   "openPositions": [
     {
@@ -1406,19 +1406,19 @@
     }
   ],
   "lastSignal": {
-    "price": 47248.20350912489,
+    "price": 46740.83470378076,
     "direction": "LONG",
-    "score": 1.88,
-    "strength": 0.24,
-    "atr14": 1001.7861726983652,
+    "score": 2.17,
+    "strength": 0.27,
+    "atr14": 972.7560524829853,
     "indicators": {
-      "ema20": 46867.68573219283,
-      "ema50": 46318.080534620014,
-      "rsi14": 57.58154911306922,
-      "macdHist": -45.45169930721272,
-      "bbUpper": 48879.28882809703,
-      "bbMid": 46886.081785124945,
-      "bbLower": 44892.87474215286
+      "ema20": 46830.16485949525,
+      "ema50": 46438.51084151148,
+      "rsi14": 50.29839099812109,
+      "macdHist": -134.36719310626052,
+      "bbUpper": 48154.60556900374,
+      "bbMid": 47199.730481612976,
+      "bbLower": 46244.85539422221
     },
     "fearGreed": {
       "value": 10,
@@ -1427,6 +1427,16 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+        "source": "Decrypt",
+        "itemScore": 1
+      },
       {
         "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
         "source": "Cointelegraph",
@@ -1456,32 +1466,27 @@
         "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
         "source": "Cointelegraph",
         "itemScore": 1
-      },
-      {
-        "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46868 vs EMA50=46318",
+        "detail": "EMA20=46830 vs EMA50=46439",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "57.6",
-        "points": 0.5
+        "detail": "50.3",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-45.5",
-        "points": -1.95
+        "detail": "-134.4",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47248 vs [44893, 48879]",
+        "detail": "prix 46741 vs [46245, 48155]",
         "points": 0
       },
       {
@@ -1491,14 +1496,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut 1",
-        "points": 0.33
+        "detail": "30 articles pertinents, score brut 2",
+        "points": 0.67
       }
     ],
-    "computedAt": "2026-12-23T10:45:09.657Z",
-    "priceUSD": 47217.9,
-    "priceEUR": 44187.4,
-    "change24h": -1.5493838743979453
+    "computedAt": "2026-12-23T17:36:58.516Z",
+    "priceUSD": 46771.3,
+    "priceEUR": 43812.6,
+    "change24h": -2.480557119326113
   },
   "history": [
     {
@@ -10005,7 +10010,12 @@
       "t": "2026-12-23T10:45:09.659Z",
       "equityEUR": 155.71,
       "priceEUR": 44187.4
+    },
+    {
+      "t": "2026-12-23T17:36:58.518Z",
+      "equityEUR": 150.83,
+      "priceEUR": 43812.6
     }
   ],
-  "lastRun": "2026-12-23T10:45:09.659Z"
+  "lastRun": "2026-12-23T17:36:58.518Z"
 }
