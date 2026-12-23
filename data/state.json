@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 114.37,
-  "equityEUR": 150.83,
+  "equityEUR": 155.91,
   "stopped": false,
   "openPositions": [
     {
@@ -1406,19 +1406,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46740.83470378076,
+    "price": 47152.45534936791,
     "direction": "LONG",
-    "score": 2.17,
-    "strength": 0.27,
-    "atr14": 972.7560524829853,
+    "score": 1.67,
+    "strength": 0.21,
+    "atr14": 937.8958080200437,
     "indicators": {
-      "ema20": 46830.16485949525,
-      "ema50": 46438.51084151148,
-      "rsi14": 50.29839099812109,
-      "macdHist": -134.36719310626052,
-      "bbUpper": 48154.60556900374,
-      "bbMid": 47199.730481612976,
-      "bbLower": 46244.85539422221
+      "ema20": 46916.2464699466,
+      "ema50": 46534.72492522069,
+      "rsi14": 56.72601130932406,
+      "macdHist": -48.74312644199381,
+      "bbUpper": 47507.664780473686,
+      "bbMid": 47048.2205819091,
+      "bbLower": 46588.77638334452
     },
     "fearGreed": {
       "value": 10,
@@ -1428,7 +1428,17 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+        "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
         "source": "CoinDesk",
         "itemScore": -1
       },
@@ -1456,37 +1466,27 @@
         "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
         "source": "CoinDesk",
         "itemScore": 1
-      },
-      {
-        "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-        "source": "Cointelegraph",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46830 vs EMA50=46439",
+        "detail": "EMA20=46916 vs EMA50=46535",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "50.3",
-        "points": 0
+        "detail": "56.7",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-134.4",
+        "detail": "-48.7",
         "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46741 vs [46245, 48155]",
+        "detail": "prix 47152 vs [46589, 47508]",
         "points": 0
       },
       {
@@ -1496,14 +1496,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut 2",
-        "points": 0.67
+        "detail": "30 articles pertinents, score brut -1",
+        "points": -0.33
       }
     ],
-    "computedAt": "2026-12-23T17:36:58.516Z",
-    "priceUSD": 46771.3,
-    "priceEUR": 43812.6,
-    "change24h": -2.480557119326113
+    "computedAt": "2026-12-23T22:12:57.931Z",
+    "priceUSD": 47161.8,
+    "priceEUR": 44202.6,
+    "change24h": -1.6663539125539442
   },
   "history": [
     {
@@ -10015,7 +10015,12 @@
       "t": "2026-12-23T17:36:58.518Z",
       "equityEUR": 150.83,
       "priceEUR": 43812.6
+    },
+    {
+      "t": "2026-12-23T22:12:57.933Z",
+      "equityEUR": 155.91,
+      "priceEUR": 44202.6
     }
   ],
-  "lastRun": "2026-12-23T17:36:58.518Z"
+  "lastRun": "2026-12-23T22:12:57.933Z"
 }
