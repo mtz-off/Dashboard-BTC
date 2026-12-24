@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 114.37,
-  "equityEUR": 154.57,
+  "equityEUR": 166.86,
   "stopped": false,
   "openPositions": [
     {
@@ -1406,19 +1406,19 @@
     }
   ],
   "lastSignal": {
-    "price": 47144.89671733146,
+    "price": 48096.88392299287,
     "direction": "LONG",
-    "score": 2,
-    "strength": 0.25,
-    "atr14": 903.6677011044934,
+    "score": 2.12,
+    "strength": 0.26,
+    "atr14": 856.4378809840917,
     "indicators": {
-      "ema20": 46950.23451043661,
-      "ema50": 46617.28955980418,
-      "rsi14": 56.385630182932545,
-      "macdHist": -26.124240207727212,
-      "bbUpper": 47423.4476569741,
-      "bbMid": 47001.76561399158,
-      "bbLower": 46580.083571009054
+      "ema20": 47254.93588650405,
+      "ema50": 46825.15280328735,
+      "rsi14": 70.26153826539235,
+      "macdHist": 82.33209105172602,
+      "bbUpper": 47882.66625682188,
+      "bbMid": 47106.41098976288,
+      "bbLower": 46330.15572270388
     },
     "fearGreed": {
       "value": 13,
@@ -1427,6 +1427,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
       {
         "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
         "source": "Cointelegraph",
@@ -1461,33 +1466,28 @@
         "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-        "source": "CoinDesk",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=46950 vs EMA50=46617",
+        "detail": "EMA20=47255 vs EMA50=46825",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "56.4",
-        "points": 0.5
-      },
-      {
-        "factor": "MACD histogramme",
-        "detail": "-26.1",
+        "detail": "70.3",
         "points": -1.5
       },
       {
+        "factor": "MACD histogramme",
+        "detail": "82.3",
+        "points": 1.95
+      },
+      {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47145 vs [46580, 47423]",
-        "points": 0
+        "detail": "prix 48097 vs [46330, 47883]",
+        "points": -1
       },
       {
         "factor": "Fear & Greed Index",
@@ -1496,14 +1496,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "29 articles pertinents, score brut 0",
-        "points": 0
+        "detail": "30 articles pertinents, score brut -1",
+        "points": -0.33
       }
     ],
-    "computedAt": "2026-12-24T02:40:48.005Z",
-    "priceUSD": 47084.4,
-    "priceEUR": 44100,
-    "change24h": 0.16977061819482117
+    "computedAt": "2026-12-24T09:23:29.544Z",
+    "priceUSD": 48062.3,
+    "priceEUR": 45044.4,
+    "change24h": 2.250205299055846
   },
   "history": [
     {
@@ -10025,7 +10025,12 @@
       "t": "2026-12-24T02:40:48.007Z",
       "equityEUR": 154.57,
       "priceEUR": 44100
+    },
+    {
+      "t": "2026-12-24T09:23:29.547Z",
+      "equityEUR": 166.86,
+      "priceEUR": 45044.4
     }
   ],
-  "lastRun": "2026-12-24T02:40:48.007Z"
+  "lastRun": "2026-12-24T09:23:29.547Z"
 }
