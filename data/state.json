@@ -5,25 +5,25 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 139.58,
-  "equityEUR": 186.1,
+  "balanceEUR": 125.44,
+  "equityEUR": 167.25,
   "stopped": false,
   "openPositions": [
     {
-      "id": "6f46676a-116a-4486-915c-f38d9573e426",
+      "id": "2bf7411b-17ea-4ab2-a9a6-d9bb5193ac63",
       "side": "LONG",
-      "entryPrice": 46522.4,
-      "entryTime": "2026-12-24T16:42:32.460Z",
-      "sizeEUR": 46.52,
-      "notionalEUR": 697.8,
+      "entryPrice": 45265.5,
+      "entryTime": "2026-12-24T21:35:40.752Z",
+      "sizeEUR": 41.81,
+      "notionalEUR": 627.15,
       "leverage": 15,
-      "qtyBTC": 0.01499923,
-      "sl": 45516.37,
-      "tp": 48534.45,
-      "slPct": 2.16,
-      "tpPct": 4.32,
-      "signalScore": 2.12,
-      "signalStrength": 0.26,
+      "qtyBTC": 0.01385492,
+      "sl": 44206.27,
+      "tp": 47383.95,
+      "slPct": 2.34,
+      "tpPct": 4.68,
+      "signalScore": 1.22,
+      "signalStrength": 0.15,
       "status": "OPEN"
     }
   ],
@@ -1419,22 +1419,38 @@
       "pnlPct": 5.88,
       "reason": "TP",
       "status": "CLOSED"
+    },
+    {
+      "id": "6f46676a-116a-4486-915c-f38d9573e426",
+      "side": "LONG",
+      "entryPrice": 46522.4,
+      "entryTime": "2026-12-24T16:42:32.460Z",
+      "exitPrice": 45265.5,
+      "exitTime": "2026-12-24T21:35:40.752Z",
+      "sizeEUR": 46.52,
+      "notionalEUR": 697.8,
+      "leverage": 15,
+      "qtyBTC": 0.01499923,
+      "pnlEUR": -18.85,
+      "pnlPct": -2.7,
+      "reason": "SL",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 49803.41036024289,
+    "price": 48465.50521927174,
     "direction": "LONG",
-    "score": 2.12,
-    "strength": 0.26,
-    "atr14": 897.4815432463308,
+    "score": 1.22,
+    "strength": 0.15,
+    "atr14": 945.0902201257701,
     "indicators": {
-      "ema20": 48130.78303318031,
-      "ema50": 47357.44419471692,
-      "rsi14": 85.1248693499489,
-      "macdHist": 186.29381294938418,
-      "bbUpper": 49539.41969679671,
-      "bbMid": 47861.163704790524,
-      "bbLower": 46182.90771278434
+      "ema20": 48339.02776183566,
+      "ema50": 47597.8212934062,
+      "rsi14": 55.26232338020777,
+      "macdHist": -51.89158632045434,
+      "bbUpper": 49766.98611436978,
+      "bbMid": 48290.51183128888,
+      "bbLower": 46814.03754820798
     },
     "fearGreed": {
       "value": 13,
@@ -1487,23 +1503,23 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48131 vs EMA50=47357",
+        "detail": "EMA20=48339 vs EMA50=47598",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "85.1",
-        "points": -1.5
+        "detail": "55.3",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "186.3",
-        "points": 1.95
+        "detail": "-51.9",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49803 vs [46183, 49539]",
-        "points": -1
+        "detail": "prix 48466 vs [46814, 49767]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1512,14 +1528,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -1",
+        "detail": "27 articles pertinents, score brut -1",
         "points": -0.33
       }
     ],
-    "computedAt": "2026-12-24T16:42:32.456Z",
-    "priceUSD": 49808,
-    "priceEUR": 46522.4,
-    "change24h": 5.964097130919105
+    "computedAt": "2026-12-24T21:35:40.749Z",
+    "priceUSD": 48429,
+    "priceEUR": 45265.5,
+    "change24h": 3.0303417112367756
   },
   "history": [
     {
@@ -10051,7 +10067,12 @@
       "t": "2026-12-24T16:42:32.460Z",
       "equityEUR": 186.1,
       "priceEUR": 46522.4
+    },
+    {
+      "t": "2026-12-24T21:35:40.752Z",
+      "equityEUR": 167.25,
+      "priceEUR": 45265.5
     }
   ],
-  "lastRun": "2026-12-24T16:42:32.460Z"
+  "lastRun": "2026-12-24T21:35:40.752Z"
 }
