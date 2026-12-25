@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 180.78,
+  "equityEUR": 180.93,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49341.60249678677,
-    "direction": "SHORT",
-    "score": -0.95,
-    "strength": 0.12,
-    "atr14": 933.9041225330939,
+    "price": 49463.185247142384,
+    "direction": "LONG",
+    "score": 0.17,
+    "strength": 0.02,
+    "atr14": 901.8250153134844,
     "indicators": {
-      "ema20": 49538.65253390313,
-      "ema50": 48693.24190610836,
-      "rsi14": 50.20840466714765,
-      "macdHist": -109.8879804694269,
-      "bbUpper": 50616.879352521006,
-      "bbMid": 49570.8251318735,
-      "bbLower": 48524.77091122599
+      "ema20": 49507.55340492468,
+      "ema50": 48832.61617384296,
+      "rsi14": 52.24666990372133,
+      "macdHist": -131.558170282025,
+      "bbUpper": 50430.97517432654,
+      "bbMid": 49703.624757291385,
+      "bbLower": 48976.274340256234
     },
     "fearGreed": {
       "value": 15,
@@ -1510,32 +1510,27 @@
         "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49539 vs EMA50=48693",
+        "detail": "EMA20=49508 vs EMA50=48833",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "50.2",
+        "detail": "52.2",
         "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-109.9",
-        "points": -1.95
+        "detail": "-131.6",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49342 vs [48525, 50617]",
+        "detail": "prix 49463 vs [48976, 50431]",
         "points": 0
       },
       {
@@ -1545,14 +1540,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "22 articles pertinents, score brut -6",
-        "points": -2
+        "detail": "22 articles pertinents, score brut -4",
+        "points": -1.33
       }
     ],
-    "computedAt": "2026-12-25T15:58:40.888Z",
-    "priceUSD": 49420.8,
-    "priceEUR": 46242.3,
-    "change24h": 0.48350039647846393
+    "computedAt": "2026-12-25T21:13:00.414Z",
+    "priceUSD": 49455.6,
+    "priceEUR": 46280.8,
+    "change24h": 0.5542565520606684
   },
   "history": [
     {
@@ -10104,7 +10099,12 @@
       "t": "2026-12-25T15:58:40.890Z",
       "equityEUR": 180.78,
       "priceEUR": 46242.3
+    },
+    {
+      "t": "2026-12-25T21:13:00.417Z",
+      "equityEUR": 180.93,
+      "priceEUR": 46280.8
     }
   ],
-  "lastRun": "2026-12-25T15:58:40.890Z"
+  "lastRun": "2026-12-25T21:13:00.417Z"
 }
