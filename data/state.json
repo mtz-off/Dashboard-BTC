@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 125.44,
-  "equityEUR": 180.94,
+  "equityEUR": 186.15,
   "stopped": false,
   "openPositions": [
     {
@@ -1438,19 +1438,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49456.221806744965,
+    "price": 49825.646795685556,
     "direction": "LONG",
-    "score": 5.12,
-    "strength": 0.64,
-    "atr14": 966.6638231345471,
+    "score": 4,
+    "strength": 0.5,
+    "atr14": 927.6456479022279,
     "indicators": {
-      "ema20": 48651.851434686316,
-      "ema50": 47846.58459798802,
-      "rsi14": 66.98278569770491,
-      "macdHist": 5.7452681957074105,
-      "bbUpper": 49886.45659172858,
-      "bbMid": 48690.58423547905,
-      "bbLower": 47494.71187922952
+      "ema20": 49147.71270923571,
+      "ema50": 48278.19455611895,
+      "rsi14": 68.65398869504797,
+      "macdHist": 12.25864977372862,
+      "bbUpper": 50157.24019202741,
+      "bbMid": 49224.30033549858,
+      "bbLower": 48291.36047896974
     },
     "fearGreed": {
       "value": 15,
@@ -1459,6 +1459,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
       {
         "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
         "source": "Cointelegraph",
@@ -1493,32 +1498,27 @@
         "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
         "source": "Decrypt",
         "itemScore": 1
-      },
-      {
-        "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-        "source": "Cointelegraph",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48652 vs EMA50=47847",
+        "detail": "EMA20=49148 vs EMA50=48278",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "67.0",
+        "detail": "68.7",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "5.7",
-        "points": 1.95
+        "detail": "12.3",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49456 vs [47495, 49886]",
+        "detail": "prix 49826 vs [48291, 50157]",
         "points": 0
       },
       {
@@ -1528,14 +1528,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "24 articles pertinents, score brut -1",
-        "points": -0.33
+        "detail": "25 articles pertinents, score brut -3",
+        "points": -1
       }
     ],
-    "computedAt": "2026-12-25T01:50:37.785Z",
-    "priceUSD": 49497.6,
-    "priceEUR": 46253.3,
-    "change24h": 0.6396519122460983
+    "computedAt": "2026-12-25T08:32:00.324Z",
+    "priceUSD": 49904.7,
+    "priceEUR": 46629.5,
+    "change24h": 1.4673769391862983
   },
   "history": [
     {
@@ -10077,7 +10077,12 @@
       "t": "2026-12-25T01:50:37.787Z",
       "equityEUR": 180.94,
       "priceEUR": 46253.3
+    },
+    {
+      "t": "2026-12-25T08:32:00.326Z",
+      "equityEUR": 186.15,
+      "priceEUR": 46629.5
     }
   ],
-  "lastRun": "2026-12-25T01:50:37.787Z"
+  "lastRun": "2026-12-25T08:32:00.326Z"
 }
