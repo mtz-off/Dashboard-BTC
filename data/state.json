@@ -5,8 +5,8 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 125.44,
-  "equityEUR": 186.15,
+  "balanceEUR": 94.08,
+  "equityEUR": 180.78,
   "stopped": false,
   "openPositions": [
     {
@@ -24,6 +24,23 @@
       "tpPct": 4.68,
       "signalScore": 1.22,
       "signalStrength": 0.15,
+      "status": "OPEN"
+    },
+    {
+      "id": "965fcb12-fbfd-4fde-a6ed-aabe2fd00d67",
+      "side": "SHORT",
+      "entryPrice": 46242.3,
+      "entryTime": "2026-12-25T15:58:40.890Z",
+      "sizeEUR": 31.36,
+      "notionalEUR": 470.4,
+      "leverage": 15,
+      "qtyBTC": 0.0101725,
+      "sl": 47292.59,
+      "tp": 44141.72,
+      "slPct": 2.27,
+      "tpPct": 4.54,
+      "signalScore": -0.95,
+      "signalStrength": 0.12,
       "status": "OPEN"
     }
   ],
@@ -1438,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49825.646795685556,
-    "direction": "LONG",
-    "score": 4,
-    "strength": 0.5,
-    "atr14": 927.6456479022279,
+    "price": 49341.60249678677,
+    "direction": "SHORT",
+    "score": -0.95,
+    "strength": 0.12,
+    "atr14": 933.9041225330939,
     "indicators": {
-      "ema20": 49147.71270923571,
-      "ema50": 48278.19455611895,
-      "rsi14": 68.65398869504797,
-      "macdHist": 12.25864977372862,
-      "bbUpper": 50157.24019202741,
-      "bbMid": 49224.30033549858,
-      "bbLower": 48291.36047896974
+      "ema20": 49538.65253390313,
+      "ema50": 48693.24190610836,
+      "rsi14": 50.20840466714765,
+      "macdHist": -109.8879804694269,
+      "bbUpper": 50616.879352521006,
+      "bbMid": 49570.8251318735,
+      "bbLower": 48524.77091122599
     },
     "fearGreed": {
       "value": 15,
@@ -1459,6 +1476,21 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+        "source": "CoinDesk",
+        "itemScore": -2
+      },
+      {
+        "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
+      {
+        "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
       {
         "title": "China moves to ban building, selling and even storing bitcoin mining machines",
         "source": "CoinDesk",
@@ -1483,42 +1515,27 @@
         "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-        "source": "CoinDesk",
-        "itemScore": -1
-      },
-      {
-        "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-        "source": "Decrypt",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49148 vs EMA50=48278",
+        "detail": "EMA20=49539 vs EMA50=48693",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "68.7",
-        "points": 0.5
+        "detail": "50.2",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "12.3",
-        "points": 1.5
+        "detail": "-109.9",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49826 vs [48291, 50157]",
+        "detail": "prix 49342 vs [48525, 50617]",
         "points": 0
       },
       {
@@ -1528,14 +1545,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "25 articles pertinents, score brut -3",
-        "points": -1
+        "detail": "22 articles pertinents, score brut -6",
+        "points": -2
       }
     ],
-    "computedAt": "2026-12-25T08:32:00.324Z",
-    "priceUSD": 49904.7,
-    "priceEUR": 46629.5,
-    "change24h": 1.4673769391862983
+    "computedAt": "2026-12-25T15:58:40.888Z",
+    "priceUSD": 49420.8,
+    "priceEUR": 46242.3,
+    "change24h": 0.48350039647846393
   },
   "history": [
     {
@@ -10082,7 +10099,12 @@
       "t": "2026-12-25T08:32:00.326Z",
       "equityEUR": 186.15,
       "priceEUR": 46629.5
+    },
+    {
+      "t": "2026-12-25T15:58:40.890Z",
+      "equityEUR": 180.78,
+      "priceEUR": 46242.3
     }
   ],
-  "lastRun": "2026-12-25T08:32:00.326Z"
+  "lastRun": "2026-12-25T15:58:40.890Z"
 }
