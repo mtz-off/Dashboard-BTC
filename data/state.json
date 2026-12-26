@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 180.33,
+  "equityEUR": 181.13,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49344.31023295914,
+    "price": 49585.59269044432,
     "direction": "LONG",
-    "score": 0.83,
-    "strength": 0.1,
-    "atr14": 875.2229872417373,
+    "score": 4.45,
+    "strength": 0.56,
+    "atr14": 835.1356880064092,
     "indicators": {
-      "ema20": 49318.63239578611,
-      "ema50": 49083.26874113777,
-      "rsi14": 50.62777754404016,
-      "macdHist": -6.768090126758906,
-      "bbUpper": 50064.2943352717,
-      "bbMid": 49368.160034995926,
-      "bbLower": 48672.025734720155
+      "ema20": 49346.197944746906,
+      "ema50": 49129.39538499458,
+      "rsi14": 56.13471774627888,
+      "macdHist": 27.147374414124197,
+      "bbUpper": 49947.46106577768,
+      "bbMid": 49321.089839085544,
+      "bbLower": 48694.71861239341
     },
     "fearGreed": {
       "value": 15,
@@ -1476,6 +1476,16 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
       {
         "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
         "source": "CoinDesk",
@@ -1495,32 +1505,27 @@
         "title": "China moves to ban building, selling and even storing bitcoin mining machines",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-        "source": "Cointelegraph",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49319 vs EMA50=49083",
+        "detail": "EMA20=49346 vs EMA50=49129",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "50.6",
-        "points": 0
+        "detail": "56.1",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-6.8",
-        "points": -1.5
+        "detail": "27.1",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49344 vs [48672, 50064]",
+        "detail": "prix 49586 vs [48695, 49947]",
         "points": 0
       },
       {
@@ -1530,14 +1535,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "17 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "17 articles pertinents, score brut -3",
+        "points": -1
       }
     ],
-    "computedAt": "2026-12-26T14:21:51.002Z",
-    "priceUSD": 49335.3,
-    "priceEUR": 46119.5,
-    "change24h": -1.061871299995187
+    "computedAt": "2026-12-26T18:59:19.808Z",
+    "priceUSD": 49574.3,
+    "priceEUR": 46335.4,
+    "change24h": -0.5825752835667646
   },
   "history": [
     {
@@ -10109,7 +10114,12 @@
       "t": "2026-12-26T14:21:51.005Z",
       "equityEUR": 180.33,
       "priceEUR": 46119.5
+    },
+    {
+      "t": "2026-12-26T18:59:19.811Z",
+      "equityEUR": 181.13,
+      "priceEUR": 46335.4
     }
   ],
-  "lastRun": "2026-12-26T14:21:51.005Z"
+  "lastRun": "2026-12-26T18:59:19.811Z"
 }
