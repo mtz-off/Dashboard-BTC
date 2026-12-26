@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 179.09,
+  "equityEUR": 180.33,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 48961.05043519694,
-    "direction": "SHORT",
-    "score": -0.33,
-    "strength": 0.04,
-    "atr14": 920.898329367417,
+    "price": 49344.31023295914,
+    "direction": "LONG",
+    "score": 0.83,
+    "strength": 0.1,
+    "atr14": 875.2229872417373,
     "indicators": {
-      "ema20": 49379.40764690206,
-      "ema50": 49029.190602639006,
-      "rsi14": 40.496197469181716,
-      "macdHist": -133.41961259524527,
-      "bbUpper": 50240.29183256107,
-      "bbMid": 49493.51967504862,
-      "bbLower": 48746.74751753617
+      "ema20": 49318.63239578611,
+      "ema50": 49083.26874113777,
+      "rsi14": 50.62777754404016,
+      "macdHist": -6.768090126758906,
+      "bbUpper": 50064.2943352717,
+      "bbMid": 49368.160034995926,
+      "bbLower": 48672.025734720155
     },
     "fearGreed": {
       "value": 15,
@@ -1500,37 +1500,27 @@
         "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
         "source": "Cointelegraph",
         "itemScore": 1
-      },
-      {
-        "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49379 vs EMA50=49029",
+        "detail": "EMA20=49319 vs EMA50=49083",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "40.5",
-        "points": -0.5
+        "detail": "50.6",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-133.4",
+        "detail": "-6.8",
         "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 48961 vs [48747, 50240]",
+        "detail": "prix 49344 vs [48672, 50064]",
         "points": 0
       },
       {
@@ -1540,14 +1530,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "19 articles pertinents, score brut -4",
-        "points": -1.33
+        "detail": "17 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-12-26T07:17:55.249Z",
-    "priceUSD": 48960.7,
-    "priceEUR": 45782.3,
-    "change24h": -1.8131026295102073
+    "computedAt": "2026-12-26T14:21:51.002Z",
+    "priceUSD": 49335.3,
+    "priceEUR": 46119.5,
+    "change24h": -1.061871299995187
   },
   "history": [
     {
@@ -10114,7 +10104,12 @@
       "t": "2026-12-26T07:17:55.251Z",
       "equityEUR": 179.09,
       "priceEUR": 45782.3
+    },
+    {
+      "t": "2026-12-26T14:21:51.005Z",
+      "equityEUR": 180.33,
+      "priceEUR": 46119.5
     }
   ],
-  "lastRun": "2026-12-26T07:17:55.251Z"
+  "lastRun": "2026-12-26T14:21:51.005Z"
 }
