@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 181.96,
+  "equityEUR": 179.09,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49786.21297856478,
-    "direction": "LONG",
-    "score": 0.67,
-    "strength": 0.08,
-    "atr14": 902.2918194435903,
+    "price": 48961.05043519694,
+    "direction": "SHORT",
+    "score": -0.33,
+    "strength": 0.04,
+    "atr14": 920.898329367417,
     "indicators": {
-      "ema20": 49635.01004191815,
-      "ema50": 49013.233452735236,
-      "rsi14": 56.90873963947461,
-      "macdHist": -42.65044445432932,
-      "bbUpper": 50463.03493345086,
-      "bbMid": 49798.93273126228,
-      "bbLower": 49134.8305290737
+      "ema20": 49379.40764690206,
+      "ema50": 49029.190602639006,
+      "rsi14": 40.496197469181716,
+      "macdHist": -133.41961259524527,
+      "bbUpper": 50240.29183256107,
+      "bbMid": 49493.51967504862,
+      "bbLower": 48746.74751753617
     },
     "fearGreed": {
       "value": 15,
@@ -1515,22 +1515,22 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49635 vs EMA50=49013",
+        "detail": "EMA20=49379 vs EMA50=49029",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "56.9",
-        "points": 0.5
+        "detail": "40.5",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-42.7",
+        "detail": "-133.4",
         "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49786 vs [49135, 50463]",
+        "detail": "prix 48961 vs [48747, 50240]",
         "points": 0
       },
       {
@@ -1540,14 +1540,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "22 articles pertinents, score brut -4",
+        "detail": "19 articles pertinents, score brut -4",
         "points": -1.33
       }
     ],
-    "computedAt": "2026-12-26T01:12:47.909Z",
-    "priceUSD": 49778.6,
-    "priceEUR": 46560.6,
-    "change24h": -0.17286743354030168
+    "computedAt": "2026-12-26T07:17:55.249Z",
+    "priceUSD": 48960.7,
+    "priceEUR": 45782.3,
+    "change24h": -1.8131026295102073
   },
   "history": [
     {
@@ -10109,7 +10109,12 @@
       "t": "2026-12-26T01:12:47.911Z",
       "equityEUR": 181.96,
       "priceEUR": 46560.6
+    },
+    {
+      "t": "2026-12-26T07:17:55.251Z",
+      "equityEUR": 179.09,
+      "priceEUR": 45782.3
     }
   ],
-  "lastRun": "2026-12-26T01:12:47.911Z"
+  "lastRun": "2026-12-26T07:17:55.251Z"
 }
