@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 181.13,
+  "equityEUR": 179.52,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49585.59269044432,
-    "direction": "LONG",
-    "score": 4.45,
-    "strength": 0.56,
-    "atr14": 835.1356880064092,
+    "price": 49094.725392320935,
+    "direction": "SHORT",
+    "score": -0.45,
+    "strength": 0.06,
+    "atr14": 805.6868964718136,
     "indicators": {
-      "ema20": 49346.197944746906,
-      "ema50": 49129.39538499458,
-      "rsi14": 56.13471774627888,
-      "macdHist": 27.147374414124197,
-      "bbUpper": 49947.46106577768,
-      "bbMid": 49321.089839085544,
-      "bbLower": 48694.71861239341
+      "ema20": 49322.53671044049,
+      "ema50": 49152.33384507008,
+      "rsi14": 44.07026177153101,
+      "macdHist": -8.631508059809278,
+      "bbUpper": 49604.855354724044,
+      "bbMid": 49217.247522556165,
+      "bbLower": 48829.639690388285
     },
     "fearGreed": {
       "value": 15,
@@ -1510,22 +1510,22 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49346 vs EMA50=49129",
+        "detail": "EMA20=49323 vs EMA50=49152",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "56.1",
-        "points": 0.5
+        "detail": "44.1",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "27.1",
-        "points": 1.95
+        "detail": "-8.6",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49586 vs [48695, 49947]",
+        "detail": "prix 49095 vs [48830, 49605]",
         "points": 0
       },
       {
@@ -1539,10 +1539,10 @@
         "points": -1
       }
     ],
-    "computedAt": "2026-12-26T18:59:19.808Z",
-    "priceUSD": 49574.3,
-    "priceEUR": 46335.4,
-    "change24h": -0.5825752835667646
+    "computedAt": "2026-12-26T22:40:29.917Z",
+    "priceUSD": 49111.6,
+    "priceEUR": 45899.7,
+    "change24h": -1.5104843496815477
   },
   "history": [
     {
@@ -10119,7 +10119,12 @@
       "t": "2026-12-26T18:59:19.811Z",
       "equityEUR": 181.13,
       "priceEUR": 46335.4
+    },
+    {
+      "t": "2026-12-26T22:40:29.919Z",
+      "equityEUR": 179.52,
+      "priceEUR": 45899.7
     }
   ],
-  "lastRun": "2026-12-26T18:59:19.811Z"
+  "lastRun": "2026-12-26T22:40:29.919Z"
 }
