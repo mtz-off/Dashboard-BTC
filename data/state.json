@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 180.02,
+  "equityEUR": 181.2,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49258.291207781964,
+    "price": 49536.37638972629,
     "direction": "LONG",
-    "score": 0.05,
-    "strength": 0.01,
-    "atr14": 780.7885550599485,
+    "score": 4.78,
+    "strength": 0.6,
+    "atr14": 725.9484477022498,
     "indicators": {
-      "ema20": 49314.613950272775,
-      "ema50": 49168.7320332027,
-      "rsi14": 48.245327131117854,
-      "macdHist": -7.46886819827443,
-      "bbUpper": 49597.39597617001,
-      "bbMid": 49262.378869168206,
-      "bbLower": 48927.3617621664
+      "ema20": 49329.810161847716,
+      "ema50": 49207.60244744164,
+      "rsi14": 57.0067398768994,
+      "macdHist": 29.927074965402486,
+      "bbUpper": 49581.16417759613,
+      "bbMid": 49329.94729967635,
+      "bbLower": 49078.73042175657
     },
     "fearGreed": {
       "value": 16,
@@ -1500,32 +1500,27 @@
         "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49315 vs EMA50=49169",
+        "detail": "EMA20=49330 vs EMA50=49208",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "48.2",
-        "points": 0
+        "detail": "57.0",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-7.5",
-        "points": -1.95
+        "detail": "29.9",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49258 vs [48927, 49597]",
+        "detail": "prix 49536 vs [49079, 49581]",
         "points": 0
       },
       {
@@ -1535,14 +1530,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "16 articles pertinents, score brut -3",
-        "points": -1
+        "detail": "14 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-12-27T01:55:00.328Z",
-    "priceUSD": 49251.8,
-    "priceEUR": 46034.8,
-    "change24h": -0.09391842687648334
+    "computedAt": "2026-12-27T08:08:45.923Z",
+    "priceUSD": 49581.3,
+    "priceEUR": 46355.5,
+    "change24h": 0.5744643302683153
   },
   "history": [
     {
@@ -10129,7 +10124,12 @@
       "t": "2026-12-27T01:55:00.330Z",
       "equityEUR": 180.02,
       "priceEUR": 46034.8
+    },
+    {
+      "t": "2026-12-27T08:08:45.925Z",
+      "equityEUR": 181.2,
+      "priceEUR": 46355.5
     }
   ],
-  "lastRun": "2026-12-27T01:55:00.330Z"
+  "lastRun": "2026-12-27T08:08:45.925Z"
 }
