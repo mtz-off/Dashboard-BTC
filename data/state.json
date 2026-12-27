@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 181.2,
+  "equityEUR": 182.19,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49536.37638972629,
+    "price": 49817.65770008056,
     "direction": "LONG",
-    "score": 4.78,
-    "strength": 0.6,
-    "atr14": 725.9484477022498,
+    "score": 5.33,
+    "strength": 0.67,
+    "atr14": 712.1195933251032,
     "indicators": {
-      "ema20": 49329.810161847716,
-      "ema50": 49207.60244744164,
-      "rsi14": 57.0067398768994,
-      "macdHist": 29.927074965402486,
-      "bbUpper": 49581.16417759613,
-      "bbMid": 49329.94729967635,
-      "bbLower": 49078.73042175657
+      "ema20": 49533.99770426977,
+      "ema50": 49331.45908294099,
+      "rsi14": 58.420475773535124,
+      "macdHist": 45.403221850565686,
+      "bbUpper": 49958.86932476167,
+      "bbMid": 49452.35025192628,
+      "bbLower": 48945.831179090885
     },
     "fearGreed": {
       "value": 16,
@@ -1477,6 +1477,11 @@
     "fundingRate": null,
     "newsHighlights": [
       {
+        "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
+      {
         "title": "US crypto regulation: The year in review and what’s at stake in 2027",
         "source": "Cointelegraph",
         "itemScore": -1
@@ -1485,42 +1490,27 @@
         "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
         "source": "CoinDesk",
         "itemScore": 1
-      },
-      {
-        "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-        "source": "CoinDesk",
-        "itemScore": -2
-      },
-      {
-        "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-        "source": "Cointelegraph",
-        "itemScore": 1
-      },
-      {
-        "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49330 vs EMA50=49208",
+        "detail": "EMA20=49534 vs EMA50=49331",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "57.0",
+        "detail": "58.4",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "29.9",
-        "points": 1.95
+        "detail": "45.4",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49536 vs [49079, 49581]",
+        "detail": "prix 49818 vs [48946, 49959]",
         "points": 0
       },
       {
@@ -1530,14 +1520,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "14 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "10 articles pertinents, score brut 1",
+        "points": 0.33
       }
     ],
-    "computedAt": "2026-12-27T08:08:45.923Z",
-    "priceUSD": 49581.3,
-    "priceEUR": 46355.5,
-    "change24h": 0.5744643302683153
+    "computedAt": "2026-12-27T15:19:23.058Z",
+    "priceUSD": 49850.3,
+    "priceEUR": 46624.9,
+    "change24h": 1.1201243049935077
   },
   "history": [
     {
@@ -10129,7 +10119,12 @@
       "t": "2026-12-27T08:08:45.925Z",
       "equityEUR": 181.2,
       "priceEUR": 46355.5
+    },
+    {
+      "t": "2026-12-27T15:19:23.061Z",
+      "equityEUR": 182.19,
+      "priceEUR": 46624.9
     }
   ],
-  "lastRun": "2026-12-27T08:08:45.925Z"
+  "lastRun": "2026-12-27T15:19:23.061Z"
 }
