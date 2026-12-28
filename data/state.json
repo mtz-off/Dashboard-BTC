@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 177.06,
+  "equityEUR": 178.71,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,26 +1455,29 @@
     }
   ],
   "lastSignal": {
-    "price": 48291.4725923837,
-    "direction": "SHORT",
-    "score": -2.33,
-    "strength": 0.29,
-    "atr14": 757.5627743739084,
+    "price": 48753.42876883619,
+    "direction": "LONG",
+    "score": 1.62,
+    "strength": 0.2,
+    "atr14": 715.347016588674,
     "indicators": {
-      "ema20": 48745.26092714674,
-      "ema50": 49059.892454032044,
-      "rsi14": 35.96315754845823,
-      "macdHist": -74.75745916129614,
-      "bbUpper": 50482.46984328021,
-      "bbMid": 48978.339317085796,
-      "bbLower": 47474.20879089138
+      "ema20": 48622.453288042205,
+      "ema50": 48886.2003637393,
+      "rsi14": 51.36098484382277,
+      "macdHist": 79.18783933665179,
+      "bbUpper": 48798.36224447811,
+      "bbMid": 48412.784414705435,
+      "bbLower": 48027.20658493276
     },
     "fearGreed": {
       "value": 13,
       "classification": "Extreme Fear",
       "timestamp": 1798416000000
     },
-    "fundingRate": null,
+    "fundingRate": {
+      "lastFundingRate": 0.00005315,
+      "markPrice": 48752.3
+    },
     "newsHighlights": [
       {
         "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
@@ -1485,37 +1488,27 @@
         "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
         "source": "Cointelegraph",
         "itemScore": 1
-      },
-      {
-        "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-        "source": "CoinDesk",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48745 vs EMA50=49060",
+        "detail": "EMA20=48622 vs EMA50=48886",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "36.0",
-        "points": -0.5
+        "detail": "51.4",
+        "points": 0
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-74.8",
-        "points": -1.5
+        "detail": "79.2",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 48291 vs [47474, 50482]",
+        "detail": "prix 48753 vs [48027, 48798]",
         "points": 0
       },
       {
@@ -1524,15 +1517,20 @@
         "points": 1
       },
       {
+        "factor": "Funding rate BTC perp",
+        "detail": "0.0053%",
+        "points": 0
+      },
+      {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "19 articles pertinents, score brut 2",
+        "detail": "28 articles pertinents, score brut 2",
         "points": 0.67
       }
     ],
-    "computedAt": "2026-12-28T11:25:51.808Z",
-    "priceUSD": 48290,
-    "priceEUR": 45230.3,
-    "change24h": -1.9374909887681948
+    "computedAt": "2026-12-28T21:38:23.151Z",
+    "priceUSD": 48727.9,
+    "priceEUR": 45680.3,
+    "change24h": -1.04824740425756
   },
   "history": [
     {
@@ -10149,7 +10147,12 @@
       "t": "2026-12-28T11:25:51.811Z",
       "equityEUR": 177.06,
       "priceEUR": 45230.3
+    },
+    {
+      "t": "2026-12-28T21:38:23.153Z",
+      "equityEUR": 178.71,
+      "priceEUR": 45680.3
     }
   ],
-  "lastRun": "2026-12-28T11:25:51.811Z"
+  "lastRun": "2026-12-28T21:38:23.153Z"
 }
