@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 177.58,
+  "equityEUR": 177.06,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 48468.189715776614,
-    "direction": "LONG",
-    "score": 3.88,
-    "strength": 0.49,
-    "atr14": 735.6793587641107,
+    "price": 48291.4725923837,
+    "direction": "SHORT",
+    "score": -2.33,
+    "strength": 0.29,
+    "atr14": 757.5627743739084,
     "indicators": {
-      "ema20": 49442.54239113142,
-      "ema50": 49398.096830332855,
-      "rsi14": 28.215635882883603,
-      "macdHist": -161.47072363040425,
-      "bbUpper": 50492.260209190295,
-      "bbMid": 49637.09447576899,
-      "bbLower": 48781.92874234768
+      "ema20": 48745.26092714674,
+      "ema50": 49059.892454032044,
+      "rsi14": 35.96315754845823,
+      "macdHist": -74.75745916129614,
+      "bbUpper": 50482.46984328021,
+      "bbMid": 48978.339317085796,
+      "bbLower": 47474.20879089138
     },
     "fearGreed": {
       "value": 13,
@@ -1476,6 +1476,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
       {
         "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
         "source": "Cointelegraph",
@@ -1495,23 +1500,23 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49443 vs EMA50=49398",
-        "points": 2
+        "detail": "EMA20=48745 vs EMA50=49060",
+        "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "28.2",
-        "points": 1.5
+        "detail": "36.0",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-161.5",
-        "points": -1.95
+        "detail": "-74.8",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 48468 vs [48782, 50492]",
-        "points": 1
+        "detail": "prix 48291 vs [47474, 50482]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1520,14 +1525,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "8 articles pertinents, score brut 1",
-        "points": 0.33
+        "detail": "19 articles pertinents, score brut 2",
+        "points": 0.67
       }
     ],
-    "computedAt": "2026-12-28T03:10:11.995Z",
-    "priceUSD": 48481.7,
-    "priceEUR": 45371.8,
-    "change24h": -1.5482057749050169
+    "computedAt": "2026-12-28T11:25:51.808Z",
+    "priceUSD": 48290,
+    "priceEUR": 45230.3,
+    "change24h": -1.9374909887681948
   },
   "history": [
     {
@@ -10139,7 +10144,12 @@
       "t": "2026-12-28T03:10:11.998Z",
       "equityEUR": 177.58,
       "priceEUR": 45371.8
+    },
+    {
+      "t": "2026-12-28T11:25:51.811Z",
+      "equityEUR": 177.06,
+      "priceEUR": 45230.3
     }
   ],
-  "lastRun": "2026-12-28T03:10:11.998Z"
+  "lastRun": "2026-12-28T11:25:51.811Z"
 }
