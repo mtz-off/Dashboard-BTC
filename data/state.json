@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 179.97,
+  "equityEUR": 177.35,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49094.02590939677,
-    "direction": "LONG",
-    "score": 2.12,
-    "strength": 0.26,
-    "atr14": 711.9050374160308,
+    "price": 48307.751764378394,
+    "direction": "SHORT",
+    "score": -2.78,
+    "strength": 0.35,
+    "atr14": 695.2473010547006,
     "indicators": {
-      "ema20": 48746.67673057112,
-      "ema50": 48886.01931017127,
-      "rsi14": 59.525619092852715,
-      "macdHist": 95.65409101483742,
-      "bbUpper": 49111.89743058508,
-      "bbMid": 48570.06958639562,
-      "bbLower": 48028.24174220616
+      "ema20": 48632.06068611465,
+      "ema50": 48798.44396079854,
+      "rsi14": 39.727007528552896,
+      "macdHist": -55.0282634657288,
+      "bbUpper": 49219.91564918859,
+      "bbMid": 48691.49092543874,
+      "bbLower": 48163.06620168889
     },
     "fearGreed": {
       "value": 12,
@@ -1477,35 +1477,40 @@
     "fundingRate": null,
     "newsHighlights": [
       {
-        "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+        "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
         "source": "Cointelegraph",
-        "itemScore": 1
+        "itemScore": -1
       },
       {
-        "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+        "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
         "source": "Cointelegraph",
+        "itemScore": 2
+      },
+      {
+        "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+        "source": "CoinDesk",
         "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48747 vs EMA50=48886",
+        "detail": "EMA20=48632 vs EMA50=48798",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "59.5",
-        "points": 0.5
+        "detail": "39.7",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "95.7",
-        "points": 1.95
+        "detail": "-55.0",
+        "points": -1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49094 vs [48028, 49112]",
+        "detail": "prix 48308 vs [48163, 49220]",
         "points": 0
       },
       {
@@ -1515,14 +1520,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "29 articles pertinents, score brut 2",
+        "detail": "30 articles pertinents, score brut 2",
         "points": 0.67
       }
     ],
-    "computedAt": "2026-12-29T04:00:43.682Z",
-    "priceUSD": 49075.4,
-    "priceEUR": 46020.2,
-    "change24h": 0.21850826247130803
+    "computedAt": "2026-12-29T12:29:42.238Z",
+    "priceUSD": 48351,
+    "priceEUR": 45308.6,
+    "change24h": -1.2608130957923913
   },
   "history": [
     {
@@ -10149,7 +10154,12 @@
       "t": "2026-12-29T04:00:43.683Z",
       "equityEUR": 179.97,
       "priceEUR": 46020.2
+    },
+    {
+      "t": "2026-12-29T12:29:42.241Z",
+      "equityEUR": 177.35,
+      "priceEUR": 45308.6
     }
   ],
-  "lastRun": "2026-12-29T04:00:43.683Z"
+  "lastRun": "2026-12-29T12:29:42.241Z"
 }
