@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 177.32,
+  "equityEUR": 179.23,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 48128.54701876608,
+    "price": 48583.46603000983,
     "direction": "LONG",
-    "score": 0.12,
-    "strength": 0.01,
-    "atr14": 661.6266779437891,
+    "score": 0.45,
+    "strength": 0.06,
+    "atr14": 685.1925863520444,
     "indicators": {
-      "ema20": 48238.109841798556,
-      "ema50": 48523.855322069976,
-      "rsi14": 43.58190787738213,
-      "macdHist": 0.33474145466982463,
-      "bbUpper": 48895.251923738855,
-      "bbMid": 48276.52219906891,
-      "bbLower": 47657.792474398964
+      "ema20": 48279.786936215656,
+      "ema50": 48468.015601352134,
+      "rsi14": 57.39659928612923,
+      "macdHist": 85.56439738901463,
+      "bbUpper": 48637.41415191135,
+      "bbMid": 48165.13388592496,
+      "bbLower": 47692.85361993857
     },
     "fearGreed": {
       "value": 10,
@@ -1476,6 +1476,16 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
       {
         "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
         "source": "Cointelegraph",
@@ -1510,22 +1520,22 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48238 vs EMA50=48524",
+        "detail": "EMA20=48280 vs EMA50=48468",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "43.6",
-        "points": -0.5
+        "detail": "57.4",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "0.3",
+        "detail": "85.6",
         "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 48129 vs [47658, 48895]",
+        "detail": "prix 48583 vs [47693, 48637]",
         "points": 0
       },
       {
@@ -1535,14 +1545,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -1",
-        "points": -0.33
+        "detail": "30 articles pertinents, score brut -3",
+        "points": -1
       }
     ],
-    "computedAt": "2026-12-30T01:26:57.497Z",
-    "priceUSD": 48097.7,
-    "priceEUR": 45302.9,
-    "change24h": 0.15555046540198883
+    "computedAt": "2026-12-30T08:20:49.874Z",
+    "priceUSD": 48622.2,
+    "priceEUR": 45820.3,
+    "change24h": 1.2477354600920332
   },
   "history": [
     {
@@ -10184,7 +10194,12 @@
       "t": "2026-12-30T01:26:57.499Z",
       "equityEUR": 177.32,
       "priceEUR": 45302.9
+    },
+    {
+      "t": "2026-12-30T08:20:49.876Z",
+      "equityEUR": 179.23,
+      "priceEUR": 45820.3
     }
   ],
-  "lastRun": "2026-12-30T01:26:57.499Z"
+  "lastRun": "2026-12-30T08:20:49.876Z"
 }
