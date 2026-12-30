@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 176.64,
+  "equityEUR": 177.32,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,27 +1455,32 @@
     }
   ],
   "lastSignal": {
-    "price": 47915.471597444564,
-    "direction": "SHORT",
-    "score": -3,
-    "strength": 0.38,
-    "atr14": 679.3886922658854,
+    "price": 48128.54701876608,
+    "direction": "LONG",
+    "score": 0.12,
+    "strength": 0.01,
+    "atr14": 661.6266779437891,
     "indicators": {
-      "ema20": 48309.258463575214,
-      "ema50": 48598.61604160148,
-      "rsi14": 35.003779135041526,
-      "macdHist": -61.56000874401673,
-      "bbUpper": 49265.16432084898,
-      "bbMid": 48457.523499841234,
-      "bbLower": 47649.88267883349
+      "ema20": 48238.109841798556,
+      "ema50": 48523.855322069976,
+      "rsi14": 43.58190787738213,
+      "macdHist": 0.33474145466982463,
+      "bbUpper": 48895.251923738855,
+      "bbMid": 48276.52219906891,
+      "bbLower": 47657.792474398964
     },
     "fearGreed": {
-      "value": 12,
+      "value": 10,
       "classification": "Extreme Fear",
-      "timestamp": 1798502400000
+      "timestamp": 1798588800000
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
       {
         "title": "Argentina rules out crypto payments for citizenship amid economic recession",
         "source": "Cointelegraph",
@@ -1505,39 +1510,39 @@
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48309 vs EMA50=48599",
+        "detail": "EMA20=48238 vs EMA50=48524",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "35.0",
+        "detail": "43.6",
         "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-61.6",
-        "points": -1.5
+        "detail": "0.3",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 47915 vs [47650, 49265]",
+        "detail": "prix 48129 vs [47658, 48895]",
         "points": 0
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "12 (Extreme Fear)",
+        "detail": "10 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut 0",
-        "points": 0
+        "detail": "30 articles pertinents, score brut -1",
+        "points": -0.33
       }
     ],
-    "computedAt": "2026-12-29T20:22:36.365Z",
-    "priceUSD": 47919.5,
-    "priceEUR": 45116.3,
-    "change24h": -2.141993612207059
+    "computedAt": "2026-12-30T01:26:57.497Z",
+    "priceUSD": 48097.7,
+    "priceEUR": 45302.9,
+    "change24h": 0.15555046540198883
   },
   "history": [
     {
@@ -10174,7 +10179,12 @@
       "t": "2026-12-29T20:22:36.367Z",
       "equityEUR": 176.64,
       "priceEUR": 45116.3
+    },
+    {
+      "t": "2026-12-30T01:26:57.499Z",
+      "equityEUR": 177.32,
+      "priceEUR": 45302.9
     }
   ],
-  "lastRun": "2026-12-29T20:22:36.367Z"
+  "lastRun": "2026-12-30T01:26:57.499Z"
 }
