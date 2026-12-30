@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 94.08,
-  "equityEUR": 179.87,
+  "equityEUR": 183.52,
   "stopped": false,
   "openPositions": [
     {
@@ -1455,19 +1455,19 @@
     }
   ],
   "lastSignal": {
-    "price": 48782.45982042052,
+    "price": 49705.98624343155,
     "direction": "LONG",
-    "score": 3,
-    "strength": 0.38,
-    "atr14": 662.9355327333631,
+    "score": 3.12,
+    "strength": 0.39,
+    "atr14": 665.8921305211434,
     "indicators": {
-      "ema20": 48577.83685262767,
-      "ema50": 48559.97149048994,
-      "rsi14": 56.091241221376926,
-      "macdHist": 59.413556025000986,
-      "bbUpper": 49161.309057014274,
-      "bbMid": 48461.16907702781,
-      "bbLower": 47761.02909704134
+      "ema20": 48598.308264671316,
+      "ema50": 48565.639116919454,
+      "rsi14": 67.64407924092768,
+      "macdHist": 42.6990035103541,
+      "bbUpper": 49368.130541485465,
+      "bbMid": 48575.526442332295,
+      "bbLower": 47782.922343179125
     },
     "fearGreed": {
       "value": 10,
@@ -1476,6 +1476,16 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Fed officials float larger rate hikes as inflation progress stalls",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
+      {
+        "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+        "source": "CoinDesk",
+        "itemScore": 1
+      },
       {
         "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
         "source": "CoinDesk",
@@ -1505,38 +1515,28 @@
         "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
         "source": "Cointelegraph",
         "itemScore": -1
-      },
-      {
-        "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-        "source": "Cointelegraph",
-        "itemScore": -1
-      },
-      {
-        "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48578 vs EMA50=48560",
+        "detail": "EMA20=48598 vs EMA50=48566",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "56.1",
+        "detail": "67.6",
         "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "59.4",
-        "points": 1.5
+        "detail": "42.7",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 48782 vs [47761, 49161]",
-        "points": 0
+        "detail": "prix 49706 vs [47783, 49368]",
+        "points": -1
       },
       {
         "factor": "Fear & Greed Index",
@@ -1545,14 +1545,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -6",
-        "points": -2
+        "detail": "29 articles pertinents, score brut -4",
+        "points": -1.33
       }
     ],
-    "computedAt": "2026-12-30T16:23:33.180Z",
-    "priceUSD": 48754,
-    "priceEUR": 45992.9,
-    "change24h": 1.5221872852591467
+    "computedAt": "2026-12-30T22:17:58.810Z",
+    "priceUSD": 49785,
+    "priceEUR": 46985.8,
+    "change24h": 3.669075234783333
   },
   "history": [
     {
@@ -10204,7 +10204,12 @@
       "t": "2026-12-30T16:23:33.182Z",
       "equityEUR": 179.87,
       "priceEUR": 45992.9
+    },
+    {
+      "t": "2026-12-30T22:17:58.812Z",
+      "equityEUR": 183.52,
+      "priceEUR": 46985.8
     }
   ],
-  "lastRun": "2026-12-30T16:23:33.182Z"
+  "lastRun": "2026-12-30T22:17:58.812Z"
 }
