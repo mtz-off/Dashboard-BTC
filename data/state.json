@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 141.01,
-  "equityEUR": 188.02,
+  "equityEUR": 184.32,
   "stopped": false,
   "openPositions": [
     {
@@ -1470,19 +1470,19 @@
     }
   ],
   "lastSignal": {
-    "price": 51004.19080726623,
+    "price": 50822.442193661336,
     "direction": "LONG",
-    "score": 1.12,
-    "strength": 0.14,
-    "atr14": 748.5094839176788,
+    "score": 4.33,
+    "strength": 0.54,
+    "atr14": 793.9257248187433,
     "indicators": {
-      "ema20": 49318.84843843958,
-      "ema50": 48890.733029554445,
-      "rsi14": 75.03871239293319,
-      "macdHist": 273.1963050222778,
-      "bbUpper": 50851.31386595096,
-      "bbMid": 49093.27621461139,
-      "bbLower": 47335.23856327182
+      "ema20": 50201.99222424227,
+      "ema50": 49426.97146445726,
+      "rsi14": 63.54885793396597,
+      "macdHist": 64.7364334384971,
+      "bbUpper": 52315.7797717675,
+      "bbMid": 49937.878309465945,
+      "bbLower": 47559.97684716439
     },
     "fearGreed": {
       "value": 19,
@@ -1491,6 +1491,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+        "source": "Cointelegraph",
+        "itemScore": 1
+      },
       {
         "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
         "source": "Cointelegraph",
@@ -1525,33 +1530,28 @@
         "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49319 vs EMA50=48891",
+        "detail": "EMA20=50202 vs EMA50=49427",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "75.0",
-        "points": -1.5
+        "detail": "63.5",
+        "points": 0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "273.2",
-        "points": 1.95
+        "detail": "64.7",
+        "points": 1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 51004 vs [47335, 50851]",
-        "points": -1
+        "detail": "prix 50822 vs [47560, 52316]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1560,14 +1560,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -4",
-        "points": -1.33
+        "detail": "30 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-12-31T02:54:07.591Z",
-    "priceUSD": 51076.8,
-    "priceEUR": 48207.5,
-    "change24h": 2.260974022723866
+    "computedAt": "2026-12-31T10:08:46.108Z",
+    "priceUSD": 50830,
+    "priceEUR": 47954.3,
+    "change24h": 1.7668551979578557
   },
   "history": [
     {
@@ -10229,7 +10229,12 @@
       "t": "2026-12-31T02:54:07.596Z",
       "equityEUR": 188.02,
       "priceEUR": 48207.5
+    },
+    {
+      "t": "2026-12-31T10:08:46.111Z",
+      "equityEUR": 184.32,
+      "priceEUR": 47954.3
     }
   ],
-  "lastRun": "2026-12-31T02:54:07.596Z"
+  "lastRun": "2026-12-31T10:08:46.111Z"
 }
