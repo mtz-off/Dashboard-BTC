@@ -5,42 +5,25 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 94.08,
-  "equityEUR": 183.52,
+  "balanceEUR": 141.01,
+  "equityEUR": 188.02,
   "stopped": false,
   "openPositions": [
     {
-      "id": "2bf7411b-17ea-4ab2-a9a6-d9bb5193ac63",
+      "id": "2caca30f-52ef-449a-b3d0-f06534b0f187",
       "side": "LONG",
-      "entryPrice": 45265.5,
-      "entryTime": "2026-12-24T21:35:40.752Z",
-      "sizeEUR": 41.81,
-      "notionalEUR": 627.15,
+      "entryPrice": 48207.5,
+      "entryTime": "2026-12-31T02:54:07.596Z",
+      "sizeEUR": 47.01,
+      "notionalEUR": 705.15,
       "leverage": 15,
-      "qtyBTC": 0.01385492,
-      "sl": 44206.27,
-      "tp": 47383.95,
-      "slPct": 2.34,
-      "tpPct": 4.68,
-      "signalScore": 1.22,
-      "signalStrength": 0.15,
-      "status": "OPEN"
-    },
-    {
-      "id": "965fcb12-fbfd-4fde-a6ed-aabe2fd00d67",
-      "side": "SHORT",
-      "entryPrice": 46242.3,
-      "entryTime": "2026-12-25T15:58:40.890Z",
-      "sizeEUR": 31.36,
-      "notionalEUR": 470.4,
-      "leverage": 15,
-      "qtyBTC": 0.0101725,
-      "sl": 47292.59,
-      "tp": 44141.72,
-      "slPct": 2.27,
-      "tpPct": 4.54,
-      "signalScore": -0.95,
-      "signalStrength": 0.12,
+      "qtyBTC": 0.01462739,
+      "sl": 47358.54,
+      "tp": 49905.42,
+      "slPct": 1.76,
+      "tpPct": 3.52,
+      "signalScore": 1.12,
+      "signalStrength": 0.14,
       "status": "OPEN"
     }
   ],
@@ -1452,30 +1435,67 @@
       "pnlPct": -2.7,
       "reason": "SL",
       "status": "CLOSED"
+    },
+    {
+      "id": "2bf7411b-17ea-4ab2-a9a6-d9bb5193ac63",
+      "side": "LONG",
+      "entryPrice": 45265.5,
+      "entryTime": "2026-12-24T21:35:40.752Z",
+      "exitPrice": 48207.5,
+      "exitTime": "2026-12-31T02:54:07.596Z",
+      "sizeEUR": 41.81,
+      "notionalEUR": 627.15,
+      "leverage": 15,
+      "qtyBTC": 0.01385492,
+      "pnlEUR": 40.76,
+      "pnlPct": 6.5,
+      "reason": "TP",
+      "status": "CLOSED"
+    },
+    {
+      "id": "965fcb12-fbfd-4fde-a6ed-aabe2fd00d67",
+      "side": "SHORT",
+      "entryPrice": 46242.3,
+      "entryTime": "2026-12-25T15:58:40.890Z",
+      "exitPrice": 48207.5,
+      "exitTime": "2026-12-31T02:54:07.596Z",
+      "sizeEUR": 31.36,
+      "notionalEUR": 470.4,
+      "leverage": 15,
+      "qtyBTC": 0.0101725,
+      "pnlEUR": -19.99,
+      "pnlPct": -4.25,
+      "reason": "SL",
+      "status": "CLOSED"
     }
   ],
   "lastSignal": {
-    "price": 49705.98624343155,
+    "price": 51004.19080726623,
     "direction": "LONG",
-    "score": 3.12,
-    "strength": 0.39,
-    "atr14": 665.8921305211434,
+    "score": 1.12,
+    "strength": 0.14,
+    "atr14": 748.5094839176788,
     "indicators": {
-      "ema20": 48598.308264671316,
-      "ema50": 48565.639116919454,
-      "rsi14": 67.64407924092768,
-      "macdHist": 42.6990035103541,
-      "bbUpper": 49368.130541485465,
-      "bbMid": 48575.526442332295,
-      "bbLower": 47782.922343179125
+      "ema20": 49318.84843843958,
+      "ema50": 48890.733029554445,
+      "rsi14": 75.03871239293319,
+      "macdHist": 273.1963050222778,
+      "bbUpper": 50851.31386595096,
+      "bbMid": 49093.27621461139,
+      "bbLower": 47335.23856327182
     },
     "fearGreed": {
-      "value": 10,
+      "value": 19,
       "classification": "Extreme Fear",
-      "timestamp": 1798588800000
+      "timestamp": 1798675200000
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
       {
         "title": "Fed officials float larger rate hikes as inflation progress stalls",
         "source": "Cointelegraph",
@@ -1510,49 +1530,44 @@
         "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48598 vs EMA50=48566",
+        "detail": "EMA20=49319 vs EMA50=48891",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "67.6",
-        "points": 0.5
+        "detail": "75.0",
+        "points": -1.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "42.7",
+        "detail": "273.2",
         "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49706 vs [47783, 49368]",
+        "detail": "prix 51004 vs [47335, 50851]",
         "points": -1
       },
       {
         "factor": "Fear & Greed Index",
-        "detail": "10 (Extreme Fear)",
+        "detail": "19 (Extreme Fear)",
         "points": 1
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "29 articles pertinents, score brut -4",
+        "detail": "30 articles pertinents, score brut -4",
         "points": -1.33
       }
     ],
-    "computedAt": "2026-12-30T22:17:58.810Z",
-    "priceUSD": 49785,
-    "priceEUR": 46985.8,
-    "change24h": 3.669075234783333
+    "computedAt": "2026-12-31T02:54:07.591Z",
+    "priceUSD": 51076.8,
+    "priceEUR": 48207.5,
+    "change24h": 2.260974022723866
   },
   "history": [
     {
@@ -10209,7 +10224,12 @@
       "t": "2026-12-30T22:17:58.812Z",
       "equityEUR": 183.52,
       "priceEUR": 46985.8
+    },
+    {
+      "t": "2026-12-31T02:54:07.596Z",
+      "equityEUR": 188.02,
+      "priceEUR": 48207.5
     }
   ],
-  "lastRun": "2026-12-30T22:17:58.812Z"
+  "lastRun": "2026-12-31T02:54:07.596Z"
 }
