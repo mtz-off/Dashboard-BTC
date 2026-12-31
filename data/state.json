@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 122.74,
-  "equityEUR": 163.66,
+  "equityEUR": 168.72,
   "stopped": false,
   "openPositions": [
     {
@@ -1486,19 +1486,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49081.90352804189,
+    "price": 49390.8038908622,
     "direction": "LONG",
-    "score": 1.22,
-    "strength": 0.15,
-    "atr14": 826.2152557106144,
+    "score": 0.33,
+    "strength": 0.04,
+    "atr14": 821.501166859861,
     "indicators": {
-      "ema20": 50150.76301421796,
-      "ema50": 49641.44243227274,
-      "rsi14": 36.409790549970715,
-      "macdHist": -293.38880423772036,
-      "bbUpper": 52005.904003443924,
-      "bbMid": 50615.64331598403,
-      "bbLower": 49225.38262852414
+      "ema20": 49810.53752060383,
+      "ema50": 49575.69369277365,
+      "rsi14": 42.60466894209759,
+      "macdHist": -209.2083258762549,
+      "bbUpper": 52051.27870851511,
+      "bbMid": 50313.38561676018,
+      "bbLower": 48575.49252500525
     },
     "fearGreed": {
       "value": 19,
@@ -1541,33 +1541,28 @@
         "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
         "source": "CoinDesk",
         "itemScore": -1
-      },
-      {
-        "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
-        "source": "Cointelegraph",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=50151 vs EMA50=49641",
+        "detail": "EMA20=49811 vs EMA50=49576",
         "points": 2
       },
       {
         "factor": "RSI(14)",
-        "detail": "36.4",
+        "detail": "42.6",
         "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-293.4",
-        "points": -1.95
+        "detail": "-209.2",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49082 vs [49225, 52006]",
-        "points": 1
+        "detail": "prix 49391 vs [48575, 52051]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1576,14 +1571,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "30 articles pertinents, score brut -1",
-        "points": -0.33
+        "detail": "30 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2026-12-31T17:53:19.102Z",
-    "priceUSD": 49059.1,
-    "priceEUR": 46542.2,
-    "change24h": -1.7786676009810332
+    "computedAt": "2026-12-31T23:07:16.924Z",
+    "priceUSD": 49392.1,
+    "priceEUR": 46925.8,
+    "change24h": -1.1119675659442445
   },
   "history": [
     {
@@ -10255,7 +10250,12 @@
       "t": "2026-12-31T17:53:19.106Z",
       "equityEUR": 163.66,
       "priceEUR": 46542.2
+    },
+    {
+      "t": "2026-12-31T23:07:16.926Z",
+      "equityEUR": 168.72,
+      "priceEUR": 46925.8
     }
   ],
-  "lastRun": "2026-12-31T17:53:19.106Z"
+  "lastRun": "2026-12-31T23:07:16.926Z"
 }
