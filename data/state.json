@@ -5,8 +5,8 @@
     "leverage": 15,
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
-  "balanceEUR": 122.74,
-  "equityEUR": 169.8,
+  "balanceEUR": 92.06,
+  "equityEUR": 164.72,
   "stopped": false,
   "openPositions": [
     {
@@ -24,6 +24,23 @@
       "tpPct": 4.04,
       "signalScore": 1.22,
       "signalStrength": 0.15,
+      "status": "OPEN"
+    },
+    {
+      "id": "d7b63607-da7b-4166-9e7e-ede8bd6b9814",
+      "side": "SHORT",
+      "entryPrice": 46622.9,
+      "entryTime": "2027-01-01T19:49:53.819Z",
+      "sizeEUR": 30.68,
+      "notionalEUR": 460.2,
+      "leverage": 15,
+      "qtyBTC": 0.00987069,
+      "sl": 47429.79,
+      "tp": 45009.12,
+      "slPct": 1.73,
+      "tpPct": 3.46,
+      "signalScore": -4,
+      "signalStrength": 0.5,
       "status": "OPEN"
     }
   ],
@@ -1486,19 +1503,19 @@
     }
   ],
   "lastSignal": {
-    "price": 49469.628858646174,
-    "direction": "LONG",
-    "score": 0.28,
-    "strength": 0.04,
-    "atr14": 735.1664730995359,
+    "price": 49096.15337336864,
+    "direction": "SHORT",
+    "score": -4,
+    "strength": 0.5,
+    "atr14": 708.0767845750707,
     "indicators": {
-      "ema20": 49467.42207154305,
-      "ema50": 49471.59080004093,
-      "rsi14": 48.96549892357841,
-      "macdHist": 34.1681581607902,
-      "bbUpper": 49568.72621037011,
-      "bbMid": 49277.63564310387,
-      "bbLower": 48986.54507583764
+      "ema20": 49277.60471025825,
+      "ema50": 49378.983638844,
+      "rsi14": 43.81725953930782,
+      "macdHist": -8.510235365819312,
+      "bbUpper": 49568.3122282311,
+      "bbMid": 49232.22915563782,
+      "bbLower": 48896.146083044536
     },
     "fearGreed": {
       "value": 19,
@@ -1507,6 +1524,16 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+        "source": "CoinDesk",
+        "itemScore": -1
+      },
+      {
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
       {
         "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
         "source": "CoinDesk",
@@ -1536,32 +1563,27 @@
         "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
         "source": "CoinDesk",
         "itemScore": 1
-      },
-      {
-        "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-        "source": "CoinDesk",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=49467 vs EMA50=49472",
+        "detail": "EMA20=49278 vs EMA50=49379",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "49.0",
-        "points": 0
+        "detail": "43.8",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "34.2",
-        "points": 1.95
+        "detail": "-8.5",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 49470 vs [48987, 49569]",
+        "detail": "prix 49096 vs [48896, 49568]",
         "points": 0
       },
       {
@@ -1571,14 +1593,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "27 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "27 articles pertinents, score brut -3",
+        "points": -1
       }
     ],
-    "computedAt": "2027-01-01T12:08:11.390Z",
-    "priceUSD": 49459,
-    "priceEUR": 47007.4,
-    "change24h": 0.2594717317710973
+    "computedAt": "2027-01-01T19:49:53.816Z",
+    "priceUSD": 49067.2,
+    "priceEUR": 46622.9,
+    "change24h": -0.5347550221970018
   },
   "history": [
     {
@@ -10265,7 +10287,12 @@
       "t": "2027-01-01T12:08:11.393Z",
       "equityEUR": 169.8,
       "priceEUR": 47007.4
+    },
+    {
+      "t": "2027-01-01T19:49:53.819Z",
+      "equityEUR": 164.72,
+      "priceEUR": 46622.9
     }
   ],
-  "lastRun": "2027-01-01T12:08:11.393Z"
+  "lastRun": "2027-01-01T19:49:53.819Z"
 }
