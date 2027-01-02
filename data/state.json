@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 118.15,
-  "equityEUR": 157.13,
+  "equityEUR": 158.88,
   "stopped": false,
   "openPositions": [
     {
@@ -1518,19 +1518,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46811.96696901191,
+    "price": 46790.511028502006,
     "direction": "SHORT",
-    "score": -1.67,
-    "strength": 0.21,
-    "atr14": 786.5645843533808,
+    "score": -0.88,
+    "strength": 0.11,
+    "atr14": 750.2926836309831,
     "indicators": {
-      "ema20": 47787.692750668444,
-      "ema50": 48556.62584622833,
-      "rsi14": 25.547510006681435,
-      "macdHist": -93.28969157152756,
-      "bbUpper": 50048.552792785966,
-      "bbMid": 48025.77832176773,
-      "bbLower": 46003.00385074949
+      "ema20": 47363.282038206686,
+      "ema50": 48164.26301942029,
+      "rsi14": 30.76662399342554,
+      "macdHist": 48.726927548598496,
+      "bbUpper": 48491.51788161312,
+      "bbMid": 47255.568058016324,
+      "bbLower": 46019.618234419526
     },
     "fearGreed": {
       "value": 12,
@@ -1539,6 +1539,11 @@
     },
     "fundingRate": null,
     "newsHighlights": [
+      {
+        "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+        "source": "Cointelegraph",
+        "itemScore": -1
+      },
       {
         "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
         "source": "CoinDesk",
@@ -1558,32 +1563,27 @@
         "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
         "source": "Decrypt",
         "itemScore": -2
-      },
-      {
-        "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-        "source": "Cointelegraph",
-        "itemScore": 1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=47788 vs EMA50=48557",
+        "detail": "EMA20=47363 vs EMA50=48164",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "25.5",
-        "points": 1.5
+        "detail": "30.8",
+        "points": -0.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-93.3",
-        "points": -1.5
+        "detail": "48.7",
+        "points": 1.95
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46812 vs [46003, 50049]",
+        "detail": "prix 46791 vs [46020, 48492]",
         "points": 0
       },
       {
@@ -1593,14 +1593,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "21 articles pertinents, score brut -2",
-        "points": -0.67
+        "detail": "18 articles pertinents, score brut -4",
+        "points": -1.33
       }
     ],
-    "computedAt": "2027-01-02T07:43:37.446Z",
-    "priceUSD": 46836.3,
-    "priceEUR": 44485,
-    "change24h": -1.024490132308834
+    "computedAt": "2027-01-02T14:50:44.212Z",
+    "priceUSD": 46672.2,
+    "priceEUR": 44353.7,
+    "change24h": -1.3712698986287333
   },
   "history": [
     {
@@ -10302,7 +10302,12 @@
       "t": "2027-01-02T07:43:37.450Z",
       "equityEUR": 157.13,
       "priceEUR": 44485
+    },
+    {
+      "t": "2027-01-02T14:50:44.214Z",
+      "equityEUR": 158.88,
+      "priceEUR": 44353.7
     }
   ],
-  "lastRun": "2027-01-02T07:43:37.450Z"
+  "lastRun": "2027-01-02T14:50:44.214Z"
 }
