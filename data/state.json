@@ -6,7 +6,7 @@
     "note": "Portefeuille papier simulé — aucun fonds réel. Signal Long/Short basé sur données de marché et news réelles."
   },
   "balanceEUR": 118.15,
-  "equityEUR": 157.53,
+  "equityEUR": 157.13,
   "stopped": false,
   "openPositions": [
     {
@@ -1518,19 +1518,19 @@
     }
   ],
   "lastSignal": {
-    "price": 46810.97954552903,
+    "price": 46811.96696901191,
     "direction": "SHORT",
-    "score": -1.45,
-    "strength": 0.18,
-    "atr14": 780.6366563320183,
+    "score": -1.67,
+    "strength": 0.21,
+    "atr14": 786.5645843533808,
     "indicators": {
-      "ema20": 48603.391287406506,
-      "ema50": 49059.38789963691,
-      "rsi14": 18.153946740713053,
-      "macdHist": -230.06399279455042,
-      "bbUpper": 50412.05673899602,
-      "bbMid": 48850.36194483688,
-      "bbLower": 47288.667150677735
+      "ema20": 47787.692750668444,
+      "ema50": 48556.62584622833,
+      "rsi14": 25.547510006681435,
+      "macdHist": -93.28969157152756,
+      "bbUpper": 50048.552792785966,
+      "bbMid": 48025.77832176773,
+      "bbLower": 46003.00385074949
     },
     "fearGreed": {
       "value": 12,
@@ -1563,33 +1563,28 @@
         "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
         "source": "Cointelegraph",
         "itemScore": 1
-      },
-      {
-        "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-        "source": "Cointelegraph",
-        "itemScore": -1
       }
     ],
     "breakdown": [
       {
         "factor": "Tendance EMA20/EMA50",
-        "detail": "EMA20=48603 vs EMA50=49059",
+        "detail": "EMA20=47788 vs EMA50=48557",
         "points": -2
       },
       {
         "factor": "RSI(14)",
-        "detail": "18.2",
+        "detail": "25.5",
         "points": 1.5
       },
       {
         "factor": "MACD histogramme",
-        "detail": "-230.1",
-        "points": -1.95
+        "detail": "-93.3",
+        "points": -1.5
       },
       {
         "factor": "Bollinger(20,2)",
-        "detail": "prix 46811 vs [47289, 50412]",
-        "points": 1
+        "detail": "prix 46812 vs [46003, 50049]",
+        "points": 0
       },
       {
         "factor": "Fear & Greed Index",
@@ -1598,14 +1593,14 @@
       },
       {
         "factor": "Sentiment news (RSS temps réel)",
-        "detail": "23 articles pertinents, score brut -3",
-        "points": -1
+        "detail": "21 articles pertinents, score brut -2",
+        "points": -0.67
       }
     ],
-    "computedAt": "2027-01-02T01:03:06.319Z",
-    "priceUSD": 46793.8,
-    "priceEUR": 44455.2,
-    "change24h": -1.1143020766634666
+    "computedAt": "2027-01-02T07:43:37.446Z",
+    "priceUSD": 46836.3,
+    "priceEUR": 44485,
+    "change24h": -1.024490132308834
   },
   "history": [
     {
@@ -10302,7 +10297,12 @@
       "t": "2027-01-02T01:03:06.321Z",
       "equityEUR": 157.53,
       "priceEUR": 44455.2
+    },
+    {
+      "t": "2027-01-02T07:43:37.450Z",
+      "equityEUR": 157.13,
+      "priceEUR": 44485
     }
   ],
-  "lastRun": "2027-01-02T01:03:06.321Z"
+  "lastRun": "2027-01-02T07:43:37.450Z"
 }
